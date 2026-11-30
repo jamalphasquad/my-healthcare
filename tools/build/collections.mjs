@@ -292,6 +292,58 @@ ${[...new Set(cs.map(stateName))].map((st) => `<h3>Klinik 24 jam in ${esc(st)}</
         ['How do I book a PERKESO health screening?', 'Check your eligibility and choose a panel clinic in PERKESO’s SEHATi app or portal, then call the clinic to confirm a time.'],
       ],
     },
+    // Insurer and administrator (TPA) panels. People search "klinik panel AIA" etc. for a list near them; we list the
+    // clinics in our directory and point to each scheme's own finder for the full list.
+    {
+      slug: 'aia-panel-clinics', crumb: 'AIA panel clinics', name: `AIA panel clinics in ${scope}`,
+      test: (c) => hasPanel(c, 'AIA'),
+      eyebrow: 'Klinik panel AIA', h1: '<em>AIA</em> panel clinics',
+      intro: `Clinics ${around} that list AIA among their panels. If your AIA policy or your employer’s AIA plan covers GP visits, you can show your AIA medical card at the counter instead of paying and claiming later. Call ahead to confirm.`,
+      title: () => `AIA Panel Clinics in ${scope} (Klinik Panel AIA)`,
+      desc: (n) => `${n} AIA panel clinics (klinik panel AIA) ${around}, with opening hours, phone numbers, directions and the other panels each clinic accepts.`,
+      column: ['Other panels', (c) => panels(c).filter((p) => p !== 'AIA').join(', ') || 'None listed'],
+      body: `<h2 id="about-aia">Using an AIA panel clinic</h2>
+<p>At a panel clinic, AIA members with outpatient GP cover show their AIA medical card or eMedical card and their MyKad, and the clinic bills AIA for what the plan covers. What is covered, and anything you pay yourself, depends on your policy or your employer’s plan.</p>
+<p>We list only the AIA panel clinics in our directory, and AIA has many more. To see every AIA panel clinic near you, use the Panel Locator in the <a href="https://www.aia.com.my/" target="_blank" rel="noopener">My AIA app</a>. Each clinic’s panels are shown as the clinic listed them, and panels change, so call before you go.</p>`,
+      faqs: () => [
+        ['Do I need to pay at an AIA panel clinic?', 'If your plan covers outpatient GP visits, the clinic bills AIA for what is covered, so you usually pay only for anything your plan leaves out. Bring your AIA medical card or eMedical card and your MyKad.'],
+        ['How do I find every AIA panel clinic near me?', 'Use the Panel Locator in the My AIA app. This page lists only the AIA panel clinics in our directory, so the app shows many more.'],
+        ['What if a clinic doesn’t accept my AIA eMedical card?', 'Panels change, so call the clinic before you go. If a clinic turns away your eMedical card, AIA asks members to email my.aiagpnetwork@aia.com with the clinic’s name and location, the date and what happened.'],
+      ],
+    },
+    {
+      slug: 'micare-panel-clinics', crumb: 'MiCare panel clinics', name: `MiCare panel clinics in ${scope}`,
+      test: (c) => hasPanel(c, 'MiCare'),
+      eyebrow: 'Klinik panel MiCare', h1: '<em>MiCare</em> panel clinics',
+      intro: `Clinics ${around} that list MiCare among their panels. MiCare is a third-party administrator that runs medical benefits for employers and insurers. If yours is managed by MiCare, show your medical card at the counter, and call ahead to confirm.`,
+      title: () => `MiCare Panel Clinics in ${scope} (Klinik Panel MiCare)`,
+      desc: (n) => `${n} MiCare panel clinics (klinik panel MiCare) ${around}, with opening hours, phone numbers, directions and the other panels each clinic accepts.`,
+      column: ['Other panels', (c) => panels(c).filter((p) => p !== 'MiCare').join(', ') || 'None listed'],
+      body: `<h2 id="about-micare">Using a MiCare panel clinic</h2>
+<p>MiCare manages medical benefits on behalf of employers and insurers, so what you are covered for depends on your company’s or insurer’s plan. At the clinic, show the medical card you were given and your MyKad. Anything your plan doesn’t cover may be charged to you, so ask at the counter if you are unsure.</p>
+<p>We list only the MiCare panel clinics in our directory. To see every clinic on your MiCare panel, use Search Provider or Provider Near Me in the MiCare MyMed app, or ask your HR team. Each clinic’s panels are shown as the clinic listed them, and panels change, so call before you go.</p>`,
+      faqs: () => [
+        ['What is MiCare?', 'MiCare is a Malaysian third-party administrator (TPA) and managed care company. Employers and insurers use it to run outpatient and hospital benefits for their staff or policyholders, including a network of panel clinics.'],
+        ['How do I check which clinics are on my MiCare panel?', 'Use Search Provider or Provider Near Me in the MiCare MyMed app, or ask your HR team. This page lists only the MiCare panel clinics in our directory.'],
+        ['Do I pay anything at a MiCare panel clinic?', 'It depends on your plan. Anything your employer or insurer doesn’t cover may be charged to you, so ask at the counter before you see the doctor.'],
+      ],
+    },
+    {
+      slug: 'health-connect-panel-clinics', crumb: 'Health Connect panel clinics', name: `Health Connect panel clinics in ${scope}`,
+      test: (c) => hasPanel(c, 'Health Connect'),
+      eyebrow: 'Klinik panel Health Connect', h1: '<em>Health Connect</em> panel clinics',
+      intro: `Clinics ${around} that list Health Connect among their panels. Health Connect is a third-party administrator that manages employees’ outpatient medical benefits for companies. Show the medical card your employer gave you, and call ahead to confirm.`,
+      title: () => `Health Connect Panel Clinics in ${scope} (Klinik Panel)`,
+      desc: (n) => `${n} Health Connect panel clinics (klinik panel Health Connect) ${around}, with opening hours, phone numbers, directions and other panels accepted.`,
+      column: ['Other panels', (c) => panels(c).filter((p) => p !== 'Health Connect').join(', ') || 'None listed'],
+      body: `<h2 id="about-health-connect">Using a Health Connect panel clinic</h2>
+<p>Health Connect runs outpatient benefits on behalf of employers, so your company decides what is covered and which clinics you can use. At the clinic, show your medical card and your MyKad. Anything outside your plan may be charged to you.</p>
+<p>We list only the Health Connect panel clinics in our directory. For the full panel, ask your HR team or see the <a href="https://www.hcsb.com.my/" target="_blank" rel="noopener">Health Connect website</a>. Each clinic’s panels are shown as the clinic listed them, and panels change, so call before you go.</p>`,
+      faqs: () => [
+        ['What is Health Connect?', 'Health Connect Sdn Bhd is a Malaysian third-party administrator (TPA), based in Petaling Jaya, that manages employees’ outpatient medical benefits on behalf of companies.'],
+        ['How do I know if I can use a Health Connect panel clinic?', 'Your employer chooses who runs your outpatient benefits. If it is Health Connect, your HR team can confirm what you are entitled to and which clinics you can use.'],
+      ],
+    },
   ];
   // Town pages for places outside Kuala Lumpur with several clinics, e.g. Petaling Jaya.
   // A town with an area page of the same name (e.g. Ampang, Kajang) uses the area page instead.
