@@ -106,8 +106,8 @@ ${p.preload || ''}${ld}
 
 const NAV = [
   ['/clinics/', 'Clinics', 'clinics'],
-  ['/articles/', 'Articles', 'articles'],
-  ['/#awareness', 'Awareness', 'awareness'],
+  ['/articles/', 'Guides', 'articles'],
+  ['/#awareness', 'Panels', 'awareness'],
   ['/#areas', 'Areas', 'areas'],
 ];
 const ICON_SEARCH = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>';
@@ -159,7 +159,7 @@ export function footer(topics) {
 <div class="wrap footer__grid">
 <div class="stack g12">
 <span class="footer__brand">${BRAND}</span>
-<p>An independent directory of clinics and a health awareness guide for Malaysia.</p>
+<p>An independent directory of clinics in Malaysia, with guides to vaccines, screening, schemes and paperwork.</p>
 <p>Medical emergency: call <a href="tel:999">999</a> (or <a href="tel:112">112</a> from a mobile).</p>
 </div>
 <nav aria-label="Clinics">

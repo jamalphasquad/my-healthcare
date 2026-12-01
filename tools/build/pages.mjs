@@ -188,6 +188,9 @@ export function browseLinks(coll, o = {}) {
 }
 
 /* ------------------------------ HOME ------------------------------ */
+// Newest date any listing was checked or any guide was updated, for the homepage "Updated" line.
+const lastUpdated = (clinics, articles) => [SITE.updated, ...clinics.map((c) => c.checked), ...articles.map((a) => a.modified)].filter(Boolean).sort().at(-1);
+
 export function home({ clinics, areas, services, articles, faqs, topics, featuredSlug, comingSoon, coll }) {
   const featured = articles.find((a) => a.slug === featuredSlug);
   const rest = articles.filter((a) => a !== featured).slice(0, 6);
@@ -210,7 +213,7 @@ export function home({ clinics, areas, services, articles, faqs, topics, feature
     title: SEO.home[0],
     desc: SEO.home[1],
     ogTitle: `Find a clinic near you in KL, Selangor & beyond | ${SITE.name}`,
-    ogDesc: 'Clinics by neighbourhood with hours and directions, plus health awareness guides written for Malaysia.',
+    ogDesc: 'Clinics by neighbourhood with hours, directions and the panels they accept, plus guides to getting care in Malaysia.',
     image: 'kl-skyline', imageAlt: 'Kuala Lumpur skyline with Menara Kuala Lumpur',
     geo: { region: 'MY-14', place: 'Kuala Lumpur', pos: [3.139, 101.6869] },
     preload: preloadImg('kl-skyline', '(max-width: 960px) 100vw, 560px') + '\n',
@@ -226,7 +229,7 @@ ${clinics.length ? `<form class="finder" id="finder" role="search" aria-label="F
 <div class="finder__field"><span class="finder__label" id="finder-area-label">Near</span><select id="finder-area" name="area" aria-labelledby="finder-area-label" data-dropdown><option value="all">Anywhere</option>${filterGroups(clinics, areas).items.map((a) => `<option value="${a.slug}">${esc(a.label)}</option>`).join('')}</select></div>
 <button class="btn btn--sq" type="submit">Find clinics</button>
 </form>` : '<div class="cta-row"><a class="btn" href="/articles/">Read our guides</a><a class="btn btn--ghost" href="/contact/#list">List your clinic</a></div>'}
-<div class="trust"><span>Free to use</span><span aria-hidden="true">&middot;</span><span>${clinics.length ? 'Hours shown in Malaysia time' : 'KL clinics coming soon'}</span><span aria-hidden="true">&middot;</span><span>Updated ${longDate(SITE.updated).replace(/^\d+ /, '')}</span></div>
+<div class="trust"><span>Free to use</span><span aria-hidden="true">&middot;</span><span>${clinics.length ? 'Hours shown in Malaysia time' : 'KL clinics coming soon'}</span><span aria-hidden="true">&middot;</span><span>Updated ${longDate(lastUpdated(clinics, articles)).replace(/^\d+ /, '')}</span></div>
 </div>
 <div class="hero__media">
 ${img('kl-skyline', 'Kuala Lumpur skyline with Menara Kuala Lumpur under a blue sky', { eager: true, sizes: '(max-width: 960px) 100vw, 560px' })}
@@ -238,11 +241,11 @@ ${img('kl-skyline', 'Kuala Lumpur skyline with Menara Kuala Lumpur under a blue 
 <div class="aw__grid">
 <article class="aw__card aw__card--pink">
 <div class="stack g12">
-<span class="eyebrow">This month &middot; Pink October</span>
-<h2 id="aw-h">Breast cancer awareness: know your normal, and book a screening.</h2>
-<p>A monthly self-check takes five minutes. Find out when to start screening, and which subsidised programmes can help with a mammogram.</p>
+<span class="eyebrow">Panel clinics</span>
+<h2 id="aw-h">Have a medical card from work or your insurer? Find a clinic that takes it.</h2>
+<p>See which clinics list <a href="/clinics/aia-panel-clinics/">AIA</a>, <a href="/clinics/micare-panel-clinics/">MiCare</a>, <a href="/clinics/health-connect-panel-clinics/">Health Connect</a>, <a href="/clinics/perkeso-panel-clinics/">PERKESO</a> or <a href="/clinics/peka-b40-clinics/">PeKa B40</a> among their panels, and call ahead to confirm.</p>
 </div>
-<a class="btn btn--pink" href="/articles/breast-cancer-screening-malaysia/">Read the screening guide</a>
+<a class="btn btn--pink" href="/clinics/">Browse all clinics</a>
 </article>
 <article class="aw__card aw__card--mint">
 <span class="eyebrow">Seasonal &middot; Dengue</span>
@@ -334,7 +337,7 @@ ${faqs.map(([q, a], i) => `<details${i === 0 ? ' open' : ''}><summary>${esc(q)}<
 </div>
 </section>
 
-${newsletter('Awareness campaigns, screening reminders and new clinic listings. No spam.')}
+${newsletter('New clinic listings, panel updates and screening reminders. No spam.')}
 ` + footer(topics);
   write('index.html', html);
 }
