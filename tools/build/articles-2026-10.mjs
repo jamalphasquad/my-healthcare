@@ -101,27 +101,25 @@ ${figure('aesthetic-suite', 'A clean aesthetic treatment room with a treatment b
   /* ------------------------------------------------------------------ */
   {
     slug: 'weight-loss-injections-malaysia',
-    title: 'Weight-loss injections in Malaysia: what Ozempic, Wegovy and Mounjaro can and can’t do',
+    title: 'Weight-loss injections in Malaysia: which are registered, who qualifies and how to get them safely',
     crumb: 'Weight-loss injections in Malaysia',
-    desc: 'Which weight-loss injections are registered in Malaysia, who they are for, side effects, and why buying pens online is risky. Updated October 2026.',
-    excerpt: 'Only some of these injections are registered for weight loss in Malaysia, and they are meant for people with obesity or weight-related conditions. Side effects are common, and “slimming pens” sold online can be fake.',
-    standfirst: 'Weight-loss injections are among the most searched health topics in Malaysia. Only some are registered for weight loss here, they are prescription medicines meant for people with obesity, and most people regain weight after stopping. Pens sold online or in salons may be fake.',
-    cat: 'weight', catLabel: 'Weight & metabolism', published: PUB, modified: '2026-11-22', author: AUTHOR, news: true, medical: true,
+    desc: 'Which weight-loss injections are registered in Malaysia, who qualifies, how to get a prescription, what to ask about cost, and how to spot fake pens sold online.',
+    excerpt: 'Wegovy, Saxenda and Mounjaro are registered for weight management in Malaysia, and only a doctor can prescribe them. Who qualifies, how to get a prescription, what to ask about cost, and why “slimming pens” sold online can be fake.',
+    standfirst: 'Weight-loss injections are among the most searched health topics in Malaysia. Only some are registered for weight loss here, they are prescription medicines meant for people with obesity, and pens sold online or in salons may be fake. This guide explains which ones are registered, who can get them, and how to get them through a doctor.',
+    cat: 'weight', catLabel: 'Weight & metabolism', published: PUB, modified: '2026-12-01', author: AUTHOR, news: true, medical: true,
     about: ['Obesity', 'Obesiti'],
     image: 'waist-measurement', imageAlt: 'A man measuring his waist with a tape measure',
     keyPoints: [
-      'These are GLP-1 medicines, such as semaglutide, liraglutide and tirzepatide, and they are prescription-only in Malaysia. Only a registered doctor can prescribe them.',
-      'Wegovy, Saxenda and Mounjaro are registered for weight management. Ozempic is registered for type 2 diabetes, not weight loss.',
+      'Wegovy, Saxenda and Mounjaro are registered in Malaysia for weight management. Ozempic is registered for type 2 diabetes, not weight loss.',
+      'They are prescription-only. Only a registered doctor can supply them, or a pharmacist with a doctor’s prescription.',
       'They are meant for adults with a BMI of 30 or more, or 27 or more with a weight-related condition, alongside diet and exercise.',
-      'Mounjaro (tirzepatide) works on two gut hormones, GIP and GLP-1, and led to more weight loss than semaglutide in a head-to-head trial.',
+      'Any registered GP can assess you. Ask for the full cost first: the pen at your dose, consultation and follow-up fees, and any blood tests.',
       'There is no Mounjaro pill, and the weight-loss pills approved in the US are not registered in Malaysia.',
-      'Stomach side effects are common, and most people regain weight after stopping.',
       'Never buy “slimming pens” online or from salons. In 2026 MOH raided sellers and removed hundreds of listings.',
     ],
     sections: [
-      { id: 'what', h: 'What these injections are', html: `<p>Ozempic, Wegovy and Mounjaro belong to a group of medicines that copy a gut hormone called GLP-1. Tirzepatide, the medicine in Mounjaro, also copies a second one, GIP. They make you feel full sooner, slow down how fast the stomach empties and help control blood sugar. Most are injected once a week with a pre-filled pen.</p>
-<p>In Malaysia they are Group B poisons under the Poisons Act 1952. Only a registered doctor can supply them, or a pharmacist with a doctor’s prescription, and selling them any other way is an offence.</p>` },
-      { id: 'registered', h: 'Which ones are registered in Malaysia?', tocLabel: 'Which are registered', html: `<p>Every medicine sold legally in Malaysia has a registration number starting with <strong>MAL</strong>, listed by the National Pharmaceutical Regulatory Agency (NPRA). In October 2026 the register showed:</p>
+      { id: 'registered', h: 'Which ones are registered in Malaysia?', tocLabel: 'Which are registered', html: `<p>Ozempic, Wegovy, Saxenda and Mounjaro belong to a group of medicines (GLP-1 medicines) that copy gut hormones and make you feel full sooner. In Malaysia they are Group B poisons under the Poisons Act 1952. Only a registered doctor can supply them, or a pharmacist with a doctor’s prescription, and selling them any other way is an offence.</p>
+<p>Every medicine sold legally in Malaysia has a registration number starting with <strong>MAL</strong>, listed by the National Pharmaceutical Regulatory Agency (NPRA). In October 2026 the register showed:</p>
 <div class="table-wrap"><table>
 <thead><tr><th>Medicine (active ingredient)</th><th>Registered in Malaysia for</th></tr></thead>
 <tbody>
@@ -133,16 +131,18 @@ ${figure('aesthetic-suite', 'A clean aesthetic treatment room with a treatment b
 <tr><td>Zepbound (tirzepatide)</td><td>Not registered in Malaysia</td></tr>
 </tbody></table></div>
 <p>Registrations change, and you can check any product yourself on the NPRA’s <a href="https://quest3plus.bpfk.gov.my/pmo2/index.php" target="_blank" rel="noopener">QUEST3+ product search</a>.</p>` },
-      { id: 'who', h: 'Who are they for?', html: `<p>According to the National Health and Morbidity Survey 2023, 54.4% of Malaysian adults are overweight or obese. These medicines aren’t meant for losing a few kilos before a holiday, and the registered labels allow them only for adults with:</p>
+      { id: 'who', h: 'Who can get them?', tocLabel: 'Who qualifies', html: `<p>According to the National Health and Morbidity Survey 2023, 54.4% of Malaysian adults are overweight or obese. These medicines aren’t meant for losing a few kilos before a holiday, and the registered labels allow them only for adults with:</p>
 <ul><li>a body mass index (BMI) of 30 or more, or</li><li>a BMI of 27 or more with at least one weight-related condition, such as prediabetes or type 2 diabetes, high blood pressure, high cholesterol, sleep apnoea or heart disease.</li></ul>
-<p>Malaysia’s Clinical Practice Guidelines on obesity (2023) define obesity in Asians at a lower BMI, 27.5 and above. They recommend medicines only alongside diet, physical activity and behaviour change, with a doctor supervising.</p>
+<p>Malaysia’s Clinical Practice Guidelines on obesity (2023) define obesity in Asians at a lower BMI, 27.5 and above. They recommend medicines only alongside diet, physical activity and behaviour change, with a doctor supervising.</p>` },
+      { id: 'prescription', h: 'How to get a prescription, and what to ask about cost', tocLabel: 'Getting a prescription', html: `<p>Any registered GP can assess your weight and health and discuss whether treatment would suit you. A doctor will usually ask about your weight history, eating habits, activity, sleep and other medicines. They will measure your weight, waist and blood pressure, and may order blood tests for blood sugar, cholesterol, and liver and kidney function. If a medicine suits you, it starts at a low dose and goes up slowly, with follow-up visits to check side effects and progress.</p>
+<p>Prices differ between clinics and between doses, so ask for the full cost before you start:</p>
+<ul>
+<li>the price of each pen at the dose you will start on, and at the dose you are likely to stay on</li>
+<li>consultation and follow-up fees</li>
+<li>any blood tests</li>
+</ul>
+<p>A weight-management plan should also cover food, movement and sleep, and set out what success looks like for you. For some people with a very high BMI, the doctor may discuss bariatric surgery.</p>
 ${figure('doctor-notes', 'A doctor writing notes on a clipboard during a consultation', 'A doctor will check your weight history, other conditions and medicines before suggesting any treatment.')}` },
-      { id: 'results', h: 'How much weight do people lose?', tocLabel: 'Expected results', html: `<p>In the main clinical trials, adults taking semaglutide 2.4 mg lost about 15% of their body weight on average over 68 weeks, against about 2% on placebo. In the tirzepatide trial, people on the highest dose lost about 21% on average over 72 weeks. Results vary a lot from person to person, and they depend on staying on treatment and keeping up healthy habits.</p>
-<p>Weight tends to come back after stopping. In one study, people regained about two-thirds of the weight they had lost within a year of stopping semaglutide. In a tirzepatide study, people switched to placebo regained about 15% of their body weight over the following year, while those who stayed on it kept losing weight. For this reason many doctors treat obesity as a long-term condition, like high blood pressure.</p>` },
-      { id: 'mounjaro', h: 'Mounjaro: what it is used for and how it works', tocLabel: 'About Mounjaro', html: `<p>In Malaysia, Mounjaro (tirzepatide) is registered for adults with type 2 diabetes. It is also registered for weight management in adults with a BMI of 30 or more, or 27 to 30 with at least one weight-related condition such as high blood pressure, high cholesterol, sleep apnoea, heart disease, prediabetes or type 2 diabetes.</p>
-<p>Most medicines in this group copy one gut hormone, GLP-1. Tirzepatide acts on two, GIP and GLP-1, which together reduce appetite, make you feel full sooner and improve blood sugar control.</p>
-<p>It is one injection under the skin once a week. Treatment starts at 2.5 mg and goes up in steps every 4 weeks or more, to a usual maintenance dose of 5, 10 or 15 mg. Raising the dose slowly helps limit stomach side effects.</p>
-<p>In the main weight-loss trial, adults on the highest dose lost about 21% of their body weight over 72 weeks, against about 3% on placebo. In a 2025 trial that compared the two directly, people on tirzepatide lost 20.2% of their weight and people on semaglutide lost 13.7%.</p>` },
       { id: 'compare', h: 'Mounjaro vs Wegovy vs Saxenda', tocLabel: 'Mounjaro vs Saxenda', html: `<div class="table-wrap"><table>
 <thead><tr><th></th><th>Mounjaro</th><th>Wegovy</th><th>Saxenda</th></tr></thead>
 <tbody>
@@ -152,7 +152,8 @@ ${figure('doctor-notes', 'A doctor writing notes on a clipboard during a consult
 <tr><td>Average weight loss in main trial</td><td>About 21% over 72 weeks (highest dose)</td><td>About 15% over 68 weeks</td><td>8.4 kg vs 2.8 kg on placebo over 56 weeks</td></tr>
 <tr><td>Teenagers</td><td>Adults only</td><td>Check with your doctor</td><td>Registered from age 12 (over 60 kg)</td></tr>
 </tbody></table></div>
-<p>Saxenda is an older, daily injection with smaller average weight loss. Mounjaro is weekly and led to more weight loss in trials. Which suits you depends on your other conditions, how well you tolerate side effects, availability and cost. A generic liraglutide was registered in Malaysia in October 2026, which may bring the price of that option down. The Saxenda label advises stopping if you haven’t lost at least 5% of your weight after 12 weeks on the full dose.</p>` },
+<p>Which suits you depends on your other conditions, how well you tolerate side effects, availability and cost. A generic liraglutide was registered in Malaysia in October 2026, which may bring the price of that option down.</p>
+<p>Weight tends to come back after stopping. In one study, people regained about two-thirds of the weight they had lost within a year of stopping semaglutide. For this reason many doctors treat obesity as a long-term condition, like high blood pressure.</p>` },
       { id: 'pill', h: 'Is there a Mounjaro pill?', tocLabel: 'Is there a pill?', html: `<p>No. Mounjaro comes only as an injection, in pens and vials, and there is no tablet form of tirzepatide.</p>
 <p>Weight-loss pills in this group do exist in other countries, but none is registered in Malaysia:</p>
 <ul>
@@ -161,17 +162,6 @@ ${figure('doctor-notes', 'A doctor writing notes on a clipboard during a consult
 <li>In Malaysia, oral semaglutide tablets are registered only for type 2 diabetes, at lower doses.</li>
 </ul>
 <p>Any “Mounjaro pill” or “tirzepatide tablet” sold online is not a registered product, so don’t take it.</p>` },
-      { id: 'side-effects', h: 'Side effects and safety', html: `<p>Stomach and gut side effects are the most common, especially when you start or when the dose goes up. In the semaglutide weight-management trials:</p>
-<ul><li>Nausea: 44% (vs 16% on placebo)</li><li>Diarrhoea: 30%</li><li>Vomiting: 25%</li><li>Constipation: 24%</li></ul>
-<p>Rarer but serious risks include inflammation of the pancreas (pancreatitis), gallstones, hair loss and losing muscle along with fat. These medicines are not for use in pregnancy, and the product information advises stopping them before a planned pregnancy. The US labels say people with a personal or family history of a rare thyroid cancer, medullary thyroid carcinoma, should not use semaglutide or tirzepatide.</p>
-<p>Mounjaro’s Malaysian product information lists nausea and diarrhoea as very common. Vomiting, constipation, indigestion, stomach pain, bloating, reduced appetite, tiredness, dizziness, hair loss and reactions where you inject are common. Other things to know:</p>
-<ul>
-<li>Low blood sugar is more likely if you also take insulin or a sulphonylurea for diabetes, and your doctor may lower those doses.</li>
-<li>Dehydration from vomiting or diarrhoea can harm the kidneys, so drink enough fluids.</li>
-<li>Tell the doctor you take it before any surgery or sedation, because there is a risk of breathing in stomach contents under anaesthesia.</li>
-<li>Use effective contraception during treatment, and stop at least a month before a planned pregnancy. Tirzepatide can lower the level of the contraceptive pill in your blood. The US label advises adding a barrier method for 4 weeks after starting and after each dose increase, so ask your doctor.</li>
-</ul>
-<div class="box box--pink" role="note"><span class="box__title">See a doctor urgently if you have</span><ul><li>Severe, persistent stomach pain, sometimes spreading to the back</li><li>Repeated vomiting and signs of dehydration</li><li>Yellowing of the skin or eyes</li></ul></div>` },
       { id: 'online', h: 'Why “slimming pens” sold online are risky', tocLabel: 'The risk of buying online', html: `<p>In August 2026, the Ministry of Health warned the public about “pen kurus” sold online that claim to contain retatrutide, an experimental medicine not approved anywhere in the world. Between January and July 2026, its Pharmacy Enforcement Division carried out 30 raids on weight-loss products, 17 of them involving online sales, and seized goods worth RM477,142. It also took down 209 e-commerce listings. In April 2026, customs officers at KLIA seized more than 12,000 units of unregistered injections labelled “Tirzide” and believed to contain tirzepatide.</p>
 <p>A pen bought outside a clinic or pharmacy may be fake, unregistered, badly stored or the wrong dose. To protect yourself:</p>
 <ul>
@@ -180,8 +170,15 @@ ${figure('doctor-notes', 'A doctor writing notes on a clipboard during a consult
 <li>Check the hologram security label (FarmaTag) with the FarmaChecker feature in the MyUBAT app.</li>
 <li>Don’t buy from sellers on social media, e-commerce sites or in beauty salons.</li>
 </ul>` },
-      { id: 'consultation', h: 'What to expect when you see a doctor', html: `<p>A doctor will usually ask about your weight history, eating habits, activity, sleep and other medicines. They will measure your weight, waist and blood pressure, and may order blood tests for blood sugar, cholesterol, and liver and kidney function. If a medicine suits you, it starts at a low dose and goes up slowly, with follow-up visits to check side effects and progress.</p>
-<p>A weight-management plan should also cover food, movement and sleep, and set out what success looks like for you. For some people with a very high BMI, the doctor may discuss bariatric surgery.</p>` },
+      { id: 'side-effects', h: 'Side effects to know about', tocLabel: 'Side effects', html: `<p>Stomach and gut side effects are the most common, especially when you start or when the dose goes up: nausea, diarrhoea, vomiting and constipation. Rarer but serious risks include inflammation of the pancreas (pancreatitis), gallstones, hair loss and losing muscle along with fat.</p>
+<p>Tell the doctor who prescribes them:</p>
+<ul>
+<li>if you take insulin or a sulphonylurea for diabetes, as low blood sugar is more likely</li>
+<li>if you are pregnant or planning a pregnancy, as these medicines are not for use in pregnancy, and tirzepatide can lower the level of the contraceptive pill in your blood</li>
+<li>before any surgery or sedation, because there is a risk of breathing in stomach contents under anaesthesia</li>
+<li>if you or a family member has had medullary thyroid carcinoma, a rare thyroid cancer</li>
+</ul>
+<div class="box box--pink" role="note"><span class="box__title">See a doctor urgently if you have</span><ul><li>Severe, persistent stomach pain, sometimes spreading to the back</li><li>Repeated vomiting and signs of dehydration</li><li>Yellowing of the skin or eyes</li></ul></div>` },
     ],
     clinicsMode: 'directory',
     clinicsHeading: 'Where to talk to a doctor about your weight',
@@ -191,11 +188,11 @@ ${figure('doctor-notes', 'A doctor writing notes on a clipboard during a consult
     faqs: [
       ['Is Ozempic approved for weight loss in Malaysia?', 'No. In Malaysia, Ozempic is registered for type 2 diabetes. Wegovy, which contains a higher dose of the same medicine (semaglutide), is the version registered for weight management.'],
       ['Is Mounjaro available for weight loss in Malaysia?', 'Yes. Mounjaro (tirzepatide) is registered in Malaysia, and its current product information covers weight management as well as type 2 diabetes. It is prescription-only, so a doctor must assess you first.'],
+      ['How do I get a prescription for weight-loss injections?', 'See a registered GP. They will check your BMI, weight-related conditions and other medicines, and may order blood tests. The registered labels allow these medicines for adults with a BMI of 30 or more, or 27 or more with a weight-related condition.'],
+      ['How much do weight-loss injections cost in Malaysia?', 'Prices differ between clinics and between doses. Before you start, ask for the price of each pen at your starting dose and at the dose you are likely to stay on, plus consultation, follow-up and blood test fees.'],
       ['Can I buy weight-loss injections online in Malaysia?', 'You shouldn’t. These medicines are Group B poisons that need a prescription, and in 2026 the Ministry of Health raided sellers and removed online listings. Pens sold online may be fake or unregistered.'],
-      ['What is Mounjaro used for?', 'In Malaysia, Mounjaro (tirzepatide) is registered for adults with type 2 diabetes, and for weight management in adults with a BMI of 30 or more, or 27 or more with a weight-related condition. It is a once-weekly injection that needs a prescription.'],
       ['Is there a Mounjaro pill?', 'No. Mounjaro comes only as an injection. Weight-loss pills such as orforglipron and oral semaglutide 25 mg are approved in the US but not registered in Malaysia, so any “Mounjaro pill” sold online is not genuine.'],
       ['Saxenda vs Mounjaro: which is better?', 'Mounjaro is a weekly injection that led to more weight loss in trials (about 21% vs about 8%). Saxenda is a daily injection and is also registered for some teenagers. The right choice depends on your health, side effects and cost, so discuss it with your doctor.'],
-      ['What are the side effects of Mounjaro?', 'The most common are nausea, diarrhoea, vomiting, constipation, indigestion and reduced appetite, especially when you start or when the dose goes up. Rarer but serious risks include pancreatitis, gallbladder problems and dehydration that affects the kidneys.'],
       ['Will I regain weight if I stop the injections?', 'Many people do. In studies, much of the weight lost often came back within a year of stopping, which is why doctors pair these medicines with long-term changes to diet and activity.'],
     ],
     sources: [
@@ -210,7 +207,6 @@ ${figure('doctor-notes', 'A doctor writing notes on a clipboard during a consult
       ['Sinar Daily — Online weight-loss drugs evade Malaysia’s prescription laws (5 Mar 2026)', 'https://www.sinardaily.my/article/734317/focus/exclusives/online-weight-loss-drugs-evade-malaysias-prescription-laws'],
       ['NEJM — Once-weekly semaglutide in adults with overweight or obesity (STEP 1, 2021)', 'https://www.nejm.org/doi/full/10.1056/NEJMoa2032183'],
       ['NEJM — Tirzepatide once weekly for the treatment of obesity (SURMOUNT-1, 2022)', 'https://www.nejm.org/doi/full/10.1056/NEJMoa2206038'],
-      ['NEJM — Tirzepatide as compared with semaglutide for the treatment of obesity (SURMOUNT-5, 2025)', 'https://doi.org/10.1056/NEJMoa2416394'],
       ['NEJM — A randomized, controlled trial of 3.0 mg of liraglutide in weight management (SCALE, 2015)', 'https://www.nejm.org/doi/full/10.1056/NEJMoa1411892'],
       ['Kosmo — Unregistered medicines worth RM7.7 million seized at KLIA (28 Apr 2026)', 'https://www.kosmo.com.my/2026/04/28/akps-tumpas-penyeludupan-ubat-tidak-berdaftar-bernilai-rm7-7-juta/'],
       ['BioSpace — FDA approves orforglipron (1 Apr 2026)', 'https://www.biospace.com/press-releases/fda-approves-lillys-foundayo-orforglipron-the-only-glp-1-pill-for-weight-loss-that-can-be-taken-any-time-of-day-without-food-or-water-restrictions'],
@@ -218,7 +214,7 @@ ${figure('doctor-notes', 'A doctor writing notes on a clipboard during a consult
       ['Wilding et al. — Weight regain after withdrawal of semaglutide (STEP 1 extension, 2022)', 'https://discovery.ucl.ac.uk/id/eprint/10149199/'],
       ['NHS — Semaglutide', 'https://www.nhs.uk/medicines/semaglutide/'],
     ],
-    related: ['bmi-calculator-malaysia', 'pcos-malaysia', 'thyroid-hyperthyroidism-hypothyroidism-malaysia'],
+    related: ['skin-boosters-malaysia', 'pico-laser-melasma-malaysia', 'free-health-screening-malaysia'],
   },
 
   /* ------------------------------------------------------------------ */

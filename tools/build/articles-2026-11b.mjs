@@ -344,93 +344,72 @@ ${figure('doctor-notes', 'A doctor in blue gloves writing notes on a clipboard',
   /* ------------------------------------------------------------------ */
   {
     slug: 'syphilis-sti-testing-malaysia',
-    title: 'Syphilis (sifilis) and STI testing in Malaysia: symptoms, tests, treatment and where to get checked',
+    title: 'Syphilis (sifilis) and STI testing in Malaysia: where to get a confidential test and what the results mean',
     crumb: 'Syphilis and STI testing',
-    desc: 'Syphilis (sifilis) symptoms by stage, the painless sore and the rash, blood tests and what they mean, treatment, plus gonorrhoea, chlamydia and where to get a confidential STI test.',
-    excerpt: 'Syphilis often starts with a painless sore that heals on its own, so many people don’t know they have it. Its stages and symptoms, how the blood tests work, the treatment, the signs of gonorrhoea and chlamydia, and where to get a confidential STI test in Malaysia.',
-    standfirst: 'Syphilis (sifilis, sometimes called raja singa) is a bacterial infection spread mainly through sex. It is easy to cure with antibiotics, but its early signs are easy to miss, and untreated it can damage the brain, eyes, heart and an unborn baby. Malaysia recorded more than 4,600 new syphilis cases in 2022. Here is what to look out for, and how to get tested.',
-    cat: 'prevention', catLabel: 'Prevention', published: PUB, modified: PUB, author: AUTHOR, news: false, medical: true,
-    about: ['Syphilis', 'Sexually transmitted infections', 'Gonorrhoea'],
+    desc: 'Where to get a confidential STI test in Malaysia, what a full screen for syphilis, HIV, gonorrhoea and chlamydia includes, who should test, and what the results mean.',
+    excerpt: 'You can get a confidential test for syphilis and other STIs at government health clinics, private GP clinics and some community clinics. Where to go, who should test and how often, what a full STI screen includes, and what the syphilis blood test results mean.',
+    standfirst: 'Syphilis (sifilis, sometimes called raja singa), gonorrhoea and chlamydia are easy to cure, but they often cause no symptoms, so testing is the only way to know. Malaysia recorded more than 4,600 new syphilis cases in 2022. Here is where to get a confidential test, what it involves and what happens next.',
+    cat: 'prevention', catLabel: 'Prevention', published: PUB, modified: '2026-12-01', author: AUTHOR, news: false, medical: true,
+    about: ['STI testing', 'Syphilis', 'Sexually transmitted infections'],
     image: 'blood-sample', imageAlt: 'A blood sample tube being prepared for testing',
     keyPoints: [
-      'Syphilis usually starts with a firm, painless sore where the infection entered, which heals by itself within 3 to 6 weeks even without treatment.',
-      'Weeks later, a non-itchy rash can appear, often on the palms and soles, with fever and swollen glands. Then the infection can stay hidden for years.',
-      'It is diagnosed with blood tests and cured with penicillin injections. One type of test can stay positive for life even after cure.',
-      'Gonorrhoea and chlamydia often cause no symptoms, especially in women, but can cause infertility. They are found with a urine test or swab.',
-      'You can get a confidential STI test at government health clinics and private GP clinics. Partners need testing and treatment too.',
+      'You can get a confidential STI test at government health clinics (Klinik Kesihatan), private GP clinics and some community clinics.',
+      'A full STI screen usually means a blood test for syphilis and HIV, plus a urine test or swabs for gonorrhoea and chlamydia.',
+      'Test if you have symptoms, after condomless sex with a new partner, or if a partner has an STI. Test at least yearly if you have several partners.',
+      'One type of syphilis blood test (such as TPHA) usually stays positive for life, even after cure, so it is read together with a VDRL or RPR test.',
+      'Syphilis is cured with penicillin injections, and gonorrhoea and chlamydia with antibiotics. Partners need testing and treatment too.',
     ],
     sections: [
-      { id: 'malaysia', h: 'Syphilis and STIs in Malaysia', tocLabel: 'In Malaysia', html: `<p>In 2022, Malaysia recorded <strong>4,669 new cases of syphilis</strong> and <strong>1,819 of gonorrhoea</strong>, according to figures given to Parliament by the Health Minister. About 1 in 15 syphilis cases and more than 1 in 5 gonorrhoea cases were in people under 21. Both are notifiable diseases under the Prevention and Control of Infectious Diseases Act 1988, so doctors must report cases to the Ministry of Health, which keeps them confidential.</p>
-<p>Malaysia screens almost all pregnant women for syphilis and HIV. In October 2026 it kept its World Health Organization validation for eliminating mother-to-child transmission of both infections, which it first achieved in 2018, the first country in the Western Pacific to do so.</p>` },
-      { id: 'stages', h: 'Syphilis symptoms by stage', tocLabel: 'Symptoms by stage', html: `<p>Symptoms usually start about <strong>3 weeks</strong> after infection, but can take anywhere from 10 days to 3 months.</p>
-<div class="table-wrap"><table>
-<thead><tr><th>Stage</th><th>What happens</th></tr></thead>
-<tbody>
-<tr><td>Primary</td><td>A firm, round, usually <strong>painless sore</strong> (chancre) on the penis, vagina, anus or mouth. It is easy to miss and heals by itself in 3 to 6 weeks, but the infection remains.</td></tr>
-<tr><td>Secondary</td><td>A few weeks to months later: a <strong>rash that usually doesn’t itch</strong>, often on the palms of the hands and soles of the feet, with fever, tiredness, swollen glands, sore throat or patchy hair loss. It also clears without treatment.</td></tr>
-<tr><td>Latent</td><td>No symptoms, sometimes for many years. Many people stay in this stage for life, but can still pass syphilis to a baby during pregnancy.</td></tr>
-<tr><td>Tertiary</td><td>10 to 30 years later in some untreated people: damage to the heart, brain, nerves and other organs.</td></tr>
-</tbody></table></div>
-<p>At <strong>any stage</strong>, syphilis can spread to the brain and nerves (neurosyphilis), the eyes or the ears. Get help urgently for sudden changes in vision or hearing, a severe headache, confusion or weakness.</p>
-<p>Syphilis is most infectious in the first two stages, through direct contact with the sore or rash during vaginal, anal or oral sex.</p>` },
-      { id: 'testing', h: 'Syphilis tests and what they mean', tocLabel: 'Testing', html: `<p>Syphilis is diagnosed with a <strong>blood test</strong>. Two kinds are used together:</p>
-<ul>
-<li><strong>Treponemal tests</strong> (such as TPHA, TPPA or an EIA test) detect antibodies to the syphilis bacterium. Once positive, they <strong>usually stay positive for life</strong>, even after successful treatment. A positive result on its own can mean a past, treated infection.</li>
-<li><strong>Non-treponemal tests</strong> (VDRL or RPR) measure how active the infection is. The level falls after treatment, so doctors use it to check that treatment has worked.</li>
-</ul>
-<p><strong>Rapid tests</strong> using a finger-prick of blood give a result within minutes, so treatment can sometimes start on the same visit.</p>
-<p><strong>Timing:</strong> antibodies may not show up until a few weeks after infection. If you test soon after a risk and the result is negative, the doctor may ask you to repeat it later. If you have a sore, the doctor may also test the sore itself.</p>
-<p>Anyone with syphilis should also be tested for HIV, as the two often go together.</p>` },
-      { id: 'treatment', h: 'Syphilis treatment', tocLabel: 'Treatment', html: `<p>Under the Ministry of Health’s antibiotic guideline:</p>
-<ul>
-<li><strong>Early syphilis</strong> (infected within about the past 2 years) is treated with a <strong>single injection of benzathine penicillin</strong>.</li>
-<li><strong>Late or latent syphilis</strong> of unknown duration needs <strong>one injection a week for 3 weeks</strong>.</li>
-<li>People allergic to penicillin can take <strong>doxycycline tablets</strong> for 2 to 4 weeks, except in pregnancy, when penicillin is needed.</li>
-<li>Neurosyphilis is treated in hospital with penicillin through a drip.</li>
-</ul>
-<p>Some people get a fever, headache and aches within a day of the first injection, as the bacteria die. This settles within a day and isn’t an allergy.</p>
-<p><strong>After treatment:</strong></p>
-<ul>
-<li>Don’t have sex until you and your partner have finished treatment and the sore or rash has gone. The NHS advises waiting 2 weeks after treatment ends.</li>
-<li>Go back for <strong>repeat blood tests</strong>, usually at 6 and 12 months, to make sure the infection has cleared.</li>
-<li>Recent sexual partners need testing and treatment, even if they feel well. The clinic can help you tell them.</li>
-<li>Treatment doesn’t make you immune. You can catch syphilis again.</li>
-</ul>` },
-      { id: 'others', h: 'Gonorrhoea and chlamydia', tocLabel: 'Gonorrhoea and chlamydia', html: `<p>These are the other common bacterial STIs. Both are often <strong>silent</strong>, especially in women.</p>
-<div class="table-wrap"><table>
-<thead><tr><th></th><th>Gonorrhoea (kencing nanah)</th><th>Chlamydia</th></tr></thead>
-<tbody>
-<tr><td>Typical symptoms</td><td>Pus-like discharge from the penis and burning when passing urine in men. Most women have no symptoms, or unusual discharge.</td><td>Often none. Sometimes discharge, burning when passing urine, bleeding after sex or pain in the testicles.</td></tr>
-<tr><td>Test</td><td>Urine test for men, or a swab, which women can often take themselves</td><td>Urine test or swab</td></tr>
-<tr><td>Treatment</td><td>An antibiotic injection (ceftriaxone)</td><td>A course of antibiotic tablets</td></tr>
-</tbody></table></div>
-<ul>
-<li>Untreated, both can cause <strong>pelvic inflammatory disease</strong>, ectopic pregnancy and <strong>infertility</strong>, and can be passed to a baby at birth.</li>
-<li>Throat and rectal infections are common and usually cause no symptoms, so tell the doctor what kind of sex you have had, so they can test the right places.</li>
-<li>Gonorrhoea is becoming <strong>resistant to antibiotics</strong>, including in Southeast Asia. Don’t take leftover antibiotics or buy them without a prescription: see a doctor and go back for a test of cure if advised.</li>
-</ul>` },
       { id: 'where-to-go', h: 'Where to get a confidential STI test in Malaysia', tocLabel: 'Where to get tested', html: `<ul>
-<li><strong>Government health clinics (Klinik Kesihatan):</strong> outpatient fees for Malaysians are very low. Many clinics test for syphilis and HIV, and some offer free HIV PrEP.</li>
-<li><strong>Private GP clinics:</strong> you can usually be seen quickly, including in the evening. Ask for an “STI screen” and say which infections you want tested.</li>
-<li><strong>Community and NGO clinics</strong> offer testing and support in some cities, and HIV self-test kits are sold at pharmacies.</li>
+<li>Government health clinics (Klinik Kesihatan): outpatient fees for Malaysians are very low. Many clinics test for syphilis and HIV, and some offer free HIV PrEP.</li>
+<li>Private GP clinics: you can usually be seen quickly, including in the evening. Ask for an “STI screen” and say which infections you want tested.</li>
+<li>Community and NGO clinics offer testing and support in some cities, and HIV self-test kits are sold at pharmacies.</li>
 </ul>
-<p><strong>Confidentiality:</strong> doctors must keep your medical information confidential. Notifying the Ministry of Health is for public health and isn’t shared with your employer or family.</p>
-<p><strong>Who should test, and when:</strong></p>
-<ul>
-<li>anyone with symptoms such as a sore, rash, discharge or burning</li>
+<p>Doctors must keep your medical information confidential. Syphilis and gonorrhoea are notifiable diseases under the Prevention and Control of Infectious Diseases Act 1988, so doctors report cases to the Ministry of Health, but this is for public health and isn’t shared with your employer or family.</p>` },
+      { id: 'who', h: 'Who should get tested, and when', tocLabel: 'Who should test', html: `<ul>
+<li>anyone with symptoms such as a sore, rash, discharge or burning (<a href="#symptoms">see below</a>)</li>
 <li>after condomless sex with a new or casual partner</li>
 <li>if a partner has an STI</li>
 <li>at least yearly if you have several partners, and every 3 to 6 months for men who have sex with men at higher risk</li>
 <li>in pregnancy, at the first antenatal visit, which is routine in Malaysia</li>
 </ul>
+<p>People taking HIV PrEP have regular STI tests as part of their PrEP care, because PrEP doesn’t protect against other STIs.</p>` },
+      { id: 'screen', h: 'What a full STI screen includes', tocLabel: 'What the screen includes', html: `<ul>
+<li>A blood test for syphilis and HIV. Rapid finger-prick tests give a result within minutes, so treatment can sometimes start on the same visit.</li>
+<li>A urine test (usually for men) or a swab, which women can often take themselves, for gonorrhoea and chlamydia.</li>
+<li>Throat or rectal swabs, depending on the kind of sex you have had. Infections there are common and usually cause no symptoms, so tell the doctor what kind of sex you have had, so they can test the right places.</li>
+</ul>
+<p>Antibodies may not show up until a few weeks after infection. If you test soon after a risk and the result is negative, the doctor may ask you to repeat it later. If you have a sore, the doctor may also test the sore itself.</p>
 ${figure('doctor-notes', 'A doctor in blue gloves writing notes on a clipboard', 'A full STI screen usually means a blood test for syphilis and HIV, plus a urine test or swabs for gonorrhoea and chlamydia.')}` },
-      { id: 'prevention', h: 'Prevention', tocLabel: 'Prevention', html: `<ul>
-<li><strong>Use condoms</strong> every time, for vaginal, anal and oral sex. They greatly reduce, but don’t remove, the risk of syphilis, as sores can be on skin a condom doesn’t cover.</li>
-<li><strong>Test regularly</strong> if you have new or several partners, and encourage partners to test.</li>
-<li><strong>HIV PrEP</strong> prevents HIV but not other STIs, so regular STI testing is part of PrEP care.</li>
-<li>In May 2026 the World Health Organization recommended <strong>doxy-PEP</strong>, a dose of doxycycline after sex, for some men who have sex with men and transgender women at high risk. It isn’t part of Ministry of Health policy in Malaysia, so discuss it with a doctor rather than self-medicating.</li>
-<li>The <strong>hepatitis B</strong> and <strong>HPV</strong> vaccines protect against two other sexually transmitted infections. See our guides to hepatitis B and the <a href="/articles/hpv-vaccine-malaysia/">HPV vaccine</a>.</li>
+      { id: 'testing', h: 'Syphilis test results explained', tocLabel: 'Syphilis results', html: `<p>Syphilis is diagnosed with a blood test. Two kinds are used together:</p>
+<ul>
+<li>Treponemal tests (such as TPHA, TPPA or an EIA test) detect antibodies to the syphilis bacterium. Once positive, they <strong>usually stay positive for life</strong>, even after successful treatment. A positive result on its own can mean a past, treated infection.</li>
+<li>Non-treponemal tests (VDRL or RPR) measure how active the infection is. The level falls after treatment, so doctors use it to check that treatment has worked.</li>
+</ul>
+<p>Anyone with syphilis should also be tested for HIV, as the two often go together.</p>` },
+      { id: 'positive', h: 'If you test positive', tocLabel: 'If you test positive', html: `<p>Treatment is usually given at the clinic:</p>
+<ul>
+<li>Syphilis is cured with penicillin injections. Early syphilis needs a single injection, and late or latent syphilis one injection a week for 3 weeks. People allergic to penicillin can take doxycycline tablets, except in pregnancy.</li>
+<li>Gonorrhoea is treated with an antibiotic injection (ceftriaxone), and chlamydia with a course of antibiotic tablets.</li>
+</ul>
+<p>Gonorrhoea is becoming resistant to antibiotics, including in Southeast Asia. Don’t take leftover antibiotics or buy them without a prescription: see a doctor and go back for a test of cure if advised.</p>
+<p>After treatment:</p>
+<ul>
+<li>Don’t have sex until you and your partner have finished treatment and the sore or rash has gone. The NHS advises waiting 2 weeks after treatment ends.</li>
+<li>Go back for repeat blood tests after syphilis treatment, usually at 6 and 12 months, to make sure the infection has cleared.</li>
+<li>Recent sexual partners need testing and treatment, even if they feel well. The clinic can help you tell them.</li>
+<li>Treatment doesn’t make you immune. You can catch syphilis again.</li>
 </ul>` },
+      { id: 'symptoms', h: 'Signs that mean you should get tested', tocLabel: 'Signs to test for', html: `<ul>
+<li>A firm, round, usually painless sore on the penis, vagina, anus or mouth, about 3 weeks after infection. It heals by itself in 3 to 6 weeks, but the syphilis remains.</li>
+<li>A rash that usually doesn’t itch, often on the palms of the hands and soles of the feet, a few weeks to months later.</li>
+<li>Discharge from the penis or vagina, burning when passing urine, bleeding after sex or pain in the testicles, which can be signs of gonorrhoea or chlamydia.</li>
+</ul>
+<p>Many people have no symptoms at all, especially women with gonorrhoea or chlamydia. Untreated, both can cause infertility, which is why testing after a risk matters even if you feel well.</p>
+<div class="box box--pink" role="note"><span class="box__title">Get help urgently for</span><ul><li>Sudden changes in vision or hearing</li><li>A severe headache, confusion or weakness</li></ul><p>Syphilis can spread to the brain, eyes or ears at any stage.</p></div>` },
+      { id: 'malaysia', h: 'Syphilis and STIs in Malaysia', tocLabel: 'In Malaysia', html: `<p>In 2022, Malaysia recorded 4,669 new cases of syphilis and 1,819 of gonorrhoea, according to figures given to Parliament by the Health Minister. About 1 in 15 syphilis cases and more than 1 in 5 gonorrhoea cases were in people under 21.</p>
+<p>Malaysia screens almost all pregnant women for syphilis and HIV. In October 2026 it kept its World Health Organization validation for eliminating mother-to-child transmission of both infections, which it first achieved in 2018, the first country in the Western Pacific to do so.</p>
+<p>The <a href="/articles/hpv-vaccine-malaysia/">HPV vaccine</a> and the hepatitis B vaccine protect against two other sexually transmitted infections.</p>` },
     ],
     clinicsMode: 'directory',
     clinicsHeading: 'Where to get an STI test',
@@ -438,12 +417,11 @@ ${figure('doctor-notes', 'A doctor in blue gloves writing notes on a clipboard',
     clinicsIntro: 'GP clinics can test for syphilis, HIV, gonorrhoea and chlamydia, and treat most infections on the spot. Our directory lists GP clinics across Kuala Lumpur, Selangor and other states, including clinics open late and at weekends if you’d rather not take time off work.',
     clinicLinks: [['/clinics/near-me/', 'Clinics near me'], ['/clinics/gp-clinics/', 'GP clinics'], ['/clinics/open-late/', 'Clinics open late']],
     faqs: [
-      ['What are the first signs of syphilis?', 'Usually a firm, painless sore on the genitals, anus or mouth about 3 weeks after infection. It heals on its own, but the infection remains and needs treatment.'],
-      ['What does a syphilis rash look like?', 'A rash that usually doesn’t itch, often on the palms and soles, sometimes with fever, swollen glands and patchy hair loss. It appears weeks to months after the sore.'],
-      ['Can syphilis be cured?', 'Yes. Penicillin injections cure syphilis. Damage already done in late syphilis may not reverse, which is why early testing matters.'],
-      ['What does a positive TPHA test mean?', 'It shows you have had syphilis at some point. It usually stays positive for life, even after cure, so doctors use it together with a VDRL or RPR test to tell whether the infection is active.'],
       ['Where can I get an STI test in Malaysia?', 'At government health clinics, private GP clinics and some community clinics. Testing is confidential.'],
-      ['What are the symptoms of gonorrhoea (kencing nanah)?', 'Men often have pus-like discharge and burning when passing urine. Most women have no symptoms. It is diagnosed with a urine test or swab.'],
+      ['Is STI testing confidential?', 'Yes. Doctors must keep your medical information confidential. Syphilis and gonorrhoea cases are reported to the Ministry of Health for public health, but this isn’t shared with your employer or family.'],
+      ['What does a full STI screen include?', 'Usually a blood test for syphilis and HIV, plus a urine test or swabs for gonorrhoea and chlamydia. Tell the doctor what kind of sex you have had, so they can swab the throat or rectum if needed.'],
+      ['What does a positive TPHA test mean?', 'It shows you have had syphilis at some point. It usually stays positive for life, even after cure, so doctors use it together with a VDRL or RPR test to tell whether the infection is active.'],
+      ['Can syphilis be cured?', 'Yes. Penicillin injections cure syphilis. Damage already done in late syphilis may not reverse, which is why early testing matters.'],
       ['Can I have chlamydia without symptoms?', 'Yes, most people with chlamydia have no symptoms. Untreated, it can cause infertility, so test after condomless sex with a new partner.'],
       ['Do I need to tell my partner?', 'Yes. Recent partners need testing and treatment, or you can be reinfected. The clinic can help you tell them.'],
     ],
@@ -457,9 +435,8 @@ ${figure('doctor-notes', 'A doctor in blue gloves writing notes on a clipboard',
       ['NHS — Syphilis (reviewed Mar 2026)', 'https://www.nhs.uk/conditions/syphilis/'],
       ['World Health Organization — Gonorrhoea fact sheet (Oct 2025)', 'https://www.who.int/news-room/fact-sheets/detail/gonorrhoea-(neisseria-gonorrhoeae-infection)'],
       ['World Health Organization — Chlamydia fact sheet (Nov 2025)', 'https://www.who.int/news-room/fact-sheets/detail/chlamydia'],
-      ['World Health Organization — First recommendation on doxycycline post-exposure prophylaxis (28 May 2026)', 'https://www.who.int/news/item/28-05-2026-who-issues-first-recommendation-on-doxycycline-post-exposure-prophylaxis-to-help-prevent-sexually-transmitted-infections'],
     ],
-    related: ['hiv-malaysia', 'hepatitis-b-malaysia', 'hpv-vaccine-malaysia'],
+    related: ['hpv-vaccine-malaysia', 'pap-smear-hpv-test-malaysia', 'klinik-kesihatan-malaysia'],
   },
 
   /* ------------------------------------------------------------------ */

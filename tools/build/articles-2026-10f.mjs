@@ -650,54 +650,43 @@ ${figure('facial-treatment', 'A doctor examining facial skin in a clinic', 'A do
   /* ------------------------------------------------------------------ */
   {
     slug: 'bowel-cancer-screening-malaysia',
-    title: 'Bowel cancer in Malaysia: symptoms, stool test screening and colonoscopy',
+    title: 'Bowel cancer screening in Malaysia: the iFOBT stool test, colonoscopy and where to get tested',
     crumb: 'Bowel cancer screening',
-    desc: 'Bowel (colorectal) cancer is the most common cancer in Malaysian men. Symptoms (kanser usus simptom), risk factors, iFOBT stool tests from 50 and colonoscopy.',
-    excerpt: 'Bowel cancer is the most common cancer in Malaysian men, and 3 in 4 cases are found late. This guide covers the symptoms, who is at risk, the stool test that government clinics offer from age 50, and what a colonoscopy involves.',
-    standfirst: 'Bowel cancer, also called colorectal or colon cancer (kanser usus), is now the most common cancer in Malaysian men and the second most common in women. Three in four cases are found only at a late stage, even though a simple home stool test can pick it up early, when it is far easier to treat. This guide explains the symptoms, who should be screened and how to get tested in Malaysia.',
-    cat: 'prevention', catLabel: 'Prevention', published: PUB, modified: '2026-11-28', author: AUTHOR, news: false, medical: true,
-    about: ['Colorectal cancer', 'Kanser kolorektal'],
+    desc: 'How to get screened for bowel cancer in Malaysia: who should be screened, the iFOBT stool test at Klinik Kesihatan from 50, the RM20 NCSM test, and colonoscopy.',
+    excerpt: 'Adults aged 50 to 75 can do a simple home stool test (iFOBT) through a government health clinic, and the National Cancer Society Malaysia offers it for RM20. Who should be screened, where to get the test, what happens if it is positive, and when you need a colonoscopy instead.',
+    standfirst: 'Bowel cancer (colorectal cancer, kanser usus) is the most common cancer in Malaysian men and the second most common in women, and three in four cases are found late. A stool test you do at home can pick it up early, when it is far easier to treat. This guide explains who should be screened, where to get the test in Malaysia, what it costs and what happens next.',
+    cat: 'prevention', catLabel: 'Prevention', published: PUB, modified: '2026-12-01', author: AUTHOR, news: false, medical: true,
+    about: ['Colorectal cancer screening', 'Saringan kanser kolorektal'],
     image: 'nurse-stethoscope', imageAlt: 'A doctor holding a stethoscope',
     keyPoints: [
-      'Bowel cancer is the most common cancer in Malaysian men and the second most common in women. Cases rose by more than half between 2012–2016 and 2017–2021.',
-      'About 3 in 4 cases are diagnosed at stage 3 or 4. Early bowel cancer often causes no symptoms.',
-      'Symptoms include blood in the stool, a change in bowel habit, tummy pain or bloating, weight loss you can’t explain, and tiredness from anaemia.',
-      'Adults aged 50 to 75 at average risk should do a stool test (iFOBT), which government health clinics offer. If the result is positive, you need a colonoscopy.',
-      'If a close relative had bowel cancer, colonoscopy screening usually starts at 40, or earlier.',
+      'Malaysian guidelines recommend a stool test (iFOBT, also called a FIT test) for adults aged 50 to 75 at average risk.',
+      'Government health clinics (Klinik Kesihatan) offer the test under the Ministry of Health’s screening programme. The National Cancer Society Malaysia offers it for RM20, and private clinics and pharmacies set their own fees.',
+      'You collect the sample at home and return the kit. You don’t need to change what you eat.',
+      'A positive result means you need a colonoscopy. Most positives are not cancer, but between 2014 and 2018 only about 55% of people with a positive test went on to have one.',
+      'If a parent, brother, sister or child had bowel cancer, colonoscopy screening usually starts at 40, or earlier.',
+      'Bleeding from the bottom or a change in bowel habit that lasts weeks needs a doctor’s visit, not a screening test.',
     ],
     sections: [
-      { id: 'malaysia', h: 'Bowel cancer in Malaysia', tocLabel: 'In Malaysia', html: `<p>The Malaysia National Cancer Registry report for 2017–2021 found that:</p>
+      { id: 'who', h: 'Who should be screened', tocLabel: 'Who should be screened', html: `<p>Malaysian guidelines recommend that adults aged 50 to 75 at average risk do an immunochemical faecal occult blood test (iFOBT), also called a FIT test. It picks up tiny amounts of blood in the stool that you can’t see.</p>
+<p>Ask a doctor when and how to be screened instead if:</p>
 <ul>
-<li>Bowel (colorectal) cancer made up 14.1% of all cancers. It was the second most common cancer overall after breast cancer, and the most common in men.</li>
-<li>About 23,900 people were diagnosed in those five years, 54% more than in 2012–2016. About 15% of them were under 50.</li>
-<li>Of the cases with a known stage, about three in four were found at stage 3 or 4. Only about 6% were caught at stage 1.</li>
-<li>The lifetime risk is about 1 in 44 for men and 1 in 62 for women. It is highest among Chinese Malaysians, at 1 in 30 for men.</li>
+<li>a parent, brother, sister or child has had bowel cancer (see <a href="#family">family history</a> below)</li>
+<li>you have an inherited condition such as Lynch syndrome</li>
+<li>you have had bowel polyps, or have Crohn’s disease or ulcerative colitis</li>
 </ul>
-<p>In US data, about 9 in 10 people whose cancer is found before it spreads are alive 5 years later. When it has spread to distant organs, the figure is about 1 in 7.</p>` },
-      { id: 'symptoms', h: 'Bowel cancer symptoms (kanser usus simptom)', tocLabel: 'Symptoms', html: `<ul>
-<li>Blood in your stool, which may look red or black, or bleeding from the bottom</li>
-<li>A change in bowel habit that lasts several weeks, such as looser stools, constipation or going more often</li>
-<li>Feeling you need to go even after you have just been</li>
-<li>Tummy pain, a lump in the tummy, or bloating</li>
-<li>Losing weight without trying</li>
-<li>Tiredness or breathlessness from anaemia (a low blood count)</li>
+<p>Screening is for people who feel well. If you already have symptoms such as bleeding from the bottom, see a doctor rather than waiting for a screening test (<a href="#symptoms">see below</a>).</p>` },
+      { id: 'get-tested', h: 'Where to get the stool test, and what it costs', tocLabel: 'Where to get tested', html: `<ul>
+<li>Government health clinics (Klinik Kesihatan) offer the test under the Ministry of Health’s national screening programme, which has supplied test kits to participating clinics since 2014. Ask for it at your next visit, and ask whether there is a charge.</li>
+<li>Selangor’s Selangor Saring programme has also included the test.</li>
+<li>The National Cancer Society Malaysia offers it for RM20.</li>
+<li>Private GP clinics and pharmacies set their own fees.</li>
 </ul>
-<p>Most people with these symptoms don’t have cancer. Haemorrhoids (piles), for example, often cause bleeding. You can’t tell the difference yourself, though, so always get bleeding from the bottom checked by a doctor. Malaysian guidelines advise an urgent colonoscopy within 2 weeks for unexplained rectal bleeding with a change in bowel habit or weight loss, and for iron-deficiency anaemia.</p>
-<p>Early bowel cancer often causes no symptoms at all, so it is worth being screened even if you feel well.</p>` },
-      { id: 'risk', h: 'Who is at higher risk?', tocLabel: 'Risk factors', html: `<ul>
-<li>Being 50 or older, though younger adults can get it too</li>
-<li>Having a close relative (parent, brother, sister or child) with bowel cancer, or an inherited condition such as Lynch syndrome</li>
-<li>A history of bowel polyps, or inflammatory bowel disease (Crohn’s disease or ulcerative colitis)</li>
-<li>Smoking, alcohol, being overweight and being inactive</li>
-<li>Eating a lot of processed meat (such as sausages, ham and luncheon meat) and red meat, and little fruit and vegetables. The WHO’s cancer agency classifies processed meat as a cause of bowel cancer.</li>
-</ul>` },
-      { id: 'screening', h: 'Bowel cancer screening: the stool test', tocLabel: 'Screening', html: `<p>Malaysian guidelines recommend that adults aged 50 to 75 at average risk do an immunochemical faecal occult blood test (iFOBT), also called a FIT test. It picks up tiny amounts of blood in the stool that you can’t see.</p>
-<p>Government health clinics (Klinik Kesihatan) offer the test under the Ministry of Health’s national screening programme, which has supplied test kits to participating clinics since 2014. Ask for it at your next visit, and ask whether there is a charge. Selangor’s Selangor Saring programme has also included the test. The National Cancer Society Malaysia offers it for RM20, and private clinics and pharmacies set their own fees.</p>
-<p>You collect a small stool sample at home with the kit and return it to the clinic. You don’t need to change what you eat beforehand.</p>
+<p>For other free screening programmes, including PeKa B40 and PERKESO’s, see our <a href="/articles/free-health-screening-malaysia/">free health screening guide</a>.</p>` },
+      { id: 'how', h: 'How the stool test works', tocLabel: 'How the test works', html: `<p>You collect a small stool sample at home with the kit and return it to the clinic. You don’t need to change what you eat beforehand.</p>
 <p>The 2017 guidelines recommend testing every year if the result is negative. Some clinics schedule the repeat every 2 years instead.</p>
-<p>If the result is positive, you are referred for a colonoscopy. A positive test doesn’t mean you have cancer, and most positives turn out to be polyps or other causes, but it still has to be followed up.</p>
-<p>Too few Malaysians follow up. Between 2014 and 2018, only about 55% of people with a positive stool test went on to have the colonoscopy they needed. In Selangor’s screening programme, only 15–27% of people with abnormal results followed up. If your test is positive, please go for the colonoscopy.</p>
 ${figure('blood-sample', 'A sample tube being prepared for laboratory testing', 'The stool test is done at home and returned to the clinic for testing.')}` },
+      { id: 'positive', h: 'If your result is positive', tocLabel: 'Positive result', html: `<p>You are referred for a colonoscopy. A positive test doesn’t mean you have cancer, and most positives turn out to be polyps or other causes, but it still has to be followed up.</p>
+<p>Too few Malaysians follow up. Between 2014 and 2018, only about 55% of people with a positive stool test went on to have the colonoscopy they needed. In Selangor’s screening programme, only 15–27% of people with abnormal results followed up. If your test is positive, please go for the colonoscopy.</p>` },
       { id: 'family', h: 'If bowel cancer runs in your family', tocLabel: 'Family history', html: `<p>For people with a family history, Malaysian guidelines recommend colonoscopy instead of the stool test:</p>
 <div class="table-wrap"><table>
 <thead><tr><th>Family history</th><th>When to start colonoscopy</th></tr></thead>
@@ -710,22 +699,35 @@ ${figure('blood-sample', 'A sample tube being prepared for laboratory testing', 
 <p>Beforehand, you follow a special diet and take a strong laxative to empty your bowel.</p>
 <p>The test usually takes 30 to 45 minutes. You are usually offered sedation and painkillers. The doctor can remove polyps and take small samples (biopsies).</p>
 <p>If you had sedation, don’t drive for 24 hours afterwards. Slight bleeding for a day or two is common.</p>
-<p>Serious complications are uncommon. In the UK screening programme, a tear in the bowel happens in about 1 in 1,700 colonoscopies.</p>` },
-      { id: 'treatment', h: 'Treatment', html: `<p>Surgery to remove the cancer is the main treatment and gives the best chance of a cure. Chemotherapy and radiotherapy may be used before or after surgery, and newer targeted treatments and immunotherapy help some people with advanced cancer. A team of specialists plans the treatment.</p>
-<p>To lower your risk, stay active, keep to a healthy weight, don’t smoke, limit alcohol, eat less processed and red meat, and eat more fruit and vegetables.</p>` },
+<p>Serious complications are uncommon. In the UK screening programme, a tear in the bowel happens in about 1 in 1,700 colonoscopies.</p>
+<p>If your stool test was done at a Klinik Kesihatan, the clinic refers you for the colonoscopy. If you are paying at a private hospital, prices vary, and package prices often leave out extras. Ask for a written quote first, and check whether it covers sedation, biopsies, polyp removal and the doctor’s fees.</p>` },
+      { id: 'symptoms', h: 'When to see a doctor instead', tocLabel: 'When to see a doctor', html: `<p>See a doctor, rather than waiting for a screening test, if you have:</p>
+<ul>
+<li>blood in your stool, which may look red or black, or bleeding from the bottom</li>
+<li>a change in bowel habit that lasts several weeks</li>
+<li>weight loss you can’t explain, or tiredness from anaemia (a low blood count)</li>
+</ul>
+<p>Most people with these symptoms don’t have cancer. Haemorrhoids (piles), for example, often cause bleeding, but you can’t tell the cause yourself. Malaysian guidelines advise an urgent colonoscopy within 2 weeks for unexplained rectal bleeding with a change in bowel habit or weight loss, and for iron-deficiency anaemia.</p>` },
+      { id: 'malaysia', h: 'Why screening is worth doing', tocLabel: 'Why it matters', html: `<p>The Malaysia National Cancer Registry report for 2017–2021 found that:</p>
+<ul>
+<li>Bowel (colorectal) cancer made up 14.1% of all cancers. It was the second most common cancer overall after breast cancer, and the most common in men.</li>
+<li>About 23,900 people were diagnosed in those five years, 54% more than in 2012–2016. About 15% of them were under 50.</li>
+<li>Of the cases with a known stage, about three in four were found at stage 3 or 4. Only about 6% were caught at stage 1.</li>
+</ul>
+<p>Early bowel cancer often causes no symptoms, which is why screening matters. In US data, about 9 in 10 people whose cancer is found before it spreads are alive 5 years later. When it has spread to distant organs, the figure is about 1 in 7.</p>` },
     ],
     clinicsMode: 'directory',
     clinicsHeading: 'Where to ask about bowel cancer screening',
-    clinicsTocLabel: 'Where to get screened',
+    clinicsTocLabel: 'Find a clinic',
     clinicsIntro: 'Your nearest Klinik Kesihatan can offer the stool test from age 50. Private GP clinics can also arrange a stool test, check symptoms such as bleeding, and refer you for a colonoscopy. Our directory lists GP clinics across Kuala Lumpur, Selangor and other states.',
-    clinicLinks: [['/clinics/gp-clinics/', 'GP clinics'], ['/clinics/open-saturday/', 'Clinics open on Saturday'], ['/clinics/open-late/', 'Clinics open late']],
+    clinicLinks: [['/clinics/gp-clinics/', 'GP clinics'], ['/clinics/peka-b40-clinics/', 'PeKa B40 clinics'], ['/clinics/open-saturday/', 'Clinics open on Saturday']],
     faqs: [
-      ['What are the symptoms of bowel cancer? (Kanser usus simptom)', 'Blood in the stool or bleeding from the bottom, a change in bowel habit that lasts weeks, tummy pain or bloating, weight loss you can’t explain, and tiredness from anaemia. Early bowel cancer often has no symptoms.'],
       ['How much does bowel cancer screening cost in Malaysia?', 'Government health clinics offer the iFOBT stool test to eligible adults aged 50 to 75 under a national screening programme, so ask your clinic whether there is a charge. The National Cancer Society Malaysia charges RM20, and private clinics set their own fees. If the result is positive, the next step is a colonoscopy.'],
       ['How is the iFOBT stool test done?', 'You collect a small stool sample at home with the kit and return it to the clinic, where it is tested for hidden blood. You don’t need to change your diet.'],
       ['At what age should I start bowel cancer screening?', 'Most people start at 50. If a close relative had bowel cancer, colonoscopy usually starts at 40, or 10 years before the age your relative was diagnosed if they were under 60.'],
-      ['Can bowel cancer affect young people?', 'Yes. About 15% of bowel cancers in Malaysia in 2017–2021 were in people under 50. Being young is no reason to ignore symptoms such as bleeding.'],
-      ['Is bleeding from the bottom always cancer?', 'No. Haemorrhoids (piles) and fissures often cause it. You can’t tell the cause yourself, though, so always have rectal bleeding checked by a doctor.'],
+      ['What happens if my stool test is positive?', 'You are referred for a colonoscopy. Most positive results are caused by polyps or other conditions rather than cancer, but you still need the colonoscopy to find out.'],
+      ['How much does a colonoscopy cost at a private hospital?', 'Prices vary between hospitals, and packages often leave out biopsies, polyp removal or extra sedation. Ask for a written quote that lists what is included before you book.'],
+      ['Do I need screening if I have symptoms?', 'No. Screening is for people who feel well. Bleeding from the bottom, a change in bowel habit that lasts weeks or weight loss you can’t explain should be checked by a doctor straight away.'],
     ],
     sources: [
       ['Institut Kanser Negara — Summary of Malaysia National Cancer Registry Report 2017–2021 (Jul 2024)', 'https://nci.moh.gov.my/images/pdf/SUMMARY-OF-MALAYSIA-NATIONAL-CANCER-REGISTRY-REPORT-2017-2021.pdf'],
@@ -736,12 +738,10 @@ ${figure('blood-sample', 'A sample tube being prepared for laboratory testing', 
       ['PLOS ONE — Colorectal cancer screening in Malaysian primary care (Dec 2022)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC9799312/'],
       ['CodeBlue — Selangor Saring reveals reluctance for follow-ups (27 Aug 2025)', 'https://codeblue.galencentre.org/2025/08/selangor-saring-reveals-poor-state-of-peoples-health-reluctance-for-follow-ups/'],
       ['NHS — Bowel cancer symptoms (Sep 2026)', 'https://www.nhs.uk/conditions/bowel-cancer/symptoms/'],
-      ['World Health Organization — Colorectal cancer fact sheet (Feb 2026)', 'https://www.who.int/news-room/fact-sheets/detail/colorectal-cancer'],
-      ['IARC — Consumption of red meat and processed meat (Oct 2015)', 'https://www.iarc.who.int/wp-content/uploads/2018/07/pr240_E.pdf'],
       ['GOV.UK — Bowel cancer screening: having a colonoscopy (Jun 2025)', 'https://www.gov.uk/government/publications/bowel-cancer-screening-colonoscopy/bowel-cancer-screening-having-a-colonoscopy-fit'],
       ['American Cancer Society — Survival rates for colorectal cancer (Jan 2026)', 'https://www.cancer.org/cancer/types/colon-rectal-cancer/detection-diagnosis-staging/survival-rates.html'],
     ],
-    related: ['tanda-tanda-awal-kanser-cancer-signs-malaysia', 'piles-buasir-malaysia', 'free-health-screening-malaysia'],
+    related: ['free-health-screening-malaysia', 'peka-b40-malaysia', 'klinik-kesihatan-malaysia'],
   },
 
   /* ------------------------------------------------------------------ */
