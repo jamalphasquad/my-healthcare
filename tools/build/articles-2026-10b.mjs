@@ -171,7 +171,7 @@ ${figure('aedes-mosquito', 'A close-up of an Aedes mosquito on skin', 'Dengue is
 <ul>
 <li>Every week, clear standing water around your home, including plant saucers, roof gutters and containers.</li>
 <li>Use mosquito repellent, and cover up in the early morning and late afternoon.</li>
-<li>Learn the <a href="/articles/dengue-klang-valley-first-three-days/">early symptoms and warning signs of dengue</a>. Severe stomach pain, vomiting that won’t stop, bleeding gums or drowsiness need urgent care.</li>
+<li>Know the dengue warning signs. Severe stomach pain, vomiting that won’t stop, bleeding gums or drowsiness need urgent care.</li>
 </ul>` },
     ],
     clinicsMode: 'directory',

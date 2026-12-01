@@ -61,7 +61,7 @@ function publicSection(label, info) {
 ${info.publicIntro ? `<p>${info.publicIntro}</p>` : ''}<div class="table-wrap"><table><thead><tr><th>Facility</th><th>Address</th><th>Good to know</th></tr></thead><tbody>
 ${rows}
 </tbody></table></div>
-<p>Government clinics charge Malaysians RM1 for an outpatient visit. See our guides to <a href="/articles/klinik-kesihatan-malaysia/">Klinik Kesihatan</a>, <a href="/articles/klinik-pergigian-kerajaan-malaysia/">government dental clinics</a> and <a href="/articles/clinic-or-emergency-department/">clinic or emergency department</a>. In an emergency, call <a href="tel:999">999</a>.</p>
+<p>Government clinics charge Malaysians RM1 for an outpatient visit. See our guides to <a href="/articles/klinik-kesihatan-malaysia/">Klinik Kesihatan</a> and <a href="/articles/clinic-or-emergency-department/">clinic or emergency department</a>. In an emergency, call <a href="tel:999">999</a>.</p>
 `;
 }
 const sourcesNote = (info) => (info.sources?.length ? `<p style="font-size:14px;color:var(--muted-2)">Sources for public facility details: ${info.sources.map(([t, u]) => `<a href="${u}" target="_blank" rel="noopener">${esc(t)}</a>`).join('; ')}.</p>

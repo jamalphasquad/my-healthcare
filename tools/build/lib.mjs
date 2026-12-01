@@ -205,10 +205,29 @@ export function crumbsLd(items) {
   };
 }
 
+// Removed articles (set by build.mjs). Every page written goes through fixLinks: a link to a removed article
+// points to its redirect target if it has one, and otherwise becomes plain text. UNLINKED records what was
+// unwrapped (page, slug, link text) so the build can report it.
+let RETIRED = null;
+export const UNLINKED = [];
+export function setRetired(removed, redirects) {
+  const host = SITE.url.replace(/[.]/g, '\\.');
+  RETIRED = { removed, redirects, re: new RegExp(`<a\\s[^>]*?href="(?:${host})?/articles/(${[...removed].join('|')})/(?:#[^"]*)?"[^>]*>([\\s\\S]*?)</a>`, 'g') };
+}
+function fixLinks(rel, html) {
+  if (!RETIRED || !/.(html|json)$/.test(rel)) return html;
+  return html.replace(RETIRED.re, (a, slug, text) => {
+    const to = RETIRED.redirects[slug];
+    if (to) return a.replace(/href="[^"]*"/, `href="${to}"`);
+    UNLINKED.push([rel, slug, text.replace(/<[^>]+>/g, '').trim()]);
+    return text;
+  });
+}
+
 export function write(rel, html) {
   const file = path.join(OUT, rel);
   fs.mkdirSync(path.dirname(file), { recursive: true });
-  fs.writeFileSync(file, html);
+  fs.writeFileSync(file, fixLinks(rel, html));
 }
 
 export const ORG = {

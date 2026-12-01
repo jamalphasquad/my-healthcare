@@ -1,5 +1,5 @@
 import fs from 'node:fs';
-import { SITE, LAYOUT, write, img, abs, EDITOR, editorPath } from './lib.mjs';
+import { SITE, LAYOUT, write, img, abs, EDITOR, editorPath, setRetired, UNLINKED } from './lib.mjs';
 import { home, clinicsIndex, clinicPage, articlesIndex, articlePage, dueDateCalc, bmiCalc } from './pages.mjs';
 import { staticPages } from './static-pages.mjs';
 import { CLINICS as RAW_CLINICS, NETWORKS, SERVICES, COMING_SOON } from './clinics.mjs';
@@ -29,10 +29,82 @@ import { GBP } from './gbp.mjs';
 import { buildIndex, searchPage } from './search.mjs';
 import { buildCollections } from './collections.mjs';
 
-const ARTICLES = [...NOV_2026_K, ...NOV_2026_J, ...NOV_2026_I, ...NOV_2026_H, ...NOV_2026_G, ...NOV_2026_F, ...NOV_2026_E, ...NOV_2026_D, ...NOV_2026_C, ...NOV_2026_B, ...NOV_2026_A, ...OCT_2026_G, ...OCT_2026_F, ...OCT_2026_E, ...OCT_2026_D, ...OCT_2026_C, ...OCT_2026_B, ...OCT_2026, ...NEWS, ...GUIDES]; // newest first
-// Footer topic links, kept to categories that have at least one article.
-const TOPICS = [['prevention', 'Prevention'], ['heart-diabetes', 'Heart & diabetes'], ['weight', 'Weight & metabolism'], ['aesthetics', 'Aesthetics & skin'], ['womens-health', "Women's health"], ['mental-wellbeing', 'Mental wellbeing'], ['guides', 'Guides'], ['clinic-guides', 'Clinic guides']]
-  .filter(([cat]) => ARTICLES.some((a) => a.cat === cat));
+const ALL_ARTICLES = [...NOV_2026_K, ...NOV_2026_J, ...NOV_2026_I, ...NOV_2026_H, ...NOV_2026_G, ...NOV_2026_F, ...NOV_2026_E, ...NOV_2026_D, ...NOV_2026_C, ...NOV_2026_B, ...NOV_2026_A, ...OCT_2026_G, ...OCT_2026_F, ...OCT_2026_E, ...OCT_2026_D, ...OCT_2026_C, ...OCT_2026_B, ...OCT_2026, ...NEWS, ...GUIDES]; // newest first
+// Articles removed from the site on 1 Dec 2026 (directory-first plan). Only articles about getting care in
+// Malaysia stay: vaccines, screening, tests, certificates, schemes, using the health system, and treatments listed
+// clinics offer. Removed URLs answer 410 Gone, or 301 to a kept page that covers the same need (REDIRECTS);
+// the build writes both lists into functions/_middleware.js and drops any leftover links to them.
+// The source files keep the text, so an article can come back by deleting its slug here.
+const REMOVED = new Set([
+  'maternity-paternity-leave-cuti-bersalin-malaysia', 'malay-medical-terms-in-english', 'cara-hilangkan-sedu-hiccups-malaysia',
+  'pantang-larang-makanan-pesakit-buah-pinggang-kidney-diet-malaysia', 'prednisolone-steroid-untuk-apa-malaysia',
+  'painkillers-paracetamol-ibuprofen-malaysia', 'haze-air-quality-klang-valley',
+  // Condition, symptom and medicine-advice articles (directory-first plan, 1 Dec 2026).
+  'acne-malaysia', 'allergies-resdung-antihistamines-malaysia', 'anaemia-iron-deficiency-malaysia', 'anxiety-malaysia',
+  'appendicitis-malaysia', 'asthma-asma-inhaler-malaysia', 'bartholin-cyst-ovarian-cyst-fibroids-malaysia',
+  'blood-pressure-cholesterol-malaysia', 'blood-test-results-explained-malaysia', 'bmi-calculator-malaysia',
+  'boils-styes-bisul-ketumbit-malaysia', 'check-blood-pressure-at-home', 'chickenpox-malaysia',
+  'conjunctivitis-red-eyes-malaysia', 'constipation-sembelit-malaysia', 'contraception-malaysia',
+  'dengue-klang-valley-first-three-days', 'diarrhoea-cirit-birit-malaysia', 'enlarged-prostate-psa-test-malaysia',
+  'fever-in-children-malaysia', 'floods-health-risks-malaysia', 'food-poisoning-gastroenteritis-malaysia',
+  'frozen-shoulder-pain-malaysia', 'g6pd-deficiency-malaysia', 'gerd-acid-reflux-malaysia', 'gestational-diabetes-bsp-malaysia',
+  'gout-malaysia', 'headaches-malaysia', 'hepatitis-b-malaysia', 'hfmd-children-malaysia', 'hiv-malaysia',
+  'influenza-a-malaysia', 'itchy-skin-eczema-hives-malaysia', 'kencing-berbuih-kidney-disease-malaysia',
+  'kencing-berdarah-blood-in-urine-malaysia', 'kidney-stones-batu-karang-malaysia', 'klinik-pergigian-kerajaan-malaysia',
+  'kurap-panau-fungal-skin-infection-malaysia', 'low-blood-pressure-darah-rendah-malaysia', 'mouth-ulcers-cold-sores-malaysia',
+  'normal-blood-sugar-level-malaysia', 'normal-body-temperature-fever-adults-malaysia',
+  'normal-heart-rate-palpitations-malaysia', 'pcos-malaysia', 'period-pain-senggugut-malaysia', 'persistent-cough-malaysia',
+  'piles-buasir-malaysia', 'platelet-count-dengue-malaysia', 'pneumonia-pneumococcal-vaccine-malaysia',
+  'pregnancy-due-date-calculator-malaysia', 'pregnancy-test-early-signs-malaysia', 'psoriasis-malaysia',
+  'rotavirus-vaccine-malaysia', 'rsv-malaysia', 'sakit-dada-chest-pain-malaysia', 'sakit-gigi-toothache-malaysia',
+  'sakit-pinggang-lower-back-pain-malaysia', 'sakit-tumit-heel-pain-plantar-fasciitis-malaysia', 'scabies-kudis-buta-malaysia',
+  'seizures-sawan-epilepsy-malaysia', 'semut-charlie-paederus-dermatitis-malaysia', 'shingles-kayap-malaysia',
+  'skin-tags-keloids-lipomas-moles-malaysia', 'slipped-disc-sciatica-malaysia', 'stomach-pain-gastric-malaysia',
+  'stroke-heart-attack-kuala-lumpur', 'tanda-sakit-jantung-heart-disease-signs-malaysia',
+  'tanda-tanda-awal-kanser-cancer-signs-malaysia', 'thyroid-hyperthyroidism-hypothyroidism-malaysia',
+  'tonsillitis-sore-throat-malaysia', 'trigger-finger-carpal-tunnel-malaysia', 'tuberculosis-tb-malaysia',
+  'urti-common-cold-selsema-malaysia', 'uti-urinary-tract-infection-malaysia', 'vertigo-dizziness-malaysia',
+  'vomiting-muntah-malaysia', 'warts-ketuat-malaysia',
+]);
+const REDIRECTS = {
+  'rotavirus-vaccine-malaysia': '/articles/baby-vaccination-schedule-malaysia/',
+  'pneumonia-pneumococcal-vaccine-malaysia': '/articles/flu-vaccine-malaysia/',
+  'hiv-malaysia': '/articles/syphilis-sti-testing-malaysia/',
+  'klinik-pergigian-kerajaan-malaysia': '/articles/klinik-kesihatan-malaysia/',
+  'stroke-heart-attack-kuala-lumpur': '/articles/clinic-or-emergency-department/',
+  'sakit-dada-chest-pain-malaysia': '/articles/clinic-or-emergency-department/',
+};
+for (const s of REMOVED) if (!ALL_ARTICLES.some((a) => a.slug === s)) throw new Error('REMOVED lists an unknown article: ' + s);
+for (const s of Object.keys(REDIRECTS)) if (!REMOVED.has(s)) throw new Error('REDIRECTS lists an article that is not removed: ' + s);
+const ARTICLES = ALL_ARTICLES.filter((a) => !REMOVED.has(a.slug));
+for (const t of Object.values(REDIRECTS)) if (!ARTICLES.some((a) => t === `/articles/${a.slug}/`)) throw new Error('REDIRECTS points to a missing article: ' + t);
+// Older slugs merged into another article in Nov 2026 (were hard-coded in functions/_middleware.js).
+const MERGED = {
+  'sakit-kepala-sebelah-kiri-kanan-headache-malaysia': 'headaches-malaysia',
+  'ubat-sakit-tekak-sore-throat-malaysia': 'tonsillitis-sore-throat-malaysia',
+  'sakit-perut-kiri-kanan-abdominal-pain-malaysia': 'stomach-pain-gastric-malaysia',
+  'ubat-batuk-cough-medicine-malaysia': 'persistent-cough-malaysia',
+  'bacaan-kolesterol-normal-cholesterol-malaysia': 'blood-pressure-cholesterol-malaysia',
+  'world-diabetes-day-2026-kl': 'normal-blood-sugar-level-malaysia',
+  'world-mental-health-day-2026-malaysia': 'anxiety-malaysia',
+  'undiagnosed-diabetes-high-blood-pressure-young-adults': 'free-health-screening-malaysia',
+};
+setRetired(REMOVED, REDIRECTS);
+// Footer and articles-page topics. The kept guides are grouped by what the reader needs to get done (1 Dec 2026), not by body system.
+const TOPICS = [['vaccines', 'Vaccines & injections'], ['screening', 'Screening & tests'], ['schemes', 'Schemes & paperwork'], ['using-care', 'Clinics & the health system'], ['aesthetics', 'Aesthetics & weight']];
+const TOPIC_OF = {
+  vaccines: ['baby-vaccination-schedule-malaysia', 'dengue-vaccine-qdenga-malaysia', 'flu-vaccine-malaysia', 'hpv-vaccine-malaysia', 'tetanus-injection-att-malaysia', 'typhoid-injection-food-handlers-malaysia', 'umrah-haj-vaccine-meningitis-malaysia'],
+  screening: ['bowel-cancer-screening-malaysia', 'breast-cancer-screening-malaysia', 'free-health-screening-malaysia', 'pap-smear-hpv-test-malaysia', 'syphilis-sti-testing-malaysia', 'thalassaemia-screening-malaysia'],
+  schemes: ['budget-2027-health-malaysia', 'fomema-medical-check-up', 'fomema-online-result-check', 'mediasas-malaysia', 'medical-certificate-mc-malaysia', 'mysalam-malaysia', 'peka-b40-malaysia'],
+  'using-care': ['clinic-or-emergency-department', 'klinik-kesihatan-malaysia'],
+  aesthetics: ['pico-laser-melasma-malaysia', 'skin-boosters-malaysia', 'weight-loss-injections-malaysia'],
+};
+for (const a of ARTICLES) {
+  const cat = Object.keys(TOPIC_OF).find((k) => TOPIC_OF[k].includes(a.slug));
+  if (!cat) throw new Error('No topic for article ' + a.slug + ' (add it to TOPIC_OF in build.mjs)');
+  a.cat = cat; a.catLabel = TOPICS.find(([k]) => k === cat)[1];
+}
+if (TOPICS.some(([cat]) => !ARTICLES.some((a) => a.cat === cat))) throw new Error('A topic has no articles');
 
 for (const c of RAW_CLINICS) if (SEO[c.slug]) [c.seoTitle, c.seoDesc] = SEO[c.slug];
 for (const c of RAW_CLINICS) if (GBP[c.slug]) Object.assign(c, GBP[c.slug]); // match Google Business Profiles
@@ -83,43 +155,6 @@ for (const a of ARTICLES) {
   a.mins = Math.max(3, Math.round(a.words / 200));
 }
 for (const a of ARTICLES) if (SEO[a.slug]) [a.seoTitle, a.desc] = SEO[a.slug];
-// Articles kept live for readers but out of Google's index (and the sitemap): off-topic for a clinic
-// directory, or medicine/diet advice without clinical review. Reviewed 24 Nov 2026.
-const NOINDEX = new Set([
-  'maternity-paternity-leave-cuti-bersalin-malaysia', 'malay-medical-terms-in-english', 'cara-hilangkan-sedu-hiccups-malaysia',
-  'pantang-larang-makanan-pesakit-buah-pinggang-kidney-diet-malaysia', 'prednisolone-steroid-untuk-apa-malaysia',
-  'painkillers-paracetamol-ibuprofen-malaysia', 'haze-air-quality-klang-valley',
-  // Directory-first plan (1 Dec 2026): only articles about getting care in Malaysia (vaccines, screening,
-  // tests, certificates, schemes, using the health system, treatments listed clinics offer) stay indexed.
-  // Condition, symptom and medicine-advice articles stay on the site for readers but out of Google's index.
-  'acne-malaysia', 'allergies-resdung-antihistamines-malaysia', 'anaemia-iron-deficiency-malaysia', 'anxiety-malaysia',
-  'appendicitis-malaysia', 'asthma-asma-inhaler-malaysia', 'bartholin-cyst-ovarian-cyst-fibroids-malaysia',
-  'blood-pressure-cholesterol-malaysia', 'blood-test-results-explained-malaysia', 'bmi-calculator-malaysia',
-  'boils-styes-bisul-ketumbit-malaysia', 'check-blood-pressure-at-home', 'chickenpox-malaysia',
-  'conjunctivitis-red-eyes-malaysia', 'constipation-sembelit-malaysia', 'contraception-malaysia',
-  'dengue-klang-valley-first-three-days', 'diarrhoea-cirit-birit-malaysia', 'enlarged-prostate-psa-test-malaysia',
-  'fever-in-children-malaysia', 'floods-health-risks-malaysia', 'food-poisoning-gastroenteritis-malaysia',
-  'frozen-shoulder-pain-malaysia', 'g6pd-deficiency-malaysia', 'gerd-acid-reflux-malaysia', 'gestational-diabetes-bsp-malaysia',
-  'gout-malaysia', 'headaches-malaysia', 'hepatitis-b-malaysia', 'hfmd-children-malaysia', 'hiv-malaysia',
-  'influenza-a-malaysia', 'itchy-skin-eczema-hives-malaysia', 'kencing-berbuih-kidney-disease-malaysia',
-  'kencing-berdarah-blood-in-urine-malaysia', 'kidney-stones-batu-karang-malaysia', 'klinik-pergigian-kerajaan-malaysia',
-  'kurap-panau-fungal-skin-infection-malaysia', 'low-blood-pressure-darah-rendah-malaysia', 'mouth-ulcers-cold-sores-malaysia',
-  'normal-blood-sugar-level-malaysia', 'normal-body-temperature-fever-adults-malaysia',
-  'normal-heart-rate-palpitations-malaysia', 'pcos-malaysia', 'period-pain-senggugut-malaysia', 'persistent-cough-malaysia',
-  'piles-buasir-malaysia', 'platelet-count-dengue-malaysia', 'pneumonia-pneumococcal-vaccine-malaysia',
-  'pregnancy-due-date-calculator-malaysia', 'pregnancy-test-early-signs-malaysia', 'psoriasis-malaysia',
-  'rotavirus-vaccine-malaysia', 'rsv-malaysia', 'sakit-dada-chest-pain-malaysia', 'sakit-gigi-toothache-malaysia',
-  'sakit-pinggang-lower-back-pain-malaysia', 'sakit-tumit-heel-pain-plantar-fasciitis-malaysia', 'scabies-kudis-buta-malaysia',
-  'seizures-sawan-epilepsy-malaysia', 'semut-charlie-paederus-dermatitis-malaysia', 'shingles-kayap-malaysia',
-  'skin-tags-keloids-lipomas-moles-malaysia', 'slipped-disc-sciatica-malaysia', 'stomach-pain-gastric-malaysia',
-  'stroke-heart-attack-kuala-lumpur', 'tanda-sakit-jantung-heart-disease-signs-malaysia',
-  'tanda-tanda-awal-kanser-cancer-signs-malaysia', 'thyroid-hyperthyroidism-hypothyroidism-malaysia',
-  'tonsillitis-sore-throat-malaysia', 'trigger-finger-carpal-tunnel-malaysia', 'tuberculosis-tb-malaysia',
-  'urti-common-cold-selsema-malaysia', 'uti-urinary-tract-infection-malaysia', 'vertigo-dizziness-malaysia',
-  'vomiting-muntah-malaysia', 'warts-ketuat-malaysia',
-]);
-for (const s of NOINDEX) if (!ARTICLES.some((a) => a.slug === s)) throw new Error('NOINDEX lists an unknown article: ' + s);
-for (const a of ARTICLES) a.noindex = NOINDEX.has(a.slug);
 
 // Only offer service filters that at least one clinic provides.
 const services = SERVICES.filter(([k]) => CLINICS.some((c) => c.serviceKeys.includes(k)));
@@ -181,6 +216,27 @@ write('_headers', `/*
 `);
 // _routes.json: only run the www-redirect function (functions/_middleware.js) for pages, not static files.
 write('_routes.json', JSON.stringify({ version: 1, include: ['/*'], exclude: ['/assets/*', '/favicon*', '/apple-touch-icon.png', '/site.webmanifest', '/robots.txt', '/sitemap.xml'] }, null, 2) + '\n');
+// functions/_middleware.js: 301 for removed or merged articles that a kept page covers, 410 Gone for the rest.
+{
+  const moved = {}, gone = [];
+  for (const [old, to] of Object.entries(MERGED)) {
+    if (!REMOVED.has(to)) moved[old] = `/articles/${to}/`;
+    else if (REDIRECTS[to]) moved[old] = REDIRECTS[to];
+    else gone.push(old);
+  }
+  for (const s of REMOVED) if (REDIRECTS[s]) moved[s] = REDIRECTS[s]; else gone.push(s);
+  const mw = fs.readFileSync('functions/_middleware.js', 'utf8');
+  const list = (v) => JSON.stringify(v, null, 2).replace(/\n/g, '\r\n');
+  const block = ['// BEGIN RETIRED (written by tools/build/build.mjs from REMOVED, REDIRECTS and MERGED; edit those, not this)',
+    `const MOVED = ${list(moved)};`, `const GONE = new Set(${list(gone.sort())});`, '// END RETIRED'].join('\r\n');
+  const next = mw.replace(/\/\/ BEGIN RETIRED[\s\S]*?\/\/ END RETIRED/, () => block);
+  if (next === mw && !mw.includes(block)) throw new Error('functions/_middleware.js has no BEGIN/END RETIRED block');
+  if (next !== mw) fs.writeFileSync('functions/_middleware.js', next);
+  console.log(`retired articles: ${Object.keys(moved).length} redirected, ${gone.length} gone`);
+  const left = {}; for (const [, slug] of UNLINKED) left[slug] = (left[slug] || 0) + 1;
+  console.log(`unlinked ${UNLINKED.length} links to removed articles:`, JSON.stringify(left));
+  for (const [rel, slug, text] of UNLINKED) console.log(`  ${rel}: "${text}" (${slug})`);
+}
 console.log('built', ARTICLES.length, 'articles,', CLINICS.length, 'clinics,', `${coll.areas.length} area / ${coll.services.length} service / ${coll.networks.length} network pages,`, indexed, 'search docs;', ARTICLES.map((a) => a.slug + ':' + a.words).join(' '));
 
 function FAQS() {

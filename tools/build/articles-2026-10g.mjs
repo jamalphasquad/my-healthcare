@@ -52,7 +52,7 @@ export const OCT_2026_G = [
 <li><strong>First visit:</strong> questions about your health and your family’s medical history, a mental health screening questionnaire, and a physical examination (including blood pressure and weight). Women may have a clinical breast examination, and men at risk a prostate check. Blood is taken for a full blood count, <strong>HbA1c</strong> (for diabetes), <strong>cholesterol</strong> and <strong>kidney function</strong>, plus a urine test.</li>
 <li><strong>Second visit:</strong> the doctor goes through your results, gives advice, and refers you for treatment if anything needs follow-up.</li>
 </ul>
-<p>If your results show a problem, don’t ignore it. Diabetes, high blood pressure and high cholesterol usually have no symptoms until they cause damage. See our guides to <a href="/articles/normal-blood-sugar-level-malaysia/">normal blood sugar and HbA1c levels</a> and <a href="/articles/blood-pressure-cholesterol-malaysia/">blood pressure and cholesterol</a>.</p>
+<p>If your results show a problem, don’t ignore it. Diabetes, high blood pressure and high cholesterol usually have no symptoms until they cause damage.</p>
 ${figure('blood-sample', 'A gloved hand holding a blood sample tube', 'The PeKa B40 screening includes blood tests for diabetes, cholesterol and kidney function.')}` },
       { id: 'mysalam', h: 'mySalam: critical illness and hospital income', tocLabel: 'mySalam', html: `<p><strong>mySalam</strong> is a separate free protection scheme for STR recipients and their spouses, up to age 65, run through a trust fund under the Ministry of Finance. The Budget 2027 speech confirmed it will continue in 2027.</p>
 <ul>
@@ -239,7 +239,7 @@ ${figure('healthy-salad', 'A colourful bowl of fresh salad with vegetables', 'Sm
 <li>urine tests for drugs (including opiates and cannabis, with methamphetamine added in December 2023), pregnancy in women, and sugar and protein</li>
 </ul>
 <p>A worker can be found unsuitable because of an infectious disease such as TB (including old TB that could become active again), hepatitis B or C, HIV, syphilis, malaria, filariasis or leprosy. Cancer, epilepsy, serious psychiatric illness, drug use and pregnancy also count. Chronic conditions such as high blood pressure, diabetes, heart disease, asthma and kidney disease may lead to an unsuitable result, or to a monitoring programme.</p>
-<p>FOMEMA figures cited by the Malaysian Medical Association show that in 2023 the screening found more than 6,400 cases of TB and more than 3,300 cases of hepatitis B among foreign workers. See our guides to <a href="/articles/hepatitis-b-malaysia/">hepatitis B</a> and <a href="/articles/tuberculosis-tb-malaysia/">tuberculosis (TB)</a>.</p>
+<p>FOMEMA figures cited by the Malaysian Medical Association show that in 2023 the screening found more than 6,400 cases of TB and more than 3,300 cases of hepatitis B among foreign workers. See our guides to hepatitis B and tuberculosis (TB).</p>
 ${figure('blood-sample', 'A gloved hand holding a blood sample tube', 'The FOMEMA blood tests include HIV, hepatitis B and C, syphilis and malaria.')}` },
       { id: 'fees', h: 'FOMEMA fees in 2026', tocLabel: 'Fees', html: `<div class="table-wrap"><table>
 <thead><tr><th></th><th>Male worker</th><th>Female worker</th></tr></thead>

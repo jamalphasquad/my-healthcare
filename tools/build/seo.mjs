@@ -111,7 +111,7 @@ export const SEO = {
   'clinic-or-emergency-department': ['Clinic or Emergency Department? When to Call 999 in Malaysia', 'When to call 999, when to go to an emergency department, and when a GP clinic is the right choice. A calm guide for families in the Klang Valley.'],
   home: ['Clinic Directory for KL & Malaysia | HealthcareDirectory.my', 'Find clinics in Kuala Lumpur, Selangor and across Malaysia with opening hours, phone numbers and directions, plus practical health articles.'],
   clinics: ['Clinics in KL, Selangor & Malaysia: Hours & Phone', 'Clinic directory for Kuala Lumpur, Selangor, Melaka, Perak and more: opening hours, phone numbers and directions, including 24-hour clinics.'],
-  articles: ['Health Articles for Malaysians | HealthcareDirectory.my', 'Health articles for Malaysian readers: dengue, haze, breast screening, blood pressure and mental wellbeing, based on KKM and WHO advice.'],
+  articles: ['Guides to Getting Care in Malaysia | HealthcareDirectory.my', 'Guides to vaccines, health screening, FOMEMA, PeKa B40, mySalam and medical certificates in Malaysia: costs, where to go and what to bring.'],
   privacy: ['Privacy Notice (PDPA) | HealthcareDirectory.my', 'How HealthcareDirectory.my collects, uses and protects personal data under Malaysia’s Personal Data Protection Act 2010 (PDPA), and your rights.'],
 };
 for (const [k, [t, d]] of Object.entries(SEO)) {

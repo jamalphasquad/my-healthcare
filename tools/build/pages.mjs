@@ -22,7 +22,7 @@ function hoursSpec(hours) {
 }
 
 // Health guides linked from clinic and area pages, so articles get links from the directory.
-const GP_GUIDES = ['clinic-or-emergency-department', 'free-health-screening-malaysia', 'dengue-klang-valley-first-three-days'];
+const GP_GUIDES = ['clinic-or-emergency-department', 'free-health-screening-malaysia', 'medical-certificate-mc-malaysia'];
 const AESTHETIC_GUIDES = ['pico-laser-melasma-malaysia', 'skin-boosters-malaysia', 'weight-loss-injections-malaysia'];
 export const guideLinks = (articles, aesthetic, extra = []) => [...extra, ...(aesthetic ? AESTHETIC_GUIDES : GP_GUIDES)]
   .map((s) => articles.find((a) => a.slug === s)).filter(Boolean).map((a) => [`/articles/${a.slug}/`, a.crumb || a.title]);
@@ -225,7 +225,7 @@ ${clinics.length ? `<form class="finder" id="finder" role="search" aria-label="F
 <div class="finder__field"><span class="finder__label" id="finder-service-label">I need</span><select id="finder-service" name="service" aria-labelledby="finder-service-label" data-dropdown><option value="all">Any service</option>${services.map(([k, l]) => `<option value="${k}">${esc(l)}</option>`).join('')}</select></div>
 <div class="finder__field"><span class="finder__label" id="finder-area-label">Near</span><select id="finder-area" name="area" aria-labelledby="finder-area-label" data-dropdown><option value="all">Anywhere</option>${filterGroups(clinics, areas).items.map((a) => `<option value="${a.slug}">${esc(a.label)}</option>`).join('')}</select></div>
 <button class="btn btn--sq" type="submit">Find clinics</button>
-</form>` : '<div class="cta-row"><a class="btn" href="/articles/">Read health guides</a><a class="btn btn--ghost" href="/contact/#list">List your clinic</a></div>'}
+</form>` : '<div class="cta-row"><a class="btn" href="/articles/">Read our guides</a><a class="btn btn--ghost" href="/contact/#list">List your clinic</a></div>'}
 <div class="trust"><span>Free to use</span><span aria-hidden="true">&middot;</span><span>${clinics.length ? 'Hours shown in Malaysia time' : 'KL clinics coming soon'}</span><span aria-hidden="true">&middot;</span><span>Updated ${longDate(SITE.updated).replace(/^\d+ /, '')}</span></div>
 </div>
 <div class="hero__media">
@@ -248,7 +248,7 @@ ${img('kl-skyline', 'Kuala Lumpur skyline with Menara Kuala Lumpur under a blue 
 <span class="eyebrow">Seasonal &middot; Dengue</span>
 <h3>Ten minutes a week, no standing water.</h3>
 <p>Check pots, drains and containers weekly. See a doctor if a fever lasts more than two days.</p>
-<a href="/articles/dengue-klang-valley-first-three-days/">Read the dengue guide &rarr;</a>
+<a href="/articles/dengue-vaccine-qdenga-malaysia/">Read about the dengue vaccine &rarr;</a>
 </article>
 </div>
 </section>
@@ -286,8 +286,8 @@ ${browseLinks(coll, { skip: [coll?.areaLinks] })}
 
 <section id="articles" class="wrap section" aria-labelledby="ar-h" style="padding-top:80px;padding-bottom:80px">
 <div class="section-head" style="margin-bottom:32px">
-<div class="stack g10"><span class="eyebrow">Health articles</span><h2 id="ar-h" class="h-section">Clear guidance, <em>written for Malaysia.</em></h2></div>
-<div class="chips chips-scroll" role="group" aria-label="Filter articles by topic">
+<div class="stack g10"><span class="eyebrow">Guides</span><h2 id="ar-h" class="h-section">Getting care, <em>step by step.</em></h2></div>
+<div class="chips chips-scroll" role="group" aria-label="Filter guides by topic">
 <button type="button" class="chip" data-home-cat="all" aria-pressed="true">All</button>
 ${homeCats.map(([k, l]) => `<button type="button" class="chip" data-home-cat="${k}" aria-pressed="false">${esc(l)}</button>`).join('\n')}
 </div>
@@ -304,7 +304,7 @@ ${homeCats.map(([k, l]) => `<button type="button" class="chip" data-home-cat="${
 <div class="post-grid" data-home-posts data-api="/api/articles">
 ${rest.map((a) => postCard(a)).join('\n')}
 </div>
-<p style="margin-top:40px"><a class="btn btn--ghost" href="/articles/" data-home-all>See all health articles</a></p>
+<p style="margin-top:40px"><a class="btn btn--ghost" href="/articles/" data-home-all>See all guides</a></p>
 </section>
 
 <section id="areas" class="areas" aria-labelledby="nb-h">
@@ -544,7 +544,7 @@ export function articlesIndex({ articles, topics, featuredSlug }) {
   fs.rmSync(path.join(OUT, 'articles/page'), { recursive: true, force: true });
   for (let n = 1; n <= pages; n++) {
     const posts = list.slice((n - 1) * POSTS_PER_PAGE, n * POSTS_PER_PAGE);
-    const items = [['/', 'Home'], ['/articles/', 'Health articles'], ...(n > 1 ? [[blogPath(n), `Page ${n}`]] : [])];
+    const items = [['/', 'Home'], ['/articles/', 'Guides'], ...(n > 1 ? [[blogPath(n), `Page ${n}`]] : [])];
     const ld = { '@context': 'https://schema.org', '@graph': [
       { '@type': 'Blog', '@id': abs('/articles/#blog'), name: `${SITE.name} Health Articles`, url: abs('/articles/'), inLanguage: SITE.lang, publisher: { '@id': SITE.url + '/#org' },
         blogPost: (n === 1 ? [featured, ...posts] : posts).map((a) => ({ '@type': 'BlogPosting', headline: a.title, url: abs(`/articles/${a.slug}/`), datePublished: a.published, dateModified: a.modified, image: abs(`/assets/img/${a.image}-og.jpg`) })) },
@@ -559,10 +559,10 @@ export function articlesIndex({ articles, topics, featuredSlug }) {
 ${crumbs(items)}
 <div class="blog-head__grid">
 <div class="stack g16">
-<h1 id="blog-h" class="h-hero" style="font-size:clamp(40px,5vw,62px)">Health articles, <em>written for Malaysia.</em></h1>
-<p class="lede" style="max-width:540px">Calm, practical guidance based on Ministry of Health and WHO advice — with links to clinics near you.</p>
+<h1 id="blog-h" class="h-hero" style="font-size:clamp(40px,5vw,62px)">Guides to getting care <em>in Malaysia.</em></h1>
+<p class="lede" style="max-width:540px">Vaccines, screening, government schemes and paperwork: what each costs, where to get it and what to bring, with links to clinics near you.</p>
 </div>
-<label class="search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5B6B66" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg><span class="sr-only">Search articles</span><input id="article-search" type="search" placeholder="Search articles — e.g. dengue, diabetes" autocomplete="off"></label>
+<label class="search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5B6B66" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg><span class="sr-only">Search articles</span><input id="article-search" type="search" placeholder="Search articles — e.g. FOMEMA, flu vaccine" autocomplete="off"></label>
 </div>
 <div class="chips chips-scroll" role="group" aria-label="Topics" style="margin-top:28px">
 <button type="button" class="chip" data-cat-filter="all" aria-pressed="true">All</button>
@@ -584,27 +584,17 @@ ${img(featured.image, featured.imageAlt, { sizes: '(max-width: 960px) 100vw, 600
 ` : ''}
 <section class="wrap" data-blog data-api="/api/articles" data-page-size="${POSTS_PER_PAGE}" aria-labelledby="latest-h" style="padding-bottom:72px;scroll-margin-top:90px">
 <div class="section-head" style="align-items:baseline;margin-bottom:24px">
-<h2 id="latest-h" style="font-size:32px">${n === 1 ? 'Latest articles' : 'More articles'}</h2>
-<span class="js-count" aria-live="polite" style="font-size:14px;color:var(--muted-2)">${articles.length} articles${pages > 1 ? ` &middot; page ${n} of ${pages}` : ''}</span>
+<h2 id="latest-h" style="font-size:32px">${n === 1 ? 'All guides' : 'More guides'}</h2>
+<span class="js-count" aria-live="polite" style="font-size:14px;color:var(--muted-2)">${articles.length} guides${pages > 1 ? ` &middot; page ${n} of ${pages}` : ''}</span>
 </div>
 <div class="post-grid">
 ${posts.map((a) => postCard(a, { date: true })).join('\n')}
 </div>
-<div class="empty" hidden><p>No articles match that search yet.</p><button type="button" class="btn" data-blog-reset>Show all articles</button></div>
+<div class="empty" hidden><p>No guides match that search yet.</p><button type="button" class="btn" data-blog-reset>Show all guides</button></div>
 ${blogPager(n, pages)}
 </section>
 
-<section class="band" aria-labelledby="cal-h"><div class="wrap section stack" style="gap:28px">
-<div class="stack g10"><span class="eyebrow">Awareness calendar</span><h2 id="cal-h" class="h-section" style="font-size:clamp(28px,3vw,38px)">Health dates worth marking</h2></div>
-<ol class="calendar">
-<li style="background:var(--pink-bg)"><span class="d" style="color:var(--pink)">All of October</span><span class="t" style="color:var(--pink-ink)">Pink October</span><span class="s" style="color:var(--pink-muted)">Breast cancer awareness month</span></li>
-<li style="background:var(--mint)"><span class="d">10 October</span><span class="t">World Mental Health Day</span><span class="s">Checking in on yourself and others</span></li>
-<li style="background:var(--mint-2)"><span class="d">14 November</span><span class="t">World Diabetes Day</span><span class="s">Screening and everyday habits</span></li>
-<li style="background:var(--bg)"><span class="d">15 June</span><span class="t">ASEAN Dengue Day</span><span class="s">Clearing breeding sites at home</span></li>
-</ol>
-</div></section>
-
-${newsletter('New articles, screening reminders and clinic updates. No spam.').replace('class="wrap nl"', 'class="wrap nl" style="padding-top:72px"')}
+${newsletter('New guides, screening reminders and clinic updates. No spam.').replace('class="wrap nl"', 'class="wrap nl" style="padding-top:72px"')}
 ` + footer(topics);
     write(blogPath(n).slice(1) + 'index.html', html);
   }
@@ -612,7 +602,7 @@ ${newsletter('New articles, screening reminders and clinic updates. No spam.').r
 
 /* --------------------------- ARTICLE PAGE --------------------------- */
 export function articlePage(a, { articles, clinics, topics }) {
-  const items = [['/', 'Home'], ['/articles/', 'Health articles'], [`/articles/${a.slug}/`, a.crumb || a.title]];
+  const items = [['/', 'Home'], ['/articles/', 'Guides'], [`/articles/${a.slug}/`, a.crumb || a.title]];
   const url = abs(`/articles/${a.slug}/`);
   const related = (a.related || []).map((s) => articles.find((x) => x.slug === s)).filter(Boolean).slice(0, 3);
   while (related.length < 3) { const n = articles.find((x) => x !== a && !related.includes(x)); if (!n) break; related.push(n); }

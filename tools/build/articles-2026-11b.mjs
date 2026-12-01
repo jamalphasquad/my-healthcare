@@ -380,7 +380,7 @@ ${figure('doctor-notes', 'A doctor in blue gloves writing notes on a clipboard',
 </ul>
 <p><strong>Rapid tests</strong> using a finger-prick of blood give a result within minutes, so treatment can sometimes start on the same visit.</p>
 <p><strong>Timing:</strong> antibodies may not show up until a few weeks after infection. If you test soon after a risk and the result is negative, the doctor may ask you to repeat it later. If you have a sore, the doctor may also test the sore itself.</p>
-<p>Anyone with syphilis should also be tested for HIV, as the two often go together. See our guide to <a href="/articles/hiv-malaysia/">HIV testing, PrEP and treatment</a>.</p>` },
+<p>Anyone with syphilis should also be tested for HIV, as the two often go together.</p>` },
       { id: 'treatment', h: 'Syphilis treatment', tocLabel: 'Treatment', html: `<p>Under the Ministry of Health’s antibiotic guideline:</p>
 <ul>
 <li><strong>Early syphilis</strong> (infected within about the past 2 years) is treated with a <strong>single injection of benzathine penicillin</strong>.</li>
@@ -429,7 +429,7 @@ ${figure('doctor-notes', 'A doctor in blue gloves writing notes on a clipboard',
 <li><strong>Test regularly</strong> if you have new or several partners, and encourage partners to test.</li>
 <li><strong>HIV PrEP</strong> prevents HIV but not other STIs, so regular STI testing is part of PrEP care.</li>
 <li>In May 2026 the World Health Organization recommended <strong>doxy-PEP</strong>, a dose of doxycycline after sex, for some men who have sex with men and transgender women at high risk. It isn’t part of Ministry of Health policy in Malaysia, so discuss it with a doctor rather than self-medicating.</li>
-<li>The <strong>hepatitis B</strong> and <strong>HPV</strong> vaccines protect against two other sexually transmitted infections. See our guides to <a href="/articles/hepatitis-b-malaysia/">hepatitis B</a> and the <a href="/articles/hpv-vaccine-malaysia/">HPV vaccine</a>.</li>
+<li>The <strong>hepatitis B</strong> and <strong>HPV</strong> vaccines protect against two other sexually transmitted infections. See our guides to hepatitis B and the <a href="/articles/hpv-vaccine-malaysia/">HPV vaccine</a>.</li>
 </ul>` },
     ],
     clinicsMode: 'directory',
@@ -752,7 +752,7 @@ ${figure('nurse-stethoscope', 'A nurse with a stethoscope in a clinic', 'Screeni
 <li>See a doctor if the wound is deep, dirty, gaping, caused by a bite or a rusty or dirty object, or you aren’t sure when your last tetanus jab was.</li>
 </ol>
 <p><strong>Go to an emergency department</strong> for deep or heavily contaminated wounds, bleeding that won’t stop, or wounds that may need stitches or cleaning under anaesthetic. Deep, dirty wounds need proper cleaning as well as the jab. See our guide on <a href="/articles/clinic-or-emergency-department/">clinic or emergency department</a>.</p>
-<p><strong>During floods</strong>, the Ministry of Health advises people with open wounds not to wade, bathe or play in floodwater. Clean and cover any cuts quickly, and check your tetanus status. See our guide to <a href="/articles/floods-health-risks-malaysia/">floods and your health</a>.</p>
+<p><strong>During floods</strong>, the Ministry of Health advises people with open wounds not to wade, bathe or play in floodwater. Clean and cover any cuts quickly, and check your tetanus status.</p>
 ${figure('treatment-room', 'A clean, white clinic treatment room with an examination couch', 'GP clinics can clean minor wounds and give a tetanus booster. Deep or very dirty wounds may need an emergency department.')}` },
       { id: 'schedule', h: 'Tetanus vaccines in Malaysia’s immunisation schedule', tocLabel: 'Childhood schedule', html: `<p>Under the National Immunisation Programme, children get six doses of tetanus-containing vaccine, free at government clinics and schools:</p>
 <div class="table-wrap"><table>

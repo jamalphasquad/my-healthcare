@@ -86,7 +86,7 @@ ${figure('bp-check-desk', 'A home blood pressure monitor next to an open noteboo
 </ul></div>
 <p>From a mobile phone you can also dial <a href="tel:112">112</a>.</p>` },
       { id: 'emergency', h: 'Go to the emergency department for', html: `<ul>
-<li>Dengue warning signs: severe stomach pain, persistent vomiting, bleeding, or drowsiness (see our <a href="/articles/dengue-klang-valley-first-three-days/">dengue guide</a>)</li>
+<li>Dengue warning signs: severe stomach pain, persistent vomiting, bleeding, or drowsiness</li>
 <li>A fever of 38°C or higher in a baby under three months old</li>
 <li>Severe abdominal pain</li>
 <li>Suspected broken bones, deep cuts or burns</li>

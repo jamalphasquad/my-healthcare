@@ -44,7 +44,7 @@ export function buildIndex({ articles, clinics, collectionPages = [] }) {
   }
   const pages = [
     ['Clinic directory: Kuala Lumpur', '/clinics/', 'All listed clinics with opening hours, phone numbers, services and directions.', 'clinics directory find a clinic near me klinik open now hours'],
-    ['Health articles', '/articles/', 'Every health article and clinic guide on HealthcareDirectory.my.', 'articles blog news guides awareness calendar'],
+    ['Guides', '/articles/', 'Guides to vaccines, screening, schemes and paperwork in Malaysia.', 'articles guides vaccines screening schemes fomema'],
     ['About & editorial policy', '/about/', 'Who we are, how the clinic directory works, and how we research and update our health articles.', 'about us editorial policy sources'],
     ['Contact & list your clinic', '/contact/', 'Get in touch, report a correction, or list your clinic in our directory for free.', 'contact email list your clinic add clinic correction'],
     ['Privacy notice (PDPA)', '/privacy/', 'How we handle personal data under Malaysia’s Personal Data Protection Act 2010.', 'privacy pdpa personal data'],

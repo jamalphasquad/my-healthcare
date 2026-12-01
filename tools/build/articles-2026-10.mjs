@@ -242,7 +242,7 @@ ${figure('doctor-notes', 'A doctor writing notes on a clipboard during a consult
     ],
     sections: [
       { id: 'why', h: 'Why get a flu vaccine?', html: `<p>Influenza is more than a bad cold. It can bring a high fever, body aches and exhaustion that last a week or longer. In older people, young children, pregnant women and people with heart, lung or kidney disease, it can lead to pneumonia and a hospital stay.</p>
-<p>Flu circulates all year round in Malaysia, with surges. In late 2025 a wave of flu clusters went through schools, and at the end of October that year flu-like illness still made up about 8% of clinic consultations, with severe respiratory infections about 10% of related hospital admissions. In September 2026, an influenza A cluster made dozens of students ill at a boarding school in Ipoh. Read more about <a href="/articles/influenza-a-malaysia/">influenza A symptoms, how long it lasts and treatment</a>.</p>
+<p>Flu circulates all year round in Malaysia, with surges. In late 2025 a wave of flu clusters went through schools, and at the end of October that year flu-like illness still made up about 8% of clinic consultations, with severe respiratory infections about 10% of related hospital admissions. In September 2026, an influenza A cluster made dozens of students ill at a boarding school in Ipoh.</p>
 ${figure('cold-flu', 'Tissues, nasal spray and a notebook on a desk', 'Flu usually comes on suddenly, with fever, chills, aches, a cough and tiredness.')}` },
       { id: 'who', h: 'Who should get vaccinated', html: `<p>The Ministry of Health encourages a yearly flu vaccine, especially for:</p>
 <ul>

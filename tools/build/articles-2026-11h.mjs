@@ -68,10 +68,10 @@ export const NOV_2026_H = [
 ${figure('doctor-consultation', 'A doctor speaking with a patient in a clinic', 'Malaysian citizens pay RM1 to see a doctor at a Klinik Kesihatan.')}` },
       { id: 'services', h: 'What services can you get?', tocLabel: 'Services', html: `<ul>
 <li>general outpatient care for common illness</li>
-<li><a href="/articles/normal-blood-sugar-level-malaysia/">diabetes</a>, <a href="/articles/blood-pressure-cholesterol-malaysia/">high blood pressure</a> and other long-term conditions</li>
+<li>diabetes, high blood pressure and other long-term conditions</li>
 <li>antenatal and postnatal care</li>
 <li><a href="/articles/baby-vaccination-schedule-malaysia/">baby and child vaccinations</a></li>
-<li>family planning and <a href="/articles/contraception-malaysia/">contraception</a></li>
+<li>family planning and contraception</li>
 <li>mental health care and help to stop smoking</li>
 <li>pre-employment, study, Haj and pre-marital health checks</li>
 <li>dental care, at clinics with a dental service</li>
@@ -91,7 +91,7 @@ ${figure('doctor-consultation', 'A doctor speaking with a patient in a clinic', 
       { id: 'choose', h: 'Klinik Kesihatan, private clinic or hospital?', tocLabel: 'Which to choose', html: `<ul>
 <li><strong>Choose a Klinik Kesihatan</strong> for long-term conditions, pregnancy care, baby vaccinations, and affordable care when you can wait.</li>
 <li><strong>Choose a private GP</strong> for a quick visit, or when you need a doctor at night or at a weekend. Your employer’s panel clinic may be free for you.</li>
-<li><strong>Go to a hospital emergency department or call <a href="tel:999">999</a></strong> for chest pain, stroke symptoms, severe breathlessness, heavy bleeding or a <a href="/articles/seizures-sawan-epilepsy-malaysia/">seizure</a>. Don’t wait to book. See our guide on <a href="/articles/clinic-or-emergency-department/">clinic or emergency department</a>.</li>
+<li><strong>Go to a hospital emergency department or call <a href="tel:999">999</a></strong> for chest pain, stroke symptoms, severe breathlessness, heavy bleeding or a seizure. Don’t wait to book. See our guide on <a href="/articles/clinic-or-emergency-department/">clinic or emergency department</a>.</li>
 </ul>
 <p>Doctors at government clinics can issue a <a href="/articles/medical-certificate-mc-malaysia/">medical chit (MC)</a> after examining you, and can refer you to a hospital specialist when needed.</p>` },
     ],
@@ -338,7 +338,7 @@ ${figure('doctor-notes', 'A doctor in blue gloves writing notes on a clipboard',
 <p><strong>If the result is Unsuitable:</strong></p>
 <ul>
 <li><strong>Appeals</strong> are only possible if FOMEMA emails to say the case is eligible. Register the appeal on the portal within <strong>2 weeks</strong> of certification, and submit any extra test results within 4 weeks of registering the appeal, or the case will be closed.</li>
-<li><strong>Not appealable:</strong> tuberculosis confirmed by radiologist audit, malaria, pregnancy, HIV and <a href="/articles/hepatitis-b-malaysia/">hepatitis B</a>.</li>
+<li><strong>Not appealable:</strong> tuberculosis confirmed by radiologist audit, malaria, pregnancy, HIV and hepatitis B.</li>
 <li><strong>Syphilis:</strong> FOMEMA’s appeal FAQ says it has been appealable since 20 July 2026, with treatment and 6 months’ monitoring, although another FOMEMA page still lists it as non-appealable. Check with FOMEMA.</li>
 <li><strong>Going home:</strong> workers who are not cleared must be sent home. For PLKS holders, the Check Out Memo has been online only since 1 September 2025, through MyPASS@JIM or FWCMS. Immigration counters no longer accept these applications.</li>
 </ul>
@@ -717,11 +717,11 @@ ${figure('vaccination', 'A healthcare worker giving an injection in the upper ar
 <li>active infections such as open tuberculosis</li>
 <li>active cancer on chemotherapy, or severe immune-suppressing treatment</li>
 </ul>
-<p>Stable <a href="/articles/blood-pressure-cholesterol-malaysia/">high blood pressure</a> and <a href="/articles/normal-blood-sugar-level-malaysia/">diabetes</a> don’t automatically rule you out, but get them under control well before the exam. Haj 2027 is expected around mid-May 2027, subject to the sighting of the moon, with the first flights from Malaysia around April.</p>` },
+<p>Stable high blood pressure and diabetes don’t automatically rule you out, but get them under control well before the exam. Haj 2027 is expected around mid-May 2027, subject to the sighting of the moon, with the first flights from Malaysia around April.</p>` },
       { id: 'other', h: 'Other vaccines to consider', tocLabel: 'Other vaccines', html: `<ul>
 <li><strong><a href="/articles/flu-vaccine-malaysia/">Influenza</a>:</strong> strongly recommended by the US CDC for pilgrims. Respiratory infections are very common during Haj.</li>
-<li><strong><a href="/articles/pneumonia-pneumococcal-vaccine-malaysia/">Pneumococcal</a>:</strong> pneumonia is among the most common reasons pilgrims are admitted to hospital. CDC advice covers those aged 65 and over and younger people with chronic illness. Ask your doctor.</li>
-<li><strong><a href="/articles/hepatitis-b-malaysia/">Hepatitis B</a>:</strong> worth considering, as sharing razor blades at the end of the pilgrimage carries a risk. Use only licensed barbers and a new blade.</li>
+<li><strong><a href="/articles/flu-vaccine-malaysia/">Pneumococcal</a>:</strong> pneumonia is among the most common reasons pilgrims are admitted to hospital. CDC advice covers those aged 65 and over and younger people with chronic illness. Ask your doctor.</li>
+<li><strong>Hepatitis B:</strong> worth considering, as sharing razor blades at the end of the pilgrimage carries a risk. Use only licensed barbers and a new blade.</li>
 <li><strong><a href="/articles/tetanus-injection-att-malaysia/">Tetanus</a>:</strong> check whether you are up to date.</li>
 </ul>` },
       { id: 'safety', h: 'Side effects, pregnancy and who should check first', tocLabel: 'Side effects', html: `<ul>
@@ -732,13 +732,13 @@ ${figure('vaccination', 'A healthcare worker giving an injection in the upper ar
 <li><strong>Children:</strong> Saudi rules don’t set a minimum age, and travel health guidance covers those aged 1 and over. Ask your doctor about the right vaccine for your child.</li>
 </ul>` },
       { id: 'staying-well', h: 'Staying well on your trip', tocLabel: 'Staying well', html: `<ul>
-<li><strong>Heat:</strong> temperatures can reach 50°C. Drink fluids regularly, avoid direct sun and rest in the shade. If you take water tablets (diuretics), ask your doctor before you go whether they need adjusting. Know your <a href="/articles/normal-body-temperature-fever-adults-malaysia/">temperature numbers and danger signs</a>.</li>
+<li><strong>Heat:</strong> temperatures can reach 50°C. Drink fluids regularly, avoid direct sun and rest in the shade. If you take water tablets (diuretics), ask your doctor before you go whether they need adjusting.</li>
 <li><strong>“Haj cough”:</strong> coughs and chest infections spread easily. Wash your hands, and wear a mask in crowds. See a doctor for fever, breathlessness or a cough that is getting worse.</li>
 <li><strong>MERS:</strong> avoid camels and raw camel products. About 35% of people with this infection die. Seek medical advice if you develop a fever or cough within 14 days of returning, and tell the doctor you have been to Saudi Arabia.</li>
 <li><strong>Medicines:</strong> carry them in their original packaging, with documents listing your conditions and treatment. Malaysian Haj pilgrims have also been registered for an International Patient Summary through MySejahtera.</li>
 <li><strong>Diabetes:</strong> pack your medicines, syringes, glucose meter and fast-acting carbohydrate. Ask your doctor how to adjust doses for long walking days.</li>
 <li><strong>Feet:</strong> long walks can cause blisters. People with diabetes or numb feet should wear protective footwear and cover any sore.</li>
-<li><strong>Tummy upsets:</strong> keep to safe food and drink, and see our guide to <a href="/articles/diarrhoea-cirit-birit-malaysia/">diarrhoea (cirit birit)</a>.</li>
+<li><strong>Tummy upsets:</strong> keep to safe food and drink.</li>
 </ul>` },
     ],
     clinicsMode: 'directory',
