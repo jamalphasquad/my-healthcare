@@ -133,20 +133,20 @@ ${figure('nurse-stethoscope', 'A doctor holding a stethoscope', 'Regular antenat
     title: 'Baby and child vaccination schedule in Malaysia: what each jab is for, and what to expect',
     crumb: 'Baby vaccination schedule',
     desc: 'The National Immunisation Programme schedule from birth to 15 years, what the 6-in-1 vaccine protects against, side effects after jabs, and optional vaccines.',
-    excerpt: 'Malaysia’s free childhood vaccines, age by age: what your baby gets at birth, 2, 3 and 5 months, what the 6-in-1 jab covers, normal side effects, when to call a doctor, and optional extras.',
-    standfirst: 'Malaysia’s National Immunisation Programme protects children against 13 serious diseases, free at government clinics. Here is the schedule from birth to age 15, what each vaccine is for, what to expect after the jabs, and which optional vaccines private clinics offer.',
-    cat: 'prevention', catLabel: 'Prevention', published: PUB, modified: PUB, author: AUTHOR, news: false, medical: true,
+    excerpt: 'Malaysian children get their national programme vaccines free at a Klinik Kesihatan, starting at birth, with the 6-in-1 jab at 2, 3 and 5 months. A mild fever and a sore leg are normal afterwards, a fit or signs of an allergic reaction need a doctor straight away, and private clinics sell optional extras.',
+    standfirst: 'Malaysia’s National Immunisation Programme protects children against 13 serious diseases, and the vaccines are free at government clinics. The schedule runs from birth to age 15, and private clinics offer some optional vaccines on top.',
+    cat: 'prevention', catLabel: 'Prevention', published: PUB, modified: '2026-12-01', author: AUTHOR, news: false, medical: true,
     about: ['Vaccination', 'Imunisasi'],
     image: 'paediatrician', imageAlt: 'A doctor listening to a baby’s chest with a stethoscope',
     keyPoints: [
-      'National Immunisation Programme vaccines are free for Malaysian children at government health clinics (Klinik Kesihatan).',
-      'At 2, 3 and 5 months, babies get the 6-in-1 vaccine, which protects against diphtheria, tetanus, whooping cough, polio, Hib and hepatitis B, with a booster at 18 months.',
-      'Pneumococcal vaccine is given at 4 and 6 months with a booster at 15 months, and MMR at 9 and 12 months.',
-      'Fever, fussiness and a sore leg for a day or two are common. Seek urgent help for a fit, a very high fever, or signs of an allergic reaction.',
-      'Measles cases nearly doubled to 3,791 in 2024, and young babies died of whooping cough in 2023. Keep to the schedule, and catch up on missed doses.',
+      'Malaysian children get National Immunisation Programme vaccines free at government health clinics (Klinik Kesihatan).',
+      'Babies get the 6-in-1 vaccine at 2, 3 and 5 months, with a booster at 18 months. It protects against diphtheria, tetanus, whooping cough, polio, Hib and hepatitis B.',
+      'The pneumococcal vaccine is given at 4 and 6 months with a booster at 15 months, and MMR at 9 and 12 months.',
+      'Fever, fussiness and a sore leg for a day or two are common. Get urgent help for a fit, a very high fever or signs of an allergic reaction.',
+      'Measles cases nearly doubled to 3,791 in 2024, and young babies died of whooping cough in 2023, so keep to the schedule and catch up on any missed doses.',
     ],
     sections: [
-      { id: 'schedule', h: 'The National Immunisation Programme schedule', tocLabel: 'The schedule', html: `<p>This is the Ministry of Health schedule, as published on the government’s MyGOV portal in 2026:</p>
+      { id: 'schedule', h: 'The National Immunisation Programme schedule', tocLabel: 'The schedule', html: `<p>This is the Ministry of Health schedule as published on the government’s MyGOV portal in 2026:</p>
 <div class="table-wrap"><table>
 <thead><tr><th>Age</th><th>Vaccine</th><th>Protects against</th></tr></thead>
 <tbody>
@@ -165,51 +165,51 @@ ${figure('nurse-stethoscope', 'A doctor holding a stethoscope', 'Regular antenat
 <tr><td>Year 6 (girls)</td><td>HPV (single dose)</td><td>The virus behind most cervical cancers</td></tr>
 <tr><td>15 years</td><td>Tetanus booster</td><td>Tetanus</td></tr>
 </tbody></table></div>
-<p>Your child’s clinic may adjust timing, for example for premature babies. Babies still have growth and development checks at 1 and 6 months, even where no vaccine is due.</p>` },
-      { id: 'six-in-one', h: 'What is the 6-in-1 vaccine?', tocLabel: 'The 6-in-1 vaccine', html: `<p>Since November 2020, Malaysia has used a <strong>hexavalent (6-in-1) vaccine</strong>, which combines protection against six diseases in one injection: diphtheria, tetanus, pertussis (whooping cough), polio, <em>Haemophilus influenzae</em> type b (Hib) and hepatitis B. It replaced an older 5-in-1 vaccine plus separate hepatitis B shots, cutting the number of injections a baby needs.</p>
-<p>Parents often search for it by brand name, such as “Hexaxim”, which is one brand of 6-in-1 vaccine. The government programme and private clinics may use different brands. They protect against the same six diseases.</p>
+<p>Your child’s clinic may change the timing, for example for a premature baby. Babies also have growth and development checks at 1 and 6 months, even when no vaccine is due.</p>` },
+      { id: 'six-in-one', h: 'What is the 6-in-1 vaccine?', tocLabel: 'The 6-in-1 vaccine', html: `<p>Since November 2020, Malaysia has used a hexavalent (6-in-1) vaccine that protects against six diseases in one injection: diphtheria, tetanus, pertussis (whooping cough), polio, <em>Haemophilus influenzae</em> type b (Hib) and hepatitis B. It replaced an older 5-in-1 vaccine and the separate hepatitis B shots, so babies now need fewer injections.</p>
+<p>Many parents search for it by a brand name such as “Hexaxim”. The government programme and private clinics may use different brands, but they all protect against the same six diseases.</p>
 ${figure('vaccination', 'A vaccine injection being given in the upper arm', 'Babies have their first 6-in-1 vaccine at 2 months, then at 3 and 5 months, with a booster at 18 months.')}` },
-      { id: 'why', h: 'Why keeping to the schedule matters', tocLabel: 'Why it matters', html: `<p>Vaccine-preventable diseases are returning where coverage slips:</p>
+      { id: 'why', h: 'Why keeping to the schedule matters', tocLabel: 'Why it matters', html: `<p>Diseases that vaccines prevent come back when fewer children are vaccinated:</p>
 <ul>
-<li><strong>Measles</strong> cases rose from 2,002 in 2023 to <strong>3,791 in 2024</strong>, and 44% of cases were in children under 5. Although national coverage is high, only 62% of districts reached the 95% MMR coverage needed to stop outbreaks.</li>
-<li><strong>Whooping cough</strong> killed <strong>43 babies under 5 months old in 2023</strong>, babies too young to be fully vaccinated. That is why the vaccine is now offered free in pregnancy too.</li>
+<li>Measles cases rose from 2,002 in 2023 to <strong>3,791 in 2024</strong>, and 44% of cases were in children under 5. National coverage is high, but only 62% of districts reached the 95% MMR coverage needed to stop outbreaks.</li>
+<li>Whooping cough killed <strong>43 babies under 5 months old in 2023</strong>. They were too young to be fully vaccinated, which is why the whooping cough vaccine is now also offered free in pregnancy.</li>
 <li>Recorded vaccine refusals rose from 637 in 2013 to 1,603 in 2016.</li>
 </ul>
-<p>Vaccines give the best protection when given on time. If your child has missed a dose, talk to your clinic about catching up. In most cases a delayed dose is simply given, and the course doesn’t need to start again.</p>` },
+<p>Vaccines protect best when they are given on time. If your child has missed a dose, ask your clinic about catching up. Usually the late dose is simply given and the course doesn’t start again.</p>` },
       { id: 'side-effects', h: 'What to expect after the jabs', tocLabel: 'Side effects', html: `<p>Most reactions are mild and settle within 2 to 3 days:</p>
 <ul>
-<li>Redness, swelling, soreness or a small lump where the injection was given</li>
+<li>Redness, swelling, soreness or a small lump where the needle went in</li>
 <li>A mild fever</li>
 <li>Fussiness, sleepiness or a poor appetite for a day or so</li>
 </ul>
-<p>Offer extra feeds and cuddles, and dress your baby lightly. If your baby has a fever and seems uncomfortable, ask the clinic or a pharmacist about <strong>paracetamol</strong>, dosed by weight. Never give aspirin to children.</p>
+<p>Give extra feeds and cuddles, and dress your baby in light clothes. If your baby has a fever and seems uncomfortable, ask the clinic or a pharmacist about paracetamol, which is dosed by weight. Never give aspirin to children.</p>
 <div class="box box--pink" role="note"><span class="box__title">Get urgent medical help if your child</span><ul>
 <li>Has a fit (seizure)</li>
 <li>Has a temperature of 39°C or higher, or seems very unwell</li>
 <li>Cries non-stop for 3 hours or more</li>
-<li>Has signs of an allergic reaction: swelling of the face or lips, difficulty breathing, or a widespread rash. Call 999.</li>
+<li>Has signs of an allergic reaction, such as swelling of the face or lips, difficulty breathing or a widespread rash. Call 999.</li>
 </ul></div>
-<p>A fit caused by fever (a febrile seizure) is frightening, but usually stops on its own and doesn’t cause lasting harm. Always get your child checked afterwards.</p>` },
+<p>A fit caused by fever (a febrile seizure) is frightening, but it usually stops on its own and doesn’t cause lasting harm. Have your child checked afterwards every time.</p>` },
       { id: 'where-to-go', h: 'Where to get vaccines, and what they cost', tocLabel: 'Where and cost', html: `<ul>
-<li><strong>Government health clinics (Klinik Kesihatan):</strong> all National Immunisation Programme vaccines are free for Malaysian children. Non-citizens pay a fee.</li>
-<li><strong>Private clinics:</strong> can give the same vaccines for a fee, and often offer optional extras.</li>
-<li><strong>Records:</strong> keep your child’s health record book safe, as it is needed for primary school registration. For babies born from July 2022, vaccination records also appear in MySejahtera.</li>
+<li>Government health clinics (Klinik Kesihatan) give all National Immunisation Programme vaccines free to Malaysian children. Non-citizens pay a fee.</li>
+<li>Private clinics give the same vaccines for a fee and often offer optional extras.</li>
+<li>Keep your child’s health record book safe, because you need it to register for primary school. For babies born from July 2022, vaccination records also appear in MySejahtera.</li>
 </ul>
-<p><strong>Optional vaccines</strong> commonly offered privately, which are not part of the free programme, include rotavirus, chickenpox (varicella), influenza, hepatitis A, meningococcal and typhoid vaccines, and pneumococcal vaccines covering more strains. Ask your doctor which are worth considering for your child. Flu vaccines for children are covered in our <a href="/articles/flu-vaccine-malaysia/">flu vaccine guide</a>.</p>` },
-      { id: 'pregnancy', h: 'Vaccines in pregnancy protect your baby too', tocLabel: 'Vaccines in pregnancy', html: `<p>Since May 2025, Ministry of Health clinics offer the <strong>whooping cough (Tdap) vaccine free to pregnant women at 28 to 32 weeks</strong>. Antibodies pass to the baby and protect them in the first weeks of life, before their own 6-in-1 doses start. The flu vaccine is also recommended in pregnancy.</p>` },
+<p>Private clinics commonly offer optional vaccines that aren’t part of the free programme, including rotavirus, chickenpox (varicella), influenza, hepatitis A, meningococcal and typhoid vaccines, and pneumococcal vaccines that cover more strains. Ask your doctor which are worth it for your child. Our <a href="/articles/flu-vaccine-malaysia/">flu vaccine guide</a> covers flu vaccines for children.</p>` },
+      { id: 'pregnancy', h: 'Vaccines in pregnancy protect your baby too', tocLabel: 'Vaccines in pregnancy', html: `<p>Since May 2025, Ministry of Health clinics have offered the <strong>whooping cough (Tdap) vaccine free to pregnant women at 28 to 32 weeks</strong>. The mother’s antibodies pass to the baby and protect them in the first weeks of life, before their own 6-in-1 doses start. The flu vaccine is also recommended in pregnancy.</p>` },
     ],
     clinicsMode: 'directory',
     clinicsHeading: 'Where to vaccinate your child',
     clinicsTocLabel: 'Where to vaccinate',
-    clinicsIntro: 'Free National Immunisation Programme vaccines are given at your nearest Klinik Kesihatan. Many private GP clinics also give childhood and optional vaccines. Call ahead to check stock. Our directory lists GP clinics across Kuala Lumpur, Selangor and other states.',
+    clinicsIntro: 'Your nearest Klinik Kesihatan gives the free National Immunisation Programme vaccines. Many private GP clinics also give childhood and optional vaccines, so call ahead to check they have stock. Our directory lists GP clinics across Kuala Lumpur, Selangor and other states.',
     clinicLinks: [['/clinics/gp-clinics/', 'GP clinics'], ['/clinics/open-saturday/', 'Clinics open on Saturday'], ['/clinics/open-sunday/', 'Clinics open on Sunday']],
     faqs: [
-      ['Which vaccines does a baby get at 2 months in Malaysia? (Vaksin bayi 2 bulan)', 'The first dose of the 6-in-1 vaccine, which protects against diphtheria, tetanus, whooping cough, polio, Hib and hepatitis B. Further doses follow at 3 and 5 months, with a booster at 18 months.'],
-      ['What is Hexaxim for? (Hexaxim vaksin apa)', 'Hexaxim is one brand of 6-in-1 (hexavalent) vaccine. It protects against diphtheria, tetanus, whooping cough, polio, Hib and hepatitis B. The government programme gives a 6-in-1 vaccine free at 2, 3, 5 and 18 months.'],
-      ['Are baby vaccines free in Malaysia?', 'Yes. National Immunisation Programme vaccines are free for Malaysian children at government health clinics. Private clinics charge for the same vaccines and for optional ones.'],
-      ['Is fever normal after a baby’s vaccination?', 'A mild fever and fussiness for a day or two is common. Seek urgent help for a fit, a temperature of 39°C or more, non-stop crying for 3 hours or more, or signs of an allergic reaction.'],
-      ['What if my child missed a vaccine?', 'Talk to your clinic about catching up. In most cases the missed dose is simply given late, and the course doesn’t need to restart.'],
-      ['Is the rotavirus vaccine free in Malaysia?', 'No. Rotavirus, chickenpox, influenza and some other vaccines aren’t part of the free national programme, but are available at private clinics.'],
+      ['Which vaccines does a baby get at 2 months in Malaysia? (Vaksin bayi 2 bulan)', 'The first dose of the 6-in-1 vaccine, which protects against diphtheria, tetanus, whooping cough, polio, Hib and hepatitis B. The next doses are at 3 and 5 months, with a booster at 18 months.'],
+      ['What is Hexaxim for? (Hexaxim vaksin apa)', 'Hexaxim is one brand of 6-in-1 (hexavalent) vaccine, which protects against diphtheria, tetanus, whooping cough, polio, Hib and hepatitis B. The government programme gives a 6-in-1 vaccine free at 2, 3, 5 and 18 months.'],
+      ['Are baby vaccines free in Malaysia?', 'Yes, for Malaysian children at government health clinics. Private clinics charge for the same vaccines and for optional ones.'],
+      ['Is fever normal after a baby’s vaccination?', 'A mild fever and fussiness for a day or two are common. Get urgent help for a fit, a temperature of 39°C or more, non-stop crying for 3 hours or more, or signs of an allergic reaction.'],
+      ['What if my child missed a vaccine?', 'Ask your clinic about catching up. Usually the missed dose is simply given late, and the course doesn’t need to restart.'],
+      ['Is the rotavirus vaccine free in Malaysia?', 'No. Rotavirus, chickenpox, influenza and some other vaccines aren’t part of the free national programme, but you can get them at private clinics.'],
     ],
     sources: [
       ['MyGOV — Child immunisation programme and MOH schedule (2026)', 'https://www.malaysia.gov.my/en/categories/health/babies-and-children/child-immunisation-programme'],

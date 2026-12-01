@@ -679,30 +679,30 @@ ${figure('nurse-stethoscope', 'A nurse with a stethoscope in a clinic', 'Screeni
     title: 'Tetanus injection (ATT) in Malaysia: when you need one after a cut, rusty nail or bite',
     crumb: 'Tetanus injection (ATT)',
     desc: 'Do you need a tetanus injection (ATT, suntikan tetanus)? When a cut, rusty nail, bite or burn needs a jab, booster intervals, the Malaysian schedule, pregnancy and side effects.',
-    excerpt: 'Tetanus is rare in Malaysia but often fatal, and it can follow a small, dirty wound. When a cut, rusty nail, animal bite or burn needs a tetanus injection (ATT), how often adults need a booster, and what vaccines Malaysian children and pregnant women get.',
-    standfirst: 'Tetanus is a serious infection that can follow even a small cut, puncture or graze contaminated with soil, dust or rust. It can’t be passed between people, and it is almost entirely preventable with a vaccine. In Malaysia the tetanus jab is often called ATT (anti-tetanus toxoid) or suntikan tetanus. Here is when you need one.',
-    cat: 'prevention', catLabel: 'Prevention', published: PUB, modified: PUB, author: AUTHOR, news: false, medical: true,
+    excerpt: 'Tetanus is rare in Malaysia but often fatal, and it can follow a small, dirty wound. Whether a cut, rusty nail, animal bite or burn needs a tetanus injection (ATT) depends on the wound and when you had your last dose, and adults need a booster about every 10 years.',
+    standfirst: 'Tetanus is a serious infection that can follow even a small cut, puncture or graze contaminated with soil, dust or rust. It can’t pass between people, and a vaccine prevents almost all cases. In Malaysia the jab is often called ATT (anti-tetanus toxoid) or suntikan tetanus, and whether you need one after an injury depends on the wound and your last dose.',
+    cat: 'prevention', catLabel: 'Prevention', published: PUB, modified: '2026-12-01', author: AUTHOR, news: false, medical: true,
     about: ['Tetanus', 'Tetanus toxoid', 'Suntikan tetanus'],
     image: 'vaccination', imageAlt: 'A vaccine injection being given in the upper arm',
     keyPoints: [
-      'Tetanus is caused by bacteria whose spores live in soil, dust, manure and on rusty or dirty objects. They enter through wounds and make a toxin that causes painful muscle spasms and lockjaw.',
+      'Tetanus bacteria live as spores in soil, dust and manure and on rusty or dirty objects. They get in through wounds and make a toxin that causes painful muscle spasms and lockjaw.',
       'After a clean, minor cut, you need a booster if your last tetanus dose was 10 or more years ago. After a dirty or deep wound, you need one if it was 5 or more years ago.',
-      'If you have never been fully vaccinated, or don’t know, and the wound is dirty or deep, you may need tetanus immunoglobulin as well as the vaccine.',
+      'If you were never fully vaccinated, or don’t know, and the wound is dirty or deep, you may need tetanus immunoglobulin as well as the vaccine.',
       'Malaysian children get 6 tetanus doses: at 2, 3, 5 and 18 months, at 7 years and at 15 years. Adults should have a booster about every 10 years.',
-      'Pregnant women get free tetanus-containing vaccines at government clinics, including Tdap, to protect themselves and the baby.',
+      'Government clinics give pregnant women free tetanus-containing vaccines, including Tdap, which protect both mother and baby.',
     ],
     sections: [
-      { id: 'what', h: 'What is tetanus?', tocLabel: 'What it is', html: `<p>Tetanus is caused by <em>Clostridium tetani</em>. Its spores are found everywhere in the environment, including <strong>soil, dust, ash and animal and human faeces</strong>, and on rusty or dirty objects such as nails, wire and tools. The rust itself doesn’t cause tetanus; it is the dirt on the object, and the deep puncture it makes, that matter.</p>
-<p>When spores get into a wound, especially a deep one with little air, they make a toxin that attacks the nerves. Tetanus doesn’t spread from person to person, and having it <strong>doesn’t make you immune</strong>, so people who recover still need vaccinating.</p>` },
-      { id: 'symptoms', h: 'Symptoms of tetanus', tocLabel: 'Symptoms', html: `<p>Symptoms usually start <strong>3 to 21 days</strong> after the injury, most often within 2 weeks, and the wound may already have healed:</p>
+      { id: 'what', h: 'What is tetanus?', tocLabel: 'What it is', html: `<p>Tetanus is caused by <em>Clostridium tetani</em>, a bacterium whose spores are everywhere: in soil, dust, ash and animal and human faeces, and on rusty or dirty objects such as nails, wire and tools. Rust itself doesn’t cause tetanus. The danger is the dirt on the object and the deep puncture it makes.</p>
+<p>Spores that get into a wound, especially a deep one with little air, make a toxin that attacks the nerves. Tetanus doesn’t spread from person to person. Having it doesn’t make you immune either, so people who recover still need the vaccine.</p>` },
+      { id: 'symptoms', h: 'Symptoms of tetanus', tocLabel: 'Symptoms', html: `<p>Symptoms usually start 3 to 21 days after the injury, most often within 2 weeks, by which time the wound may already have healed:</p>
 <ul>
-<li>stiffness and cramping of the jaw (<strong>lockjaw</strong>), so you can’t open your mouth</li>
-<li>stiff neck, difficulty swallowing</li>
-<li>painful muscle stiffness and spasms that spread down the body, which can be set off by noise or touch</li>
+<li>stiffness and cramping of the jaw (lockjaw), so you can’t open your mouth</li>
+<li>a stiff neck and difficulty swallowing</li>
+<li>painful muscle stiffness and spasms that spread down the body and can be set off by noise or touch</li>
 <li>fever, sweating, and changes in blood pressure and heart rate</li>
 </ul>
-<p>Tetanus is a medical emergency needing intensive care. Even with treatment, it can be fatal, especially in older people. In one case reported by Malaysian doctors in 2024, a 63-year-old man in Seremban who cut his knee after falling into a drain developed lockjaw 8 days later and died despite treatment.</p>
-<p><strong>Call <a href="tel:999">999</a> or go to an emergency department</strong> if someone develops jaw stiffness, difficulty swallowing or muscle spasms after an injury.</p>` },
+<p>Tetanus is a medical emergency that needs intensive care, and it can be fatal even with treatment, especially in older people. Malaysian doctors reported one such case in 2024: a 63-year-old man in Seremban cut his knee when he fell into a drain, developed lockjaw 8 days later and died despite treatment.</p>
+<p>If someone develops jaw stiffness, difficulty swallowing or muscle spasms after an injury, call <a href="tel:999">999</a> or go to an emergency department.</p>` },
       { id: 'when', h: 'Do I need a tetanus injection after a wound?', tocLabel: 'After a wound', html: `<p>It depends on the type of wound and when you last had a tetanus vaccine:</p>
 <div class="table-wrap"><table>
 <thead><tr><th>Your vaccination history</th><th>Clean, minor wound</th><th>Dirty, deep or tetanus-prone wound</th></tr></thead>
@@ -712,24 +712,24 @@ ${figure('nurse-stethoscope', 'A nurse with a stethoscope in a clinic', 'Screeni
 <tr><td>Fully vaccinated, last dose 10 or more years ago</td><td><strong>Booster</strong></td><td><strong>Booster</strong></td></tr>
 <tr><td>Not fully vaccinated, or don’t know</td><td><strong>Vaccine</strong>, and complete the course</td><td><strong>Vaccine and tetanus immunoglobulin</strong>, and complete the course</td></tr>
 </tbody></table></div>
-<p><strong>Tetanus-prone wounds</strong> include:</p>
+<p>Tetanus-prone wounds include:</p>
 <ul>
 <li>puncture wounds, such as stepping on a nail or a gardening injury</li>
-<li>wounds contaminated with soil, manure, faeces or saliva, including <strong>animal and human bites</strong></li>
+<li>wounds contaminated with soil, manure, faeces or saliva, including animal and human bites</li>
 <li>wounds with something stuck in them, or with dead or crushed tissue</li>
 <li>burns, crush injuries and broken bones that pierce the skin</li>
 <li>wounds that weren’t cleaned for several hours</li>
 </ul>
-<p>Get the jab <strong>as soon as possible</strong>, ideally on the day. If you missed that, it is still worth getting later. <strong>Tetanus immunoglobulin</strong> is an injection of ready-made antibodies for high-risk cases, usually given in a hospital emergency department.</p>
-<p>Antibiotics don’t prevent tetanus. For dog and cat bites, a doctor will also check whether you need rabies vaccination.</p>` },
+<p>Get the jab as soon as possible, ideally on the same day, but it is still worth getting later if you missed that. Tetanus immunoglobulin is an injection of ready-made antibodies for high-risk cases, and it is usually given in a hospital emergency department.</p>
+<p>Antibiotics don’t prevent tetanus. After a dog or cat bite, the doctor will also check whether you need rabies vaccination.</p>` },
       { id: 'first-aid', h: 'First aid for cuts and puncture wounds', tocLabel: 'First aid', html: `<ol>
-<li>Wash your hands, then <strong>rinse the wound well under clean running water</strong> for several minutes and wash around it with soap.</li>
-<li>Remove visible dirt. Don’t dig deep for objects that are stuck in. Leave those for a doctor.</li>
-<li>Stop bleeding with firm pressure using a clean cloth, then cover with a clean dressing.</li>
-<li>See a doctor if the wound is deep, dirty, gaping, caused by a bite or a rusty or dirty object, or you aren’t sure when your last tetanus jab was.</li>
+<li>Wash your hands, then rinse the wound well under clean running water for several minutes and wash around it with soap.</li>
+<li>Remove any dirt you can see. Leave objects that are stuck in for a doctor, and don’t dig for them.</li>
+<li>Press firmly on the wound with a clean cloth to stop the bleeding, then cover it with a clean dressing.</li>
+<li>See a doctor if the wound is deep, dirty or gaping, was caused by a bite or a rusty or dirty object, or you aren’t sure when you last had a tetanus jab.</li>
 </ol>
-<p><strong>Go to an emergency department</strong> for deep or heavily contaminated wounds, bleeding that won’t stop, or wounds that may need stitches or cleaning under anaesthetic. Deep, dirty wounds need proper cleaning as well as the jab. See our guide on <a href="/articles/clinic-or-emergency-department/">clinic or emergency department</a>.</p>
-<p><strong>During floods</strong>, the Ministry of Health advises people with open wounds not to wade, bathe or play in floodwater. Clean and cover any cuts quickly, and check your tetanus status.</p>
+<p>Go to an emergency department for deep or heavily contaminated wounds, bleeding that won’t stop, or wounds that may need stitches or cleaning under anaesthetic. A deep, dirty wound needs proper cleaning as well as the jab. Our guide on <a href="/articles/clinic-or-emergency-department/">clinic or emergency department</a> explains where to go.</p>
+<p>During floods, the Ministry of Health advises people with open wounds not to wade, bathe or play in floodwater. Clean and cover any cut quickly, and check when you last had a tetanus jab.</p>
 ${figure('treatment-room', 'A clean, white clinic treatment room with an examination couch', 'GP clinics can clean minor wounds and give a tetanus booster. Deep or very dirty wounds may need an emergency department.')}` },
       { id: 'schedule', h: 'Tetanus vaccines in Malaysia’s immunisation schedule', tocLabel: 'Childhood schedule', html: `<p>Under the National Immunisation Programme, children get six doses of tetanus-containing vaccine, free at government clinics and schools:</p>
 <div class="table-wrap"><table>
@@ -740,34 +740,34 @@ ${figure('treatment-room', 'A clean, white clinic treatment room with an examina
 <tr><td>7 years (Standard 1)</td><td>DT (diphtheria and tetanus)</td></tr>
 <tr><td>15 years (Form 3)</td><td>Tetanus booster (ATT)</td></tr>
 </tbody></table></div>
-<p>Six doses give long-lasting protection. See our <a href="/articles/baby-vaccination-schedule-malaysia/">baby and child vaccination schedule</a>.</p>` },
+<p>Together the six doses give long-lasting protection. Our <a href="/articles/baby-vaccination-schedule-malaysia/">baby and child vaccination schedule</a> has the full list of childhood vaccines.</p>` },
       { id: 'adults', h: 'Tetanus boosters for adults', tocLabel: 'Adult boosters', html: `<ul>
-<li>A booster about <strong>every 10 years</strong> keeps protection up. Doctors may use a vaccine against tetanus alone (ATT), tetanus and diphtheria (Td), or tetanus, diphtheria and whooping cough (Tdap).</li>
-<li>If you have <strong>never been vaccinated</strong>, or don’t know, you need a full course of 3 doses, spread over several months. Ask the doctor for the schedule.</li>
-<li>Older adults, gardeners, farmers, construction workers and people who travel to remote areas are especially worth checking.</li>
-<li>Keep a record of your last dose, for example in your phone, so you can answer the doctor’s question after an injury.</li>
+<li>A booster about every 10 years keeps your protection up. The doctor may use a vaccine against tetanus alone (ATT), against tetanus and diphtheria (Td), or against tetanus, diphtheria and whooping cough (Tdap).</li>
+<li>If you have never been vaccinated, or don’t know, you need a full course of 3 doses spread over several months. Ask the doctor for the schedule.</li>
+<li>Older adults, gardeners, farmers, construction workers and people who travel to remote areas should check their status in particular.</li>
+<li>Keep a note of your last dose, for example on your phone, so you can answer the doctor after an injury.</li>
 </ul>` },
-      { id: 'pregnancy', h: 'Tetanus vaccine in pregnancy', tocLabel: 'In pregnancy', html: `<p>Tetanus vaccination in pregnancy protects both the mother and the newborn baby, as tetanus can infect a baby’s umbilical cord stump after an unclean birth. Malaysia has vaccinated pregnant women against tetanus since 1976.</p>
+      { id: 'pregnancy', h: 'Tetanus vaccine in pregnancy', tocLabel: 'In pregnancy', html: `<p>Tetanus vaccination in pregnancy protects the mother and the newborn baby, because tetanus can infect a baby’s umbilical cord stump after an unclean birth. Malaysia has vaccinated pregnant women against tetanus since 1976.</p>
 <ul>
-<li>Since <strong>26 May 2025</strong>, the Ministry of Health offers <strong>free Tdap</strong> to pregnant women, which also protects the baby against whooping cough in the first months of life.</li>
-<li>According to the government portal, women in their first pregnancy get a tetanus toxoid dose and a Tdap dose, and in later pregnancies a Tdap dose. It is given at Klinik Kesihatan, Klinik Desa and maternal and child health clinics.</li>
+<li>Since 26 May 2025, the Ministry of Health has offered free Tdap to pregnant women. It also protects the baby against whooping cough in the first months of life.</li>
+<li>According to the government portal, women in their first pregnancy get a tetanus toxoid dose and a Tdap dose, and in later pregnancies a Tdap dose. Klinik Kesihatan, Klinik Desa and maternal and child health clinics give the vaccine.</li>
 <li>Tetanus vaccines are considered safe in pregnancy.</li>
 </ul>` },
-      { id: 'side-effects', h: 'Side effects of the tetanus injection', tocLabel: 'Side effects', html: `<p>Most people have no problems, or only a <strong>sore, red or swollen arm</strong> for a day or two, sometimes with a small lump at the injection site. Mild fever and tiredness are less common. Serious allergic reactions are very rare. Tell the doctor if you have reacted badly to a vaccine before.</p>` },
+      { id: 'side-effects', h: 'Side effects of the tetanus injection', tocLabel: 'Side effects', html: `<p>Most people have no problems, or only a sore, red or swollen arm for a day or two, sometimes with a small lump where the needle went in. Mild fever and tiredness are less common, and serious allergic reactions are very rare. Tell the doctor if you have reacted badly to a vaccine before.</p>` },
     ],
     clinicsMode: 'directory',
     clinicsHeading: 'Where to get a tetanus injection',
     clinicsTocLabel: 'Find a clinic',
-    clinicsIntro: 'Most GP clinics can clean a minor wound and give a tetanus booster on a walk-in basis. Injuries often happen in the evening or at weekends, so our directory lists clinics open 24 hours and late across Kuala Lumpur, Selangor and other states. For deep or very dirty wounds, go to an emergency department.',
+    clinicsIntro: 'Most GP clinics can clean a minor wound and give a tetanus booster without an appointment. Injuries often happen in the evening or at weekends, so our directory lists clinics open 24 hours and late across Kuala Lumpur, Selangor and other states. Go to an emergency department for deep or very dirty wounds.',
     clinicLinks: [['/clinics/near-me/', 'Clinics near me'], ['/clinics/open-24-hours/', '24-hour clinics'], ['/clinics/gp-clinics/', 'GP clinics']],
     faqs: [
-      ['What is an ATT injection?', 'ATT stands for anti-tetanus toxoid, the tetanus vaccine. In Malaysia the term is often used for any tetanus jab given after an injury or as a booster.'],
-      ['Do I need a tetanus jab after stepping on a rusty nail?', 'A puncture from a nail counts as a tetanus-prone wound. You need a booster if your last dose was 5 or more years ago, and may also need tetanus immunoglobulin if you were never fully vaccinated.'],
-      ['How long does a tetanus injection last?', 'After a full course, protection lasts about 10 years, which is why adults are advised to have a booster every 10 years.'],
-      ['How soon after an injury do I need a tetanus injection?', 'As soon as possible, ideally on the same day. If you missed that, it is still worth getting it later.'],
-      ['Do I need a tetanus injection after a dog or cat bite?', 'Bites are tetanus-prone wounds, so you may need a booster depending on your last dose. A doctor will also check whether you need rabies vaccination.'],
-      ['What are the symptoms of tetanus?', 'Jaw stiffness (lockjaw), a stiff neck, difficulty swallowing and painful muscle spasms, usually 3 to 21 days after the injury. It is an emergency.'],
-      ['Is the tetanus vaccine safe in pregnancy?', 'Yes. Malaysia gives pregnant women tetanus-containing vaccines, including free Tdap since May 2025, to protect the mother and baby.'],
+      ['What is an ATT injection?', 'ATT stands for anti-tetanus toxoid, the tetanus vaccine. In Malaysia people use the term for any tetanus jab, whether it is given after an injury or as a booster.'],
+      ['Do I need a tetanus jab after stepping on a rusty nail?', 'Yes, if your last dose was 5 or more years ago, because a nail puncture is a tetanus-prone wound. If you were never fully vaccinated, you may also need tetanus immunoglobulin.'],
+      ['How long does a tetanus injection last?', 'After a full course, protection lasts about 10 years, so adults are advised to have a booster every 10 years.'],
+      ['How soon after an injury do I need a tetanus injection?', 'As soon as possible, ideally on the same day. If you missed that, it is still worth getting later.'],
+      ['Do I need a tetanus injection after a dog or cat bite?', 'Possibly. Bites are tetanus-prone wounds, so whether you need a booster depends on your last dose. The doctor will also check whether you need rabies vaccination.'],
+      ['What are the symptoms of tetanus?', 'Jaw stiffness (lockjaw), a stiff neck, difficulty swallowing and painful muscle spasms, usually 3 to 21 days after the injury. Tetanus is an emergency.'],
+      ['Is the tetanus vaccine safe in pregnancy?', 'Yes. Malaysia gives pregnant women tetanus-containing vaccines, including free Tdap since May 2025, to protect mother and baby.'],
       ['Where can I get a tetanus injection?', 'At GP clinics and Klinik Kesihatan. For deep, very dirty or serious wounds, go to a hospital emergency department.'],
     ],
     sources: [
