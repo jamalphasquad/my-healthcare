@@ -653,32 +653,32 @@ ${figure('caring-hands', 'A person holding someone’s hands in reassurance', 'S
     title: 'Umrah and Haj vaccines for Malaysians (vaksin umrah): meningitis jab, certificates and health checks',
     crumb: 'Umrah and Haj vaccines',
     desc: 'Vaksin umrah and Haj vaccines for Malaysians: the meningitis jab rule, when to get it, what the certificate must show, flu and COVID-19 vaccines, the Haj health exam, and staying well.',
-    excerpt: 'Going for Umrah or Haj? What Saudi Arabia and the Malaysian Ministry of Health require, when to get the meningitis vaccine, what your certificate must show, how the Haj health exam works, and how to stay well in the heat and crowds.',
-    standfirst: 'Saudi Arabia requires pilgrims to be vaccinated against meningococcal meningitis, and the Malaysian Ministry of Health says Malaysian Haj and Umrah pilgrims must have the jab. It needs to be done at least two weeks before you travel, and the certificate has to show the right details. Here is what to arrange, and how to look after your health on the journey.',
-    cat: 'prevention', catLabel: 'Prevention', published: PUB, modified: PUB, author: AUTHOR, news: false, medical: true,
+    excerpt: 'Malaysian Umrah and Haj pilgrims need the meningitis vaccine, ideally at least two weeks before departure, with a certificate that shows the vaccine name and date. Haj pilgrims must also pass a health exam, and heat is one of the biggest dangers on the trip.',
+    standfirst: 'Saudi Arabia requires pilgrims to be vaccinated against meningococcal meningitis, and the Malaysian Ministry of Health says Malaysian Haj and Umrah pilgrims must have the jab. Get it at least two weeks before you travel, and check that the certificate shows the right details. Older pilgrims and people with chronic illness may also need flu and COVID-19 vaccines.',
+    cat: 'prevention', catLabel: 'Prevention', published: PUB, modified: '2026-12-02', author: AUTHOR, news: false, medical: true,
     about: ['Meningococcal vaccine', 'Umrah', 'Hajj'],
     image: 'vaccination', imageAlt: 'A healthcare worker giving a vaccination in the upper arm',
     keyPoints: [
-      'Saudi Arabia requires a meningococcal ACWY vaccine for Umrah and Haj pilgrims, given at least 10 days before arrival. The Malaysian Ministry of Health advises having it at least two weeks before departure.',
-      'A conjugate vaccine is valid for 5 years and a polysaccharide vaccine for 3 years. The certificate must show the vaccine name and date. If the type isn’t shown, it counts as valid for 3 years only.',
-      'Saudi Arabia also requires COVID-19 vaccination proof from Umrah pilgrims aged over 65, pregnant women and people with certain chronic conditions, and advises a flu vaccine for all.',
-      'Haj pilgrims must pass a health exam before receiving their offer. Saudi rules exclude people with conditions such as kidney failure on dialysis, advanced dementia, or late or high-risk pregnancy.',
-      'Heat is one of the biggest dangers. More than 1,300 people died of heat-related causes during Haj 2024. Drink regularly, avoid direct sun and ask your doctor about any water tablets you take.',
+      'Saudi Arabia requires Umrah and Haj pilgrims to have a meningococcal ACWY vaccine at least 10 days before arrival. The Malaysian Ministry of Health advises having it at least two weeks before departure.',
+      'A conjugate vaccine is valid for 5 years and a polysaccharide vaccine for 3 years. The certificate must show the vaccine name and date, and if it doesn’t show the type, it counts as valid for 3 years only.',
+      'Saudi Arabia also wants proof of COVID-19 vaccination from Umrah pilgrims aged over 65, pregnant women and people with certain chronic conditions, and it advises everyone to have a flu vaccine.',
+      'Haj pilgrims must pass a health exam before they receive their offer. Saudi rules exclude people with conditions such as kidney failure on dialysis, advanced dementia, or a late or high-risk pregnancy.',
+      'Heat is one of the biggest dangers: more than 1,300 people died of heat-related causes during Haj 2024. Drink regularly, keep out of direct sun and ask your doctor about any water tablets you take.',
     ],
     sections: [
-      { id: 'required', h: 'Which vaccines do you need for Umrah and Haj?', tocLabel: 'Vaccines needed', html: `<p>These are Saudi Arabia’s published requirements for the 1447H (2026) season, the latest available at the time of writing. <strong>Check for updates before you travel</strong>, especially for Haj 2027.</p>
+      { id: 'required', h: 'Which vaccines do you need for Umrah and Haj?', tocLabel: 'Vaccines needed', html: `<p>These are Saudi Arabia’s published requirements for the 1447H (2026) season, the latest available when this guide was written. <strong>Check for updates before you travel</strong>, especially for Haj 2027.</p>
 <div class="table-wrap"><table>
 <thead><tr><th>Vaccine</th><th>Requirement</th><th>Applies to</th></tr></thead>
 <tbody>
-<tr><td><strong>Meningococcal ACWY</strong></td><td>Required. At least 10 days before arrival.</td><td>All pilgrims</td></tr>
-<tr><td><strong>COVID-19</strong></td><td>Proof required for some Umrah pilgrims. Saudi Haj rules refer to “specific groups”.</td><td>For Umrah: over-65s, pregnant women and people with listed chronic conditions</td></tr>
-<tr><td><strong>Influenza</strong></td><td>Advised, using the current season’s vaccine</td><td>All pilgrims, especially older people and those with chronic illness</td></tr>
-<tr><td><strong>Polio and yellow fever</strong></td><td>Only for travellers from listed countries</td><td>Malaysia isn’t on these lists</td></tr>
-<tr><td><strong>Routine vaccines</strong></td><td>Saudi Arabia advises being up to date</td><td>Diphtheria, tetanus, whooping cough, polio, measles, mumps, chickenpox</td></tr>
+<tr><td>Meningococcal ACWY</td><td>Required. At least 10 days before arrival.</td><td>All pilgrims</td></tr>
+<tr><td>COVID-19</td><td>Proof required for some Umrah pilgrims. Saudi Haj rules refer to “specific groups”.</td><td>For Umrah: over-65s, pregnant women and people with listed chronic conditions</td></tr>
+<tr><td>Influenza</td><td>Advised, using the current season’s vaccine</td><td>All pilgrims, especially older people and those with chronic illness</td></tr>
+<tr><td>Polio and yellow fever</td><td>Only for travellers from listed countries</td><td>Malaysia isn’t on these lists</td></tr>
+<tr><td>Routine vaccines</td><td>Saudi Arabia advises being up to date</td><td>Diphtheria, tetanus, whooping cough, polio, measles, mumps, chickenpox</td></tr>
 </tbody></table></div>
-<p><strong>In Malaysia:</strong> in May 2024 the Ministry of Health said Malaysian pilgrims “are required to take meningococcal vaccines” for both Haj and Umrah. For the 2025 Haj season, the ministry also made COVID-19 and flu vaccines compulsory for pilgrims aged 65 and over or at high risk. Requirements for 2027 hadn’t been confirmed when this guide was written, so check with Tabung Haji or your Umrah agency.</p>` },
-      { id: 'meningitis', h: 'The meningitis jab: timing and your certificate', tocLabel: 'Meningitis jab', html: `<p>Meningococcal disease spreads easily in crowds and can be fatal: about <strong>1 in 6</strong> people with bacterial meningitis die. The World Health Organization reported 11 confirmed cases linked to Umrah between January and March 2025. None of those people had been vaccinated.</p>
-<p><strong>When to have it:</strong> Saudi rules say at least <strong>10 days before arrival</strong>. The Malaysian Ministry of Health advises at least <strong>two weeks before departure</strong>. Following the Malaysian advice meets both, and allows time for your body to build protection.</p>
+<p>In Malaysia, the Ministry of Health said in May 2024 that Malaysian pilgrims “are required to take meningococcal vaccines” for both Haj and Umrah. For the 2025 Haj season it also made COVID-19 and flu vaccines compulsory for pilgrims aged 65 and over or at high risk. The 2027 requirements hadn’t been confirmed when this guide was written, so check with Tabung Haji or your Umrah agency.</p>` },
+      { id: 'meningitis', h: 'The meningitis jab: timing and your certificate', tocLabel: 'Meningitis jab', html: `<p>Meningococcal disease spreads easily in crowds and can kill: about <strong>1 in 6</strong> people with bacterial meningitis die. The World Health Organization reported 11 confirmed cases linked to Umrah between January and March 2025, and none of those people had been vaccinated.</p>
+<p>Saudi rules say to have the vaccine at least <strong>10 days before arrival</strong>, and the Malaysian Ministry of Health advises at least <strong>two weeks before departure</strong>. Following the Malaysian advice meets both and gives your body time to build protection.</p>
 <div class="table-wrap"><table>
 <thead><tr><th>Vaccine type</th><th>Accepted for</th></tr></thead>
 <tbody>
@@ -686,27 +686,27 @@ ${figure('caring-hands', 'A person holding someone’s hands in reassurance', 'S
 <tr><td>Polysaccharide</td><td>3 years</td></tr>
 <tr><td>Type not shown on the certificate</td><td>3 years only</td></tr>
 </tbody></table></div>
-<p><strong>Your certificate should:</strong></p>
+<p>Your certificate should:</p>
 <ul>
-<li>clearly show the <strong>vaccine name</strong> and the <strong>date</strong> you had it</li>
+<li>clearly show the vaccine name and the date you had it</li>
 <li>have your name spelled as in your passport</li>
 <li>be an official vaccination certificate, not just a payment receipt</li>
 </ul>
-<p>Keep it with your passport and carry it on your trip. Saudi rules differ in how they describe checks for each country, and the WHO advises pilgrims to carry proof. Ask your agency how they will check it. If your earlier vaccine is still within its valid period, you don’t need another dose, as long as your certificate shows this.</p>
+<p>Keep the certificate with your passport and carry it on the trip. Saudi rules describe the checks differently for each country, and the WHO advises pilgrims to carry proof, so ask your agency how it will be checked. If your earlier vaccine is still within its valid period and the certificate shows this, you don’t need another dose.</p>
 ${figure('vaccination', 'A healthcare worker giving an injection in the upper arm', 'Have the meningitis vaccine at least two weeks before you travel, and keep the certificate with your passport.')}` },
       { id: 'where-to-go', h: 'Where to get the vaccine in Malaysia', tocLabel: 'Where to get it', html: `<ul>
-<li><strong>Umrah:</strong> the Ministry of Health said in 2024 that Umrah pilgrims should get the vaccine at private healthcare facilities. Many private GP clinics offer it, but stock varies, so <strong>call first</strong> and ask for the vaccine type and whether a certificate is included.</li>
-<li><strong>Haj:</strong> vaccination is available at government facilities or privately. In the 2025 season, the COVID-19 vaccine was free at selected clinics, and the flu vaccine was free at selected government facilities for pilgrims aged 60 and over with a chronic illness. Check the current arrangements with Tabung Haji.</li>
+<li>For Umrah, the Ministry of Health said in 2024 that pilgrims should get the vaccine at private healthcare facilities. Many private GP clinics offer it, but stock varies, so <strong>call first</strong> and ask which vaccine type they have and whether a certificate is included.</li>
+<li>For Haj, you can be vaccinated at government facilities or privately. In the 2025 season the COVID-19 vaccine was free at selected clinics, and the flu vaccine was free at selected government facilities for pilgrims aged 60 and over with a chronic illness. Check this season’s arrangements with Tabung Haji.</li>
 </ul>
-<p>Prices at private clinics vary, so ask what is included. Allow several weeks if you are going in a busy period.</p>` },
+<p>Private clinic prices vary, so ask what the price includes. If you are travelling in a busy period, allow several weeks.</p>` },
       { id: 'haj-exam', h: 'The Haj health exam', tocLabel: 'Haj health exam', html: `<p>Malaysian Haj pilgrims must pass a health examination before they can receive their offer. In recent seasons:</p>
 <ul>
-<li>the exam is done at premises registered with Tabung Haji, and is free at government facilities</li>
+<li>the exam has been done at premises registered with Tabung Haji, and is free at government facilities</li>
 <li>you bring your MyKad and offer letter</li>
-<li>your status is shown by SMS, THiJARI or MySejahtera</li>
+<li>your result is shown by SMS, THiJARI or MySejahtera</li>
 <li>people who don’t meet the standard are advised to postpone</li>
 </ul>
-<p><strong>Conditions that Saudi Arabia says should not travel</strong> (1447H rules):</p>
+<p>Saudi Arabia’s 1447H rules say people with these conditions should not travel:</p>
 <ul>
 <li>kidney failure needing dialysis</li>
 <li>heart failure with symptoms on minimal effort</li>
@@ -717,43 +717,43 @@ ${figure('vaccination', 'A healthcare worker giving an injection in the upper ar
 <li>active infections such as open tuberculosis</li>
 <li>active cancer on chemotherapy, or severe immune-suppressing treatment</li>
 </ul>
-<p>Stable high blood pressure and diabetes don’t automatically rule you out, but get them under control well before the exam. Haj 2027 is expected around mid-May 2027, subject to the sighting of the moon, with the first flights from Malaysia around April.</p>` },
+<p>Stable high blood pressure and diabetes don’t automatically rule you out, but get them under control well before the exam. Haj 2027 is expected around mid-May 2027, depending on the sighting of the moon, with the first flights from Malaysia around April.</p>` },
       { id: 'other', h: 'Other vaccines to consider', tocLabel: 'Other vaccines', html: `<ul>
-<li><strong><a href="/articles/flu-vaccine-malaysia/">Influenza</a>:</strong> strongly recommended by the US CDC for pilgrims. Respiratory infections are very common during Haj.</li>
-<li><strong><a href="/articles/flu-vaccine-malaysia/">Pneumococcal</a>:</strong> pneumonia is among the most common reasons pilgrims are admitted to hospital. CDC advice covers those aged 65 and over and younger people with chronic illness. Ask your doctor.</li>
-<li><strong>Hepatitis B:</strong> worth considering, as sharing razor blades at the end of the pilgrimage carries a risk. Use only licensed barbers and a new blade.</li>
-<li><strong><a href="/articles/tetanus-injection-att-malaysia/">Tetanus</a>:</strong> check whether you are up to date.</li>
+<li>The US CDC strongly recommends the <a href="/articles/flu-vaccine-malaysia/">flu vaccine</a> for pilgrims, because respiratory infections are very common during Haj.</li>
+<li>Ask your doctor about a <a href="/articles/flu-vaccine-malaysia/">pneumococcal vaccine</a>. Pneumonia is among the most common reasons pilgrims are admitted to hospital, and CDC advice covers people aged 65 and over and younger people with chronic illness.</li>
+<li>A hepatitis B vaccine is worth considering, because sharing razor blades at the end of the pilgrimage carries a risk. Use only licensed barbers and a new blade.</li>
+<li>Check that your <a href="/articles/tetanus-injection-att-malaysia/">tetanus</a> vaccination is up to date.</li>
 </ul>` },
       { id: 'safety', h: 'Side effects, pregnancy and who should check first', tocLabel: 'Side effects', html: `<ul>
-<li><strong>Common side effects:</strong> a sore or red arm, muscle pain, headache and tiredness, usually lasting a day or two. Serious reactions are rare.</li>
-<li><strong>Mild illness</strong> generally doesn’t stop you being vaccinated. If you have a fever or are moderately unwell, ask your doctor whether to wait.</li>
-<li><strong>Don’t have the vaccine</strong> if you have had a life-threatening allergic reaction to a previous dose or to one of its ingredients.</li>
-<li><strong>Pregnancy:</strong> speak to your doctor. Saudi authorities have advised that pregnant women, children, frail older people and those seriously ill consider postponing.</li>
-<li><strong>Children:</strong> Saudi rules don’t set a minimum age, and travel health guidance covers those aged 1 and over. Ask your doctor about the right vaccine for your child.</li>
+<li>Common side effects are a sore or red arm, muscle pain, headache and tiredness, usually for a day or two. Serious reactions are rare.</li>
+<li>A mild illness generally doesn’t stop you being vaccinated. If you have a fever or are moderately unwell, ask your doctor whether to wait.</li>
+<li>Don’t have the vaccine if you have had a life-threatening allergic reaction to a previous dose or to one of its ingredients.</li>
+<li>If you are pregnant, speak to your doctor. Saudi authorities have advised pregnant women, children, frail older people and people who are seriously ill to consider postponing.</li>
+<li>Saudi rules don’t set a minimum age for children, and travel health guidance covers those aged 1 and over. Ask your doctor which vaccine suits your child.</li>
 </ul>` },
       { id: 'staying-well', h: 'Staying well on your trip', tocLabel: 'Staying well', html: `<ul>
-<li><strong>Heat:</strong> temperatures can reach 50°C. Drink fluids regularly, avoid direct sun and rest in the shade. If you take water tablets (diuretics), ask your doctor before you go whether they need adjusting.</li>
-<li><strong>“Haj cough”:</strong> coughs and chest infections spread easily. Wash your hands, and wear a mask in crowds. See a doctor for fever, breathlessness or a cough that is getting worse.</li>
-<li><strong>MERS:</strong> avoid camels and raw camel products. About 35% of people with this infection die. Seek medical advice if you develop a fever or cough within 14 days of returning, and tell the doctor you have been to Saudi Arabia.</li>
-<li><strong>Medicines:</strong> carry them in their original packaging, with documents listing your conditions and treatment. Malaysian Haj pilgrims have also been registered for an International Patient Summary through MySejahtera.</li>
-<li><strong>Diabetes:</strong> pack your medicines, syringes, glucose meter and fast-acting carbohydrate. Ask your doctor how to adjust doses for long walking days.</li>
-<li><strong>Feet:</strong> long walks can cause blisters. People with diabetes or numb feet should wear protective footwear and cover any sore.</li>
-<li><strong>Tummy upsets:</strong> keep to safe food and drink.</li>
+<li>Temperatures can reach 50°C. Drink fluids regularly, keep out of direct sun and rest in the shade. If you take water tablets (diuretics), ask your doctor before you go whether the dose needs adjusting.</li>
+<li>Coughs and chest infections, often called “Haj cough”, spread easily. Wash your hands and wear a mask in crowds, and see a doctor for fever, breathlessness or a cough that is getting worse.</li>
+<li>Avoid camels and raw camel products because of MERS, an infection that kills about 35% of the people who catch it. If you develop a fever or cough within 14 days of coming home, see a doctor and tell them you have been to Saudi Arabia.</li>
+<li>Carry your medicines in their original packaging, with documents listing your conditions and treatment. Malaysian Haj pilgrims have also been registered for an International Patient Summary through MySejahtera.</li>
+<li>If you have diabetes, pack your medicines, syringes, glucose meter and fast-acting carbohydrate, and ask your doctor how to adjust doses for long walking days.</li>
+<li>Long walks can cause blisters. People with diabetes or numb feet should wear protective footwear and cover any sore.</li>
+<li>Keep to safe food and drink to avoid tummy upsets.</li>
 </ul>` },
     ],
     clinicsMode: 'directory',
     clinicsHeading: 'Find a clinic for your vaccine',
     clinicsTocLabel: 'Find a clinic',
-    clinicsIntro: 'Many GP clinics give the meningitis vaccine for Umrah, and can also review your medicines before you travel. Call first to check that the vaccine is in stock and that a certificate is provided. Our directory lists GP clinics across Malaysia, including clinics open at weekends.',
+    clinicsIntro: 'Many GP clinics give the meningitis vaccine for Umrah and can review your medicines before you travel. Call first to check the vaccine is in stock and that you’ll get a certificate. Our directory lists GP clinics across Malaysia, including clinics open at weekends.',
     clinicLinks: [['/clinics/near-me/', 'Clinics near me'], ['/clinics/gp-clinics/', 'GP clinics'], ['/clinics/open-saturday/', 'Clinics open on Saturday']],
     faqs: [
-      ['Is the meningitis vaccine compulsory for Umrah from Malaysia?', 'Yes. Saudi Arabia requires it for pilgrims, and the Malaysian Ministry of Health said in 2024 that Malaysian Haj and Umrah pilgrims are required to have it.'],
-      ['How long before Umrah should I get the vaccine?', 'At least two weeks before you leave, as advised by the Malaysian Ministry of Health. Saudi Arabia’s minimum is 10 days before arrival.'],
-      ['How long is the meningitis vaccine valid for Umrah?', 'A conjugate vaccine is accepted for 5 years and a polysaccharide vaccine for 3 years. If the certificate doesn’t show the vaccine type, it is accepted for 3 years only.'],
+      ['Is the meningitis vaccine compulsory for Umrah from Malaysia?', 'Yes. Saudi Arabia requires it for pilgrims, and the Malaysian Ministry of Health said in 2024 that Malaysian Haj and Umrah pilgrims must have it.'],
+      ['How long before Umrah should I get the vaccine?', 'At least two weeks before you leave, as the Malaysian Ministry of Health advises. Saudi Arabia’s minimum is 10 days before arrival.'],
+      ['How long is the meningitis vaccine valid for Umrah?', 'Saudi Arabia accepts a conjugate vaccine for 5 years and a polysaccharide vaccine for 3 years. If the certificate doesn’t show the vaccine type, it is accepted for 3 years only.'],
       ['Can I get the Umrah vaccine at a Klinik Kesihatan?', 'The Ministry of Health said in 2024 that Umrah pilgrims should go to private healthcare facilities. Haj pilgrims can be vaccinated at government facilities.'],
-      ['Do I need a flu vaccine for Umrah?', 'Saudi Arabia advises it, and it is especially worthwhile for older people and those with chronic illness. Proof isn’t listed as a requirement for Umrah.'],
-      ['Can I perform Umrah while pregnant?', 'Speak to your doctor first. Saudi Haj rules exclude pregnancy in the last trimester or high-risk pregnancy, and authorities have advised pregnant women to consider postponing.'],
-      ['What is “Haj cough”?', 'A common term for coughs and chest infections that spread among pilgrims in crowded conditions. See a doctor for fever, breathlessness or a cough that is getting worse.'],
+      ['Do I need a flu vaccine for Umrah?', 'Saudi Arabia advises it, and it is especially worth having if you are older or have a chronic illness. Proof isn’t listed as a requirement for Umrah.'],
+      ['Can I perform Umrah while pregnant?', 'Speak to your doctor first. Saudi Haj rules exclude pregnancy in the last trimester or high-risk pregnancy, and the authorities have advised pregnant women to consider postponing.'],
+      ['What is “Haj cough”?', 'It is a common name for the coughs and chest infections that spread among pilgrims in crowded conditions. See a doctor for fever, breathlessness or a cough that is getting worse.'],
     ],
     sources: [
       ['Saudi Ministry of Health — Health requirements for Umrah, 1447H', 'https://www.moh.gov.sa/en/HealthAwareness/Pilgrims-Health/Documents/Health-Regulations-Umrah-EN.pdf'],

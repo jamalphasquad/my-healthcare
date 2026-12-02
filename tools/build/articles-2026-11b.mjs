@@ -566,23 +566,23 @@ ${figure('vaccination', 'A vaccine injection being given in the upper arm', 'The
     title: 'Pap smear and HPV test in Malaysia: who needs one, how often, what to expect and free options',
     crumb: 'Pap smear and HPV test',
     desc: 'Pap smear and HPV DNA test in Malaysia: who should be screened and how often, what happens during the test, how to prepare, what results mean, and free screening options.',
-    excerpt: 'Cervical cancer is one of the most common cancers in Malaysian women, and one of the most preventable. Who should have a Pap smear or HPV test and how often, what happens on the day, what your results mean, and where to get screened free.',
-    standfirst: 'A Pap smear and the newer HPV test check the cervix (the neck of the womb) for changes that could turn into cancer years later. Both take only a few minutes. Yet fewer than half of Malaysian women aged 30 to 65 have been screened recently. Here is who needs it, what to expect, and how to get it free or at low cost.',
-    cat: 'womens-health', catLabel: "Women's health", published: PUB, modified: PUB, author: AUTHOR, news: false, medical: true,
+    excerpt: 'Cervical cancer is one of the most common cancers in Malaysian women, and one of the most preventable. Sexually active women aged 20 to 65 should be screened with a Pap smear or HPV test, which takes a few minutes, and government clinics, LPPKN and Program ROSE have free options.',
+    standfirst: 'A Pap smear and the newer HPV test check the cervix (the neck of the womb) for changes that could turn into cancer years later. Both take only a few minutes, but fewer than half of Malaysian women aged 30 to 65 have been screened recently. Government clinics do Pap smears free, and eligible women can get a free HPV test.',
+    cat: 'womens-health', catLabel: "Women's health", published: PUB, modified: '2026-12-02', author: AUTHOR, news: false, medical: true,
     about: ['Pap smear', 'HPV test', 'Cervical cancer screening'],
     image: 'treatment-room', imageAlt: 'A clean, empty clinic treatment room with an examination bed',
     keyPoints: [
-      'Cervical cancer is the 3rd most common cancer in Malaysian women, with about 2,000 new cases and nearly 1,000 deaths a year. Almost all cases are caused by the human papillomavirus (HPV).',
-      'Ministry of Health guidance: sexually active women aged 20 to 65 should have a Pap smear yearly for 2 years, then every 3 years if the results are normal.',
-      'The HPV DNA test is more sensitive. It is recommended from age 30, and if it is negative you usually don’t need another for 5 years. You can often take the sample yourself.',
-      'Pap smears are free at government health clinics, and free HPV tests are available to eligible women through LPPKN and Program ROSE.',
+      'Cervical cancer is the 3rd most common cancer in Malaysian women, with about 2,000 new cases and nearly 1,000 deaths a year. The human papillomavirus (HPV) causes almost all cases.',
+      'The Ministry of Health advises sexually active women aged 20 to 65 to have a Pap smear yearly for 2 years, then every 3 years if the results are normal.',
+      'The HPV DNA test is more sensitive. It is recommended from age 30, a negative result usually means you don’t need another for 5 years, and you can often take the sample yourself.',
+      'Pap smears are free at government health clinics, and eligible women can get a free HPV test through LPPKN and Program ROSE.',
       'Women who have had the HPV vaccine still need screening.',
     ],
     sections: [
-      { id: 'why', h: 'Why cervical screening matters', tocLabel: 'Why it matters', html: `<p>Cervical cancer develops slowly. Long-lasting infection with high-risk types of <strong>HPV</strong>, a very common virus spread through sexual contact, can cause abnormal cells on the cervix. Over 10 to 15 years, some of these can turn into cancer. Screening finds the virus or the abnormal cells early, when simple treatment prevents cancer from developing.</p>
+      { id: 'why', h: 'Why cervical screening matters', tocLabel: 'Why it matters', html: `<p>Cervical cancer develops slowly. HPV is a very common virus spread through sexual contact, and a long-lasting infection with a high-risk type can cause abnormal cells on the cervix. Over 10 to 15 years, some of these cells can turn into cancer. Screening finds the virus or the abnormal cells early, when simple treatment stops cancer from developing.</p>
 <ul>
 <li>International estimates for 2024 put cervical cancer as the <strong>3rd most common cancer in Malaysian women</strong>, with 1,968 new cases and 964 deaths.</li>
-<li>Screening coverage is improving but still low: the National Health and Morbidity Survey found that <strong>43.2%</strong> of women aged 30 to 65 had been screened in 2023, up from 23.1% in 2019.</li>
+<li>More women are being screened, but coverage is still low. The National Health and Morbidity Survey found that <strong>43.2%</strong> of women aged 30 to 65 had been screened in 2023, up from 23.1% in 2019.</li>
 <li>Many cases in Malaysia are still found at a late stage, when treatment is harder.</li>
 </ul>` },
       { id: 'who', h: 'Who needs a Pap smear or HPV test, and how often?', tocLabel: 'Who and how often', html: `<div class="table-wrap"><table>
@@ -591,29 +591,29 @@ ${figure('vaccination', 'A vaccine injection being given in the upper arm', 'The
 <tr><td>Pap smear</td><td>Women aged 20 to 65 who have ever been sexually active</td><td>Yearly for the first 2 years, then every 3 years if normal</td></tr>
 <tr><td>HPV DNA test</td><td>Women aged 30 and over (MOH guidance: 30 to 49; LPPKN and Program ROSE offer it to 30 to 65)</td><td>Every 5 years if negative</td></tr>
 </tbody></table></div>
-<p>Under the Ministry of Health’s HPV testing guideline, women aged 21 to 29 and 50 to 65 are still advised to have Pap smears. The ministry is gradually moving towards HPV testing as the main screening test, so ask the clinic which one suits you.</p>
+<p>Under the Ministry of Health’s HPV testing guideline, women aged 21 to 29 and 50 to 65 are still advised to have Pap smears. The ministry is gradually making HPV testing the main screening test, so ask the clinic which one suits you.</p>
 <ul>
-<li><strong>You still need screening if</strong> you have had the HPV vaccine, are in a long-term relationship, or haven’t had sex for some years.</li>
-<li><strong>If you have never had any sexual contact</strong>, your risk is very low. Discuss with your doctor whether you need screening.</li>
-<li><strong>After a hysterectomy</strong> that removed the cervix for a non-cancer reason, you usually don’t need screening. Check with your doctor if you aren’t sure.</li>
-<li><strong>Over 65</strong>, you can usually stop if your recent results have been normal.</li>
-<li><strong>If you are pregnant</strong>, tell the doctor or nurse. Routine screening is often postponed until after the birth.</li>
+<li>You still need screening if you have had the HPV vaccine, are in a long-term relationship, or haven’t had sex for some years.</li>
+<li>If you have never had any sexual contact, your risk is very low, so ask your doctor whether you need screening.</li>
+<li>If you have had a hysterectomy that removed the cervix for a reason other than cancer, you usually don’t need screening. Check with your doctor if you aren’t sure.</li>
+<li>Over 65, you can usually stop if your recent results have been normal.</li>
+<li>If you are pregnant, tell the doctor or nurse. Routine screening is often postponed until after the birth.</li>
 </ul>` },
       { id: 'pap-vs-hpv', h: 'Pap smear vs HPV test: what’s the difference?', tocLabel: 'Pap vs HPV test', html: `<ul>
-<li>A <strong>Pap smear</strong> (cervical cytology) looks at cells from the cervix under a microscope for abnormal changes. Malaysia has mostly moved from the conventional smear on a glass slide to <strong>liquid-based cytology</strong>, where the sample is rinsed into a vial of liquid, which gives clearer results.</li>
-<li>An <strong>HPV DNA test</strong> looks for the high-risk HPV types that cause almost all cervical cancers. It picks up risk earlier than a Pap smear, so a negative result means you can safely wait 5 years. The sample can be taken by a doctor or nurse, or by you with a soft swab (<strong>self-sampling</strong>).</li>
+<li>A Pap smear (cervical cytology) looks at cells from the cervix under a microscope for abnormal changes. Malaysia has mostly moved from the conventional smear on a glass slide to liquid-based cytology, where the sample is rinsed into a vial of liquid. That gives clearer results.</li>
+<li>An HPV DNA test looks for the high-risk HPV types that cause almost all cervical cancers. It picks up risk earlier than a Pap smear, so after a negative result you can safely wait 5 years. A doctor or nurse can take the sample, or you can take it yourself with a soft swab (self-sampling).</li>
 </ul>
-<p>If your HPV test is positive, the same sample or a new one is usually checked with cytology to decide the next step.</p>` },
+<p>If your HPV test is positive, the same sample or a new one is usually checked with cytology to decide what happens next.</p>` },
       { id: 'what-happens', h: 'What happens during a Pap smear', tocLabel: 'What happens', html: `<ol>
-<li>You undress from the waist down and lie on the examination bed with your knees bent. You can ask for a female doctor or nurse, or for someone to be with you.</li>
-<li>The doctor or nurse gently inserts a <strong>speculum</strong> (sometimes called <em>mulut itik</em>, “duck’s beak”) into the vagina to see the cervix.</li>
-<li>A small soft brush is used to collect cells from the cervix. This takes a few seconds.</li>
+<li>You undress from the waist down and lie on the examination bed with your knees bent. You can ask for a female doctor or nurse, or for someone to stay with you.</li>
+<li>The doctor or nurse gently puts a speculum (sometimes called <em>mulut itik</em>, “duck’s beak”) into the vagina to see the cervix.</li>
+<li>They collect cells from the cervix with a small soft brush, which takes a few seconds.</li>
 </ol>
-<p>The test itself takes <strong>less than 5 minutes</strong>, and the visit about 10 minutes. It can feel uncomfortable but shouldn’t be painful. Tell the doctor if it hurts. You can ask them to stop at any time, or to use a smaller speculum. Light spotting afterwards is normal.</p>
-<p><strong>How to prepare:</strong></p>
+<p>The test itself takes <strong>less than 5 minutes</strong> and the whole visit about 10 minutes. It can feel uncomfortable but shouldn’t hurt. If it does, tell the doctor: you can ask them to stop at any time or to use a smaller speculum. Light spotting afterwards is normal.</p>
+<p>To prepare:</p>
 <ul>
-<li>Book the test for a time when you <strong>aren’t having your period</strong>, ideally in the middle of your cycle.</li>
-<li>For 24 to 48 hours before, avoid sex, and don’t use vaginal creams, pessaries, lubricants or douches.</li>
+<li>Book the test for a time when you aren’t having your period, ideally in the middle of your cycle.</li>
+<li>For 24 to 48 hours before, avoid sex and don’t use vaginal creams, pessaries, lubricants or douches.</li>
 </ul>
 ${figure('nurse-stethoscope', 'A nurse with a stethoscope in a clinic', 'Screening takes only a few minutes and can be done at government health clinics, LPPKN clinics and private clinics.')}` },
       { id: 'results', h: 'Understanding your results', tocLabel: 'Your results', html: `<div class="table-wrap"><table>
@@ -626,35 +626,35 @@ ${figure('nurse-stethoscope', 'A nurse with a stethoscope in a clinic', 'Screeni
 <tr><td>HPV 16 or 18 positive</td><td>The two highest-risk HPV types</td><td>Colposcopy</td></tr>
 <tr><td>Other high-risk HPV positive</td><td>A high-risk type other than 16 or 18</td><td>Cytology on the sample, then a repeat test in 1 year or colposcopy</td></tr>
 </tbody></table></div>
-<p>An abnormal result <strong>doesn’t mean you have cancer</strong>. Most HPV infections clear within 1 to 2 years. A <strong>colposcopy</strong> is a closer look at the cervix with a magnifying instrument, done in a clinic. If abnormal cells are found, they can be removed with a quick procedure, such as LLETZ (LEEP), which usually prevents cancer.</p>` },
+<p>An abnormal result <strong>doesn’t mean you have cancer</strong>. Most HPV infections clear within 1 to 2 years. A colposcopy is a closer look at the cervix with a magnifying instrument, done in a clinic. If abnormal cells are found, a quick procedure such as LLETZ (LEEP) can remove them, which usually prevents cancer.</p>` },
       { id: 'free', h: 'Where to get a free or low-cost Pap smear or HPV test', tocLabel: 'Free options', html: `<ul>
-<li><strong>Government health clinics (Klinik Kesihatan):</strong> Pap smears have been free at government facilities since 1998, and some clinics offer HPV testing.</li>
-<li><strong>LPPKN (Klinik Nur Sejahtera):</strong> free HPV DNA self-sampling tests for eligible women aged 30 to 65 at participating clinics, under a government subsidy.</li>
-<li><strong>Program ROSE:</strong> HPV self-sampling for women aged 30 to 65, free or subsidised depending on nationality and income, with results sent to your phone. It runs with partner hospitals and clinics.</li>
-<li><strong>PERKESO Health Screening Programme:</strong> eligible contributors aged 40 and over can have a Pap smear as part of the free screening. See our guide to <a href="/articles/free-health-screening-malaysia/">free health screening in Malaysia</a>.</li>
-<li><strong>Private GP and women’s clinics:</strong> you can usually be seen quickly. In January 2026, The Star reported typical private prices of around RM40 for a Pap smear and around RM250 for an HPV DNA test. Prices vary, so ask when you book.</li>
+<li>Government health clinics (Klinik Kesihatan) have given free Pap smears since 1998, and some offer HPV testing.</li>
+<li>LPPKN’s Klinik Nur Sejahtera gives eligible women aged 30 to 65 a free HPV DNA self-sampling test at participating clinics, under a government subsidy.</li>
+<li>Program ROSE offers HPV self-sampling to women aged 30 to 65, free or subsidised depending on nationality and income, and sends your results to your phone. It runs with partner hospitals and clinics.</li>
+<li>Under the PERKESO Health Screening Programme, eligible contributors aged 40 and over can have a Pap smear as part of the free screening. Our guide to <a href="/articles/free-health-screening-malaysia/">free health screening in Malaysia</a> has the details.</li>
+<li>Private GP and women’s clinics can usually see you quickly. In January 2026, The Star reported typical private prices of around RM40 for a Pap smear and around RM250 for an HPV DNA test. Prices vary, so ask when you book.</li>
 </ul>` },
-      { id: 'vaccine', h: 'The HPV vaccine and screening', tocLabel: 'HPV vaccine', html: `<p>Malaysia has vaccinated schoolgirls against HPV since 2010, with coverage above 90%. From 2026 the school programme moved from Form 1 to Year 6 girls. The vaccine prevents most, but not all, cancer-causing HPV infections, and it doesn’t clear an infection you already have. That is why vaccinated women still need screening. See our guide to the <a href="/articles/hpv-vaccine-malaysia/">HPV vaccine in Malaysia</a>.</p>` },
-      { id: 'symptoms', h: 'Symptoms that need a doctor', tocLabel: 'Warning symptoms', html: `<p>Screening is for women without symptoms. Don’t wait for your next test if you have:</p>
+      { id: 'vaccine', h: 'The HPV vaccine and screening', tocLabel: 'HPV vaccine', html: `<p>Malaysia has vaccinated schoolgirls against HPV since 2010, with coverage above 90%, and from 2026 the school programme moved from Form 1 to Year 6 girls. The vaccine prevents most cancer-causing HPV infections but not all of them, and it doesn’t clear an infection you already have, so vaccinated women still need screening. Our guide to the <a href="/articles/hpv-vaccine-malaysia/">HPV vaccine in Malaysia</a> has more on the vaccine itself.</p>` },
+      { id: 'symptoms', h: 'Symptoms that need a doctor', tocLabel: 'Warning symptoms', html: `<p>Screening is for women without symptoms. If you have any of these, see a doctor without waiting for your next test:</p>
 <ul>
 <li>bleeding between periods, after sex, or after the menopause</li>
 <li>unusual or smelly vaginal discharge</li>
 <li>pain in the pelvis or during sex</li>
 </ul>
-<p>These are usually caused by something less serious, but they should be checked. Women should also be breast aware: see our guide to <a href="/articles/breast-cancer-screening-malaysia/">breast cancer screening</a>.</p>` },
+<p>Something less serious usually causes these, but they should be checked. Women should also be breast aware, and our guide to <a href="/articles/breast-cancer-screening-malaysia/">breast cancer screening</a> covers that.</p>` },
     ],
     clinicsMode: 'directory',
     clinicsHeading: 'Where to get screened',
     clinicsTocLabel: 'Find a clinic',
-    clinicsIntro: 'Many GP clinics offer Pap smears and HPV tests, often with a female doctor available if you ask. Our directory lists GP clinics across Kuala Lumpur, Selangor and other states, including clinics open at weekends. Call ahead to check which tests they offer.',
+    clinicsIntro: 'Many GP clinics offer Pap smears and HPV tests, and will often arrange a female doctor if you ask. Our directory lists GP clinics across Kuala Lumpur, Selangor and other states, including clinics open at weekends. Call ahead to check which tests they offer.',
     clinicLinks: [['/clinics/near-me/', 'Clinics near me'], ['/clinics/gp-clinics/', 'GP clinics'], ['/clinics/open-saturday/', 'Clinics open on Saturday']],
     faqs: [
-      ['How often should I have a Pap smear in Malaysia?', 'If you are 20 to 65 and have been sexually active, yearly for the first 2 years, then every 3 years if the results are normal. If you have an HPV test and it is negative, the next one is usually in 5 years.'],
-      ['Is a Pap smear painful?', 'It can be uncomfortable but shouldn’t be painful, and takes less than 5 minutes. Tell the doctor if it hurts. You can ask them to stop, or to use a smaller speculum.'],
-      ['What is the difference between a Pap smear and an HPV test?', 'A Pap smear looks for abnormal cells on the cervix. An HPV test looks for the high-risk virus that causes those changes, so it picks up risk earlier and is repeated less often.'],
+      ['How often should I have a Pap smear in Malaysia?', 'If you are 20 to 65 and have been sexually active, have one yearly for the first 2 years, then every 3 years if the results are normal. After a negative HPV test, the next one is usually in 5 years.'],
+      ['Is a Pap smear painful?', 'It can be uncomfortable but shouldn’t be painful, and it takes less than 5 minutes. If it hurts, tell the doctor. You can ask them to stop or to use a smaller speculum.'],
+      ['What is the difference between a Pap smear and an HPV test?', 'A Pap smear looks for abnormal cells on the cervix. An HPV test looks for the high-risk virus that causes those changes, so it picks up risk earlier and you need it less often.'],
       ['Where can I get a free Pap smear?', 'At government health clinics. Eligible women aged 30 to 65 can also get a free HPV test through LPPKN or Program ROSE, and PERKESO contributors aged 40 and over can have a Pap smear in its free health screening.'],
       ['How much is a Pap smear at a private clinic?', 'Prices vary. In January 2026 The Star reported around RM40 for a Pap smear and around RM250 for an HPV DNA test at private clinics.'],
-      ['Can I have a Pap smear during my period?', 'It is best to book for a time when you aren’t having your period, as blood can make the sample harder to read.'],
+      ['Can I have a Pap smear during my period?', 'It is best to book for a time when you aren’t having your period, because blood can make the sample harder to read.'],
       ['Do I need a Pap smear if I’ve had the HPV vaccine?', 'Yes. The vaccine doesn’t protect against every cancer-causing HPV type, so vaccinated women still need regular screening.'],
       ['Does an abnormal Pap smear mean cancer?', 'No. Most abnormal results are mild changes caused by HPV that often clear on their own. Some need a closer look (colposcopy) and simple treatment to stop them turning into cancer.'],
     ],
