@@ -14,40 +14,40 @@ export const NOV_2026_H = [
     title: 'Klinik Kesihatan in Malaysia: waktu operasi, RM1 fees, appointments and services',
     crumb: 'Klinik Kesihatan guide',
     desc: 'A practical guide to Klinik Kesihatan (government clinics): waktu operasi and extended hours, RM1 fees and who gets free treatment, booking through MySejahtera, services and foreigners’ charges.',
-    excerpt: 'Malaysia has more than 1,100 government health clinics. When they open, what the RM1 fee covers, who is treated free, how to book through MySejahtera, what services you can get, and when a private GP or a hospital is the better choice.',
-    standfirst: 'A Klinik Kesihatan is a government health clinic run by the Ministry of Health. It is the first stop for most public healthcare in Malaysia, from coughs and diabetes care to antenatal check-ups and baby vaccinations. Here is how the opening hours work, what you pay, how to book, and when another kind of clinic may suit you better.',
-    cat: 'guides', catLabel: 'Guides', published: PUB, modified: PUB, author: AUTHOR, news: false, medical: false,
+    excerpt: 'Malaysia has more than 1,100 government health clinics, where Malaysians pay RM1 to see a doctor and people aged 60 and over are treated free. You can book through MySejahtera or walk in, and sometimes a private GP or a hospital is the better choice.',
+    standfirst: 'A Klinik Kesihatan is a government health clinic run by the Ministry of Health. It is the first stop for most public healthcare in Malaysia, from coughs and diabetes care to antenatal check-ups and baby vaccinations. Most keep office hours and charge Malaysians RM1, and some open in the evenings and at weekends.',
+    cat: 'guides', catLabel: 'Guides', published: PUB, modified: '2026-12-04', author: AUTHOR, news: false, medical: false,
     about: ['Klinik Kesihatan', 'Government clinic', 'Public healthcare in Malaysia'],
     image: 'clinic-waiting-room', imageAlt: 'Chairs in a clinic waiting room',
     keyPoints: [
-      'Malaysia had 1,131 Klinik Kesihatan at the end of 2024, along with Klinik Komuniti, rural clinics and maternal and child health clinics.',
-      'Malaysians pay RM1 to see a doctor and RM5 to see a specialist. People aged 60 and over are treated free as outpatients, and other groups may be exempt.',
-      'Most Klinik Kesihatan keep government office hours. About 49 have extended hours on weekday evenings and Saturday mornings, and a few are also open on Sundays and public holidays.',
-      'You can book through MySejahtera for many services, but walk-ins are still accepted. Booked patients are prioritised, and fever or infectious cases don’t need an appointment.',
-      'Non-citizens can attend any government clinic but pay much more, listed by the ministry at RM40 for general outpatient care and RM120 for a specialist, with tests charged extra.',
+      'Malaysia had 1,131 Klinik Kesihatan at the end of 2024, as well as Klinik Komuniti, rural clinics and maternal and child health clinics.',
+      'Malaysians pay RM1 to see a doctor and RM5 to see a specialist. People aged 60 and over are treated free as outpatients, and some other groups may not have to pay.',
+      'Most Klinik Kesihatan keep government office hours. About 49 also open on weekday evenings and Saturday mornings, and a few open on Sundays and public holidays too.',
+      'You can book many services through MySejahtera, but walk-ins are still accepted. Booked patients go first, and fever or infectious cases don’t need an appointment.',
+      'Non-citizens can use any government clinic but pay much more: the ministry lists RM40 for general outpatient care and RM120 for a specialist, with tests charged extra.',
     ],
     sections: [
-      { id: 'what', h: 'What is a Klinik Kesihatan?', tocLabel: 'What it is', html: `<p>A Klinik Kesihatan (KK) is a primary care clinic run by the Ministry of Health (KKM). Ministry data to December 2024 lists <strong>1,131 Klinik Kesihatan</strong>, 1,656 rural clinics (Klinik Desa), 205 Klinik Komuniti and 77 maternal and child health clinics. Klinik Kesihatan range from very large clinics seeing more than 800 patients a day to small ones seeing fewer than 50.</p>
+      { id: 'what', h: 'What is a Klinik Kesihatan?', tocLabel: 'What it is', html: `<p>A Klinik Kesihatan (KK) is a primary care clinic run by the Ministry of Health (KKM). Ministry data to December 2024 lists <strong>1,131 Klinik Kesihatan</strong>, 1,656 rural clinics (Klinik Desa), 205 Klinik Komuniti and 77 maternal and child health clinics. The biggest Klinik Kesihatan see more than 800 patients a day and the smallest fewer than 50.</p>
 <div class="table-wrap"><table>
 <thead><tr><th>Type</th><th>What it offers</th></tr></thead>
 <tbody>
-<tr><td><strong>Klinik Kesihatan</strong></td><td>Doctors, nurses and a wide range of outpatient, family and chronic disease care</td></tr>
-<tr><td><strong>Klinik Komuniti</strong></td><td>Smaller clinics for primary care, some with evening hours</td></tr>
-<tr><td><strong>Klinik Desa</strong></td><td>Rural clinics, mainly for basic care</td></tr>
-<tr><td><strong>Hospital specialist clinic</strong></td><td>Specialist care, usually with a referral letter</td></tr>
-<tr><td><strong>Hospital emergency department</strong></td><td>Emergencies, with no referral needed</td></tr>
-<tr><td><strong>Private GP clinic</strong></td><td>Walk-in care, often with longer hours. Each clinic sets its own charges</td></tr>
+<tr><td>Klinik Kesihatan</td><td>Doctors, nurses and a wide range of outpatient, family and chronic disease care</td></tr>
+<tr><td>Klinik Komuniti</td><td>Smaller clinics for primary care, some with evening hours</td></tr>
+<tr><td>Klinik Desa</td><td>Rural clinics, mainly for basic care</td></tr>
+<tr><td>Hospital specialist clinic</td><td>Specialist care, usually with a referral letter</td></tr>
+<tr><td>Hospital emergency department</td><td>Emergencies, with no referral needed</td></tr>
+<tr><td>Private GP clinic</td><td>Walk-in care, often with longer hours. Each clinic sets its own charges</td></tr>
 </tbody></table></div>` },
-      { id: 'hours', h: 'Waktu operasi: when are Klinik Kesihatan open?', tocLabel: 'Opening hours', html: `<p>Hours vary by clinic, so <strong>check your own clinic before you go</strong>. We couldn’t find one current national list.</p>
+      { id: 'hours', h: 'Waktu operasi: when are Klinik Kesihatan open?', tocLabel: 'Opening hours', html: `<p>Hours vary by clinic and we couldn’t find a current national list, so <strong>check your own clinic before you go</strong>.</p>
 <ul>
-<li><strong>Ordinary hours:</strong> Klinik Kesihatan generally keep government office hours on working days. Klinik Kesihatan Jalan Masjid, for example, opens from 8am to 5pm on weekdays.</li>
-<li><strong>Kedah, Kelantan and Terengganu</strong> have a Friday and Saturday weekend, so check which days your clinic is open.</li>
-<li><strong>Johor</strong> returned to a Saturday and Sunday weekend from 1 January 2025.</li>
-<li><strong>Extended hours (waktu lanjutan):</strong> 49 clinics were running extended hours in March 2025, usually on <strong>weekdays from 5pm to 9.30pm</strong> and on <strong>Saturdays from 9am to 1pm</strong>. Hours differ between clinics, and some close at 9pm.</li>
-<li><strong>Sundays and public holidays:</strong> six pilot clinics also opened on these days as of March 2025: Bandar Botanik, Ampang, Taman Ehsan, Kuala Lumpur, Greentown and Mahmoodiah.</li>
-<li><strong>Penang, October 2026:</strong> some clinics in Seberang Jaya and Bayan Baru open on weekday evenings and Saturday mornings, KK UTC Komtar and KK Penang Sentral open at weekends, and eight Klinik Komuniti open daily from noon to 9pm.</li>
+<li>On working days, Klinik Kesihatan generally keep government office hours. Klinik Kesihatan Jalan Masjid, for example, opens from 8am to 5pm on weekdays.</li>
+<li>Kedah, Kelantan and Terengganu have a Friday and Saturday weekend, so check which days your clinic is open.</li>
+<li>Johor went back to a Saturday and Sunday weekend from 1 January 2025.</li>
+<li>In March 2025, 49 clinics had extended hours (waktu lanjutan), usually on <strong>weekdays from 5pm to 9.30pm</strong> and on <strong>Saturdays from 9am to 1pm</strong>. Hours differ between clinics, and some close at 9pm.</li>
+<li>As of March 2025, six pilot clinics also opened on Sundays and public holidays: Bandar Botanik, Ampang, Taman Ehsan, Kuala Lumpur, Greentown and Mahmoodiah.</li>
+<li>In Penang, as reported in October 2026, some clinics in Seberang Jaya and Bayan Baru open on weekday evenings and Saturday mornings, KK UTC Komtar and KK Penang Sentral open at weekends, and eight Klinik Komuniti open daily from noon to 9pm.</li>
 </ul>
-<p>If your Klinik Kesihatan is closed and you need a doctor, a private clinic may be open. See our lists of <a href="/clinics/open-sunday/">clinics open on Sunday</a> and <a href="/clinics/open-24-hours/">24-hour clinics</a>.</p>` },
+<p>If your Klinik Kesihatan is closed and you need a doctor, a private clinic may be open. Try our lists of <a href="/clinics/open-sunday/">clinics open on Sunday</a> and <a href="/clinics/open-24-hours/">24-hour clinics</a>.</p>` },
       { id: 'fees', h: 'How much does it cost?', tocLabel: 'Fees', html: `<div class="table-wrap"><table>
 <thead><tr><th>Who</th><th>Doctor</th><th>Specialist</th></tr></thead>
 <tbody>
@@ -55,7 +55,7 @@ export const NOV_2026_H = [
 <tr><td>Malaysians aged 60 and over</td><td>Free</td><td>Free</td></tr>
 <tr><td>Non-citizens</td><td>RM40</td><td>RM120</td></tr>
 </tbody></table></div>
-<p><strong>Other groups that may be exempt</strong>, according to ministry statements and hospital notices, include:</p>
+<p>According to ministry statements and hospital notices, other groups that may not have to pay include:</p>
 <ul>
 <li>government staff, with a letter</li>
 <li>students or children under 21, with a school letter</li>
@@ -75,9 +75,9 @@ ${figure('doctor-consultation', 'A doctor speaking with a patient in a clinic', 
 <li>mental health care and help to stop smoking</li>
 <li>pre-employment, study, Haj and pre-marital health checks</li>
 <li>dental care, at clinics with a dental service</li>
-<li>prescription refills through <strong>MyUBAT</strong>, including delivery or drive-through collection at some clinics</li>
+<li>prescription refills through MyUBAT, with delivery or drive-through collection at some clinics</li>
 </ul>
-<p>Not every clinic offers every service. <a href="/articles/peka-b40-malaysia/">PeKa B40</a> health screening is carried out at registered private clinics, according to the government portal.</p>` },
+<p>Not every clinic offers every service. According to the government portal, <a href="/articles/peka-b40-malaysia/">PeKa B40</a> health screening is done at registered private clinics.</p>` },
       { id: 'booking', h: 'Temujanji: how to book', tocLabel: 'How to book', html: `<ol>
 <li>Update the <strong>MySejahtera</strong> app.</li>
 <li>Open <strong>Appointments</strong>, then choose <strong>Book Appointment</strong>.</li>
@@ -85,29 +85,29 @@ ${figure('doctor-consultation', 'A doctor speaking with a patient in a clinic', 
 <li>Choose the clinic. The app shows clinics near you.</li>
 <li>Pick a date and time, then confirm.</li>
 </ol>
-<p><strong>Can you still walk in?</strong> Yes. In January 2026 the ministry rejected claims that walk-ins had ended. Walk-in patients are assessed first, and those with appointments are prioritised. Emergencies, fever and infectious cases don’t need an appointment.</p>
-<p><strong>Bring</strong> your MyKad or passport, any referral letter or screening form, and documents showing that you are exempt from fees. Aim to arrive about 30 minutes early for an appointment.</p>
-<p><strong>Waiting times:</strong> the deputy health minister said in 2026 that waits had been up to 3 hours in clinics before a new digital clinic system. After the change, 81% of patients at those clinics saw a doctor within an hour. These figures don’t cover every clinic, and 91 Klinik Kesihatan were operating over capacity in 2025.</p>` },
+<p>You can still walk in. In January 2026 the ministry rejected claims that walk-ins had ended: walk-in patients are assessed first, and people with appointments are prioritised. Emergencies, fever and infectious cases don’t need an appointment.</p>
+<p>Bring your MyKad or passport, any referral letter or screening form, and documents showing you are exempt from fees. For an appointment, aim to arrive about 30 minutes early.</p>
+<p>Waiting times depend on the clinic. The deputy health minister said in 2026 that waits had been up to 3 hours at some clinics before they moved to a new digital system, and that afterwards 81% of patients there saw a doctor within an hour. These figures don’t cover every clinic, and 91 Klinik Kesihatan were operating over capacity in 2025.</p>` },
       { id: 'choose', h: 'Klinik Kesihatan, private clinic or hospital?', tocLabel: 'Which to choose', html: `<ul>
-<li><strong>Choose a Klinik Kesihatan</strong> for long-term conditions, pregnancy care, baby vaccinations, and affordable care when you can wait.</li>
-<li><strong>Choose a private GP</strong> for a quick visit, or when you need a doctor at night or at a weekend. Your employer’s panel clinic may be free for you.</li>
-<li><strong>Go to a hospital emergency department or call <a href="tel:999">999</a></strong> for chest pain, stroke symptoms, severe breathlessness, heavy bleeding or a seizure. Don’t wait to book. See our guide on <a href="/articles/clinic-or-emergency-department/">clinic or emergency department</a>.</li>
+<li>A Klinik Kesihatan suits long-term conditions, pregnancy care, baby vaccinations, and affordable care when you can wait.</li>
+<li>A private GP suits a quick visit, or a visit at night or at a weekend. Your employer’s panel clinic may be free for you.</li>
+<li>For chest pain, stroke symptoms, severe breathlessness, heavy bleeding or a seizure, go to a hospital emergency department or call <a href="tel:999">999</a> without waiting to book. Our guide on <a href="/articles/clinic-or-emergency-department/">clinic or emergency department</a> explains which to choose.</li>
 </ul>
 <p>Doctors at government clinics can issue a <a href="/articles/medical-certificate-mc-malaysia/">medical chit (MC)</a> after examining you, and can refer you to a hospital specialist when needed.</p>` },
     ],
     clinicsMode: 'directory',
     clinicsHeading: 'When your Klinik Kesihatan is closed',
     clinicsTocLabel: 'Find a clinic',
-    clinicsIntro: 'Our directory lists private GP clinics, not Klinik Kesihatan. It is useful when your government clinic is closed or you need to be seen quickly. You can find clinics that are open late, at weekends and 24 hours, along with the charges each one sets.',
+    clinicsIntro: 'Our directory lists private GP clinics, not Klinik Kesihatan, so use it when your government clinic is closed or you need to be seen quickly. It shows clinics open late, at weekends and 24 hours, along with the charges each one sets.',
     clinicLinks: [['/clinics/near-me/', 'Clinics near me'], ['/clinics/open-24-hours/', '24-hour clinics'], ['/clinics/open-sunday/', 'Clinics open on Sunday'], ['/clinics/open-saturday/', 'Clinics open on Saturday']],
     faqs: [
-      ['What are the opening hours of a Klinik Kesihatan?', 'Most keep government office hours on working days. Some have extended hours on weekday evenings and Saturday mornings, and a few open on Sundays and public holidays. Check your own clinic.'],
+      ['What are the opening hours of a Klinik Kesihatan?', 'Most keep government office hours on working days. Some also open on weekday evenings and Saturday mornings, and a few open on Sundays and public holidays, so check your own clinic.'],
       ['How much is a Klinik Kesihatan visit?', 'Malaysian citizens pay RM1 to see a doctor and RM5 to see a specialist. People aged 60 and over are treated free as outpatients.'],
-      ['Can I go to a Klinik Kesihatan without an appointment?', 'Yes. Walk-ins are still accepted, although those with appointments are prioritised. Fever, infectious illness and emergencies don’t need an appointment.'],
+      ['Can I go to a Klinik Kesihatan without an appointment?', 'Yes. Walk-ins are still accepted, but people with appointments are prioritised. Fever, infectious illness and emergencies don’t need an appointment.'],
       ['How do I book a Klinik Kesihatan appointment?', 'In the MySejahtera app, open Appointments, choose Book Appointment, then pick the service, clinic, date and time.'],
-      ['Are Klinik Kesihatan open on Saturdays or Sundays?', 'Clinics with extended hours open on Saturday mornings. Only a few pilot clinics have also opened on Sundays and public holidays.'],
-      ['Can foreigners go to a Klinik Kesihatan?', 'Yes, but they pay unsubsidised rates, listed at RM40 for general outpatient care and RM120 for a specialist. Tests cost extra.'],
-      ['What is the difference between Klinik Kesihatan and Klinik Komuniti?', 'Both are government clinics and are counted separately by the ministry. Klinik Kesihatan are usually larger and offer a wider range of services.'],
+      ['Are Klinik Kesihatan open on Saturdays or Sundays?', 'Clinics with extended hours open on Saturday mornings, and only a few pilot clinics have also opened on Sundays and public holidays.'],
+      ['Can foreigners go to a Klinik Kesihatan?', 'Yes, but they pay unsubsidised rates, listed at RM40 for general outpatient care and RM120 for a specialist, and tests cost extra.'],
+      ['What is the difference between Klinik Kesihatan and Klinik Komuniti?', 'Both are government clinics, and the ministry counts them separately. Klinik Kesihatan are usually larger and offer more services.'],
       ['Can a Klinik Kesihatan give an MC?', 'Yes. A government medical officer can issue a medical certificate after examining you.'],
     ],
     sources: [
@@ -271,39 +271,39 @@ ${figure('medications', 'Assorted medicines on a table', 'Replacing fluids and s
     title: 'FOMEMA online result check: how to check a medical report by passport number, what each status means and what to do next',
     crumb: 'FOMEMA online result check',
     desc: 'How to check a FOMEMA medical report or result online by passport number: the free Immigration status page, the employer portal, what Pending, Suitable and Unsuitable mean, and what to do if nothing shows.',
-    excerpt: 'Waiting for a FOMEMA result? Workers and employers can check it online for free. Where to check, what each status means, how long results take, why a result may not appear, and what happens after a Suitable or Unsuitable result.',
-    standfirst: 'There are two official ways to check a FOMEMA medical report or result online, and both are free. Anyone can use the Immigration Department’s free status page with a passport number or name, and employers and agencies can log in to the FOMEMA portal for the full result. Here is how each one works, what the statuses mean, and what to do if a result doesn’t appear.',
-    cat: 'guides', catLabel: 'Guides', published: PUB, modified: '2026-11-13', author: AUTHOR, news: false, medical: false,
+    excerpt: 'Workers and employers can check a FOMEMA result online for free: workers on the Immigration Department’s MyIMMs page with a passport number, employers in the FOMEMA portal. Results usually reach Immigration within 7 working days, and a missing result is most often a mismatch in passport details.',
+    standfirst: 'There are two official ways to check a FOMEMA medical report or result online, and both are free. Anyone can use the Immigration Department’s status page with a passport number or name, and employers and agencies can log in to the FOMEMA portal for the full result. If a result is slow to appear, its Pending status shows which step is holding it up.',
+    cat: 'guides', catLabel: 'Guides', published: PUB, modified: '2026-12-04', author: AUTHOR, news: false, medical: false,
     about: ['FOMEMA', 'Foreign worker medical examination', 'Medical report', 'MyIMMs'],
     image: 'doctor-tablet', imageAlt: 'A doctor in a white coat reading results on a tablet',
     keyPoints: [
-      'Workers can check for free on the Immigration Department’s MyIMMs “Fomema Status Inquiries” page, using their passport number or name and nationality.',
-      'Employers and agencies log in to the FOMEMA portal at portal.fomema.my and open “Medical Result”. This is also where you print the medical report or unsuitable letter.',
-      'Under normal circumstances, results reach Immigration headquarters within 7 working days of the examination.',
+      'Workers can check for free on the Immigration Department’s MyIMMs “Fomema Status Inquiries” page with their passport number, or their name and nationality.',
+      'Employers and agencies log in to the FOMEMA portal at portal.fomema.my and open “Medical Result”, which is also where they print the medical report or unsuitable letter.',
+      'Under normal circumstances, the result reaches Immigration headquarters within 7 working days of the examination.',
       'A “Pending” status shows which step is holding things up. If nothing appears at Immigration, the usual cause is a mismatch in the passport number, name, gender, date of birth or nationality.',
-      'A result is valid at Immigration for 180 days. Some Unsuitable results can be appealed, but only if FOMEMA emails to say the case is eligible.',
+      'Immigration accepts a result for 180 days. Some Unsuitable results can be appealed, but only if FOMEMA emails to say the case is eligible.',
     ],
     sections: [
       { id: 'where-to-go', h: 'Where to check a FOMEMA result', tocLabel: 'Where to check', html: `<div class="table-wrap"><table>
 <thead><tr><th>Where</th><th>Who can use it</th><th>What you need</th></tr></thead>
 <tbody>
-<tr><td><a href="https://eservices.imi.gov.my/myimms/FomemaStatus?lang=en" target="_blank" rel="noopener"><strong>MyIMMs: Fomema Status Inquiries</strong></a></td><td>Anyone, including workers. No login needed.</td><td>Passport number and nationality, or name and nationality</td></tr>
-<tr><td><a href="https://portal.fomema.my/" target="_blank" rel="noopener"><strong>FOMEMA Online Portal</strong></a></td><td>Employers and agencies</td><td>Employer or agency login</td></tr>
+<tr><td><a href="https://eservices.imi.gov.my/myimms/FomemaStatus?lang=en" target="_blank" rel="noopener">MyIMMs: Fomema Status Inquiries</a></td><td>Anyone, including workers. No login needed.</td><td>Passport number and nationality, or name and nationality</td></tr>
+<tr><td><a href="https://portal.fomema.my/" target="_blank" rel="noopener">FOMEMA Online Portal</a></td><td>Employers and agencies</td><td>Employer or agency login</td></tr>
 </tbody></table></div>
-<p>FOMEMA’s official website is <a href="https://fomema2u.com.my/" target="_blank" rel="noopener">fomema2u.com.my</a>. When we tested older addresses in November 2026, fomema.com.my and fomemaonline.com didn’t work as result checkers.</p>
+<p>FOMEMA’s official website is <a href="https://fomema2u.com.my/" target="_blank" rel="noopener">fomema2u.com.my</a>. The older addresses fomema.com.my and fomemaonline.com didn’t work as result checkers when we tried them in November 2026.</p>
 <p>Checking a result is free. We found no official route that needs a payment or an agent, so be wary of anyone who charges you just to look up a result.</p>` },
       { id: 'worker', h: 'How workers can check (MyIMMs)', tocLabel: 'Workers: MyIMMs', html: `<ol>
 <li>Open the <a href="https://eservices.imi.gov.my/myimms/FomemaStatus?lang=en" target="_blank" rel="noopener">Fomema Status Inquiries</a> page on the Immigration Department website.</li>
 <li>Fill in one of the two forms: <strong>Passport No</strong> and <strong>Citizen</strong> (your nationality), or <strong>Name</strong> and <strong>Citizen</strong>.</li>
-<li>Submit the form to see the status held by Immigration.</li>
+<li>Submit the form to see the status that Immigration holds.</li>
 </ol>
-<p>Enter your details exactly as they appear in your passport. This page shows the status held by Immigration. The full medical report and any unsuitable letter are available through the employer’s portal, so ask your employer or agency for a copy.</p>
-<p>Immigration’s systems may change. If the link stops working, check the <a href="https://www.imi.gov.my/" target="_blank" rel="noopener">Immigration Department website</a>.</p>` },
+<p>Enter your details exactly as they appear in your passport. The page only shows Immigration’s status. The full medical report and any unsuitable letter come from the employer’s portal, so ask your employer or agency for a copy.</p>
+<p>Immigration’s systems may change. If the link stops working, go to the <a href="https://www.imi.gov.my/" target="_blank" rel="noopener">Immigration Department website</a>.</p>` },
       { id: 'employer', h: 'How employers and agencies can check (FOMEMA portal)', tocLabel: 'Employers: portal', html: `<ol>
 <li>Log in to the <a href="https://portal.fomema.my/" target="_blank" rel="noopener">FOMEMA Online Portal</a> as an employer or agency.</li>
 <li>Open <strong>Medical Result</strong>.</li>
-<li>Enter the worker code or passport number, then choose <strong>Search</strong>. You can search up to 10 workers at a time.</li>
-<li>For a medical report, go to <strong>Registration History</strong> and choose <strong>Print Report</strong>. For an Unsuitable result, use <strong>Print Unsuitable Letter</strong>.</li>
+<li>Enter the worker code or passport number and choose <strong>Search</strong>. You can search for up to 10 workers at a time.</li>
+<li>To print a medical report, go to <strong>Registration History</strong> and choose <strong>Print Report</strong>. For an Unsuitable result, use <strong>Print Unsuitable Letter</strong>.</li>
 </ol>
 ${figure('doctor-notes', 'A doctor in blue gloves writing notes on a clipboard', 'Workers can check their status on the Immigration page, while employers can see the full result in the FOMEMA portal.')}` },
       { id: 'status', h: 'What each FOMEMA status means', tocLabel: 'What statuses mean', html: `<div class="table-wrap"><table>
@@ -320,44 +320,44 @@ ${figure('doctor-notes', 'A doctor in blue gloves writing notes on a clipboard',
 <tr><td><strong>Cancelled</strong></td><td>The employer has asked for a refund</td></tr>
 </tbody></table></div>` },
       { id: 'timing', h: 'How long does a FOMEMA result take?', tocLabel: 'How long it takes', html: `<ul>
-<li><strong>Result to Immigration:</strong> within 7 working days of the examination, under normal circumstances.</li>
-<li><strong>FOMEMA Review:</strong> the final result comes within 5 working days after certification.</li>
-<li><strong>Attending the exam:</strong> the registration form is valid for 30 days from payment.</li>
-<li><strong>Certification:</strong> if the examination isn’t certified within 30 days of the clinic visit, the status becomes Expired.</li>
-<li><strong>Validity:</strong> a result is valid at Immigration for 180 days from the examination date.</li>
-<li><strong>Annual exam:</strong> since 16 December 2023, all foreign workers have to be examined every year.</li>
+<li>Under normal circumstances, the result reaches Immigration within 7 working days of the examination.</li>
+<li>If the case goes to FOMEMA Review, the final result comes within 5 working days after certification.</li>
+<li>The worker must attend the exam within 30 days of payment, because that is how long the registration form is valid.</li>
+<li>If the examination isn’t certified within 30 days of the clinic visit, the status becomes Expired.</li>
+<li>Immigration accepts a result for 180 days from the examination date.</li>
+<li>Since 16 December 2023, every foreign worker has to be examined every year.</li>
 </ul>` },
       { id: 'missing', h: 'What to do if a result doesn’t appear', tocLabel: 'Result not showing', html: `<ol>
-<li><strong>Check the status in the FOMEMA portal.</strong> A Pending status tells you which step is holding things up.</li>
-<li><strong>If it says Pending for Certification,</strong> contact the clinic that did the examination.</li>
-<li><strong>If there is no record at Immigration,</strong> the most common cause is a mismatch in the passport number, name, gender, date of birth or nationality. Employers can correct this under <strong>Register Worker</strong>, using the edit option.</li>
-<li><strong>If you can’t correct it,</strong> email <a href="mailto:cs@fomema.com.my">cs@fomema.com.my</a> with the amendment form, passport copies, the permit or approval, and a screenshot. This can take up to 3 working days.</li>
+<li>Check the status in the FOMEMA portal. A Pending status tells you which step is holding things up.</li>
+<li>If it says Pending for Certification, contact the clinic that did the examination.</li>
+<li>If Immigration has no record, the most common cause is a mismatch in the passport number, name, gender, date of birth or nationality. Employers can fix this with the edit option under <strong>Register Worker</strong>.</li>
+<li>If you can’t correct it yourself, email <a href="mailto:cs@fomema.com.my">cs@fomema.com.my</a> with the amendment form, passport copies, the permit or approval, and a screenshot. This can take up to 3 working days.</li>
 </ol>
-<p><strong>Contact FOMEMA:</strong> WhatsApp 03-2782 8777 or email <a href="mailto:cs@fomema.com.my">cs@fomema.com.my</a>, Monday to Friday, 9am to 5pm, except national and Selangor public holidays.</p>` },
-      { id: 'after', h: 'What happens after the result?', tocLabel: 'After the result', html: `<p><strong>If the result is Suitable:</strong> the employer can go on to renew the work permit (PLKS). Immigration advises applying 3 months before the permit expires.</p>
-<p><strong>If the result is Unsuitable:</strong></p>
+<p>You can reach FOMEMA on WhatsApp at 03-2782 8777 or by email at <a href="mailto:cs@fomema.com.my">cs@fomema.com.my</a>, Monday to Friday, 9am to 5pm, except national and Selangor public holidays.</p>` },
+      { id: 'after', h: 'What happens after the result?', tocLabel: 'After the result', html: `<p>If the result is Suitable, the employer can go on to renew the work permit (PLKS). Immigration advises applying 3 months before the permit expires.</p>
+<p>If the result is Unsuitable:</p>
 <ul>
-<li><strong>Appeals</strong> are only possible if FOMEMA emails to say the case is eligible. Register the appeal on the portal within <strong>2 weeks</strong> of certification, and submit any extra test results within 4 weeks of registering the appeal, or the case will be closed.</li>
-<li><strong>Not appealable:</strong> tuberculosis confirmed by radiologist audit, malaria, pregnancy, HIV and hepatitis B.</li>
-<li><strong>Syphilis:</strong> FOMEMA’s appeal FAQ says it has been appealable since 20 July 2026, with treatment and 6 months’ monitoring, although another FOMEMA page still lists it as non-appealable. Check with FOMEMA.</li>
-<li><strong>Going home:</strong> workers who are not cleared must be sent home. For PLKS holders, the Check Out Memo has been online only since 1 September 2025, through MyPASS@JIM or FWCMS. Immigration counters no longer accept these applications.</li>
+<li>An appeal is only possible if FOMEMA emails to say the case is eligible. Register the appeal on the portal within <strong>2 weeks</strong> of certification, and send any extra test results within 4 weeks of registering it, or the case will be closed.</li>
+<li>Tuberculosis confirmed by radiologist audit, malaria, pregnancy, HIV and hepatitis B can’t be appealed.</li>
+<li>FOMEMA’s appeal FAQ says syphilis has been appealable since 20 July 2026, with treatment and 6 months’ monitoring, but another FOMEMA page still lists it as non-appealable, so check with FOMEMA.</li>
+<li>Workers who are not cleared must be sent home. For PLKS holders, the Check Out Memo has been online only since 1 September 2025, through MyPASS@JIM or FWCMS, and Immigration counters no longer accept these applications.</li>
 </ul>
-<p>Some long-term conditions, such as diabetes and high blood pressure, can be cleared through a 6-month monitoring programme. See our <a href="/articles/fomema-medical-check-up/">full guide to the FOMEMA medical check-up</a> for tests, fees and appeals.</p>` },
-      { id: 'sabah-sarawak', h: 'Sabah and Sarawak', tocLabel: 'Sabah and Sarawak', html: `<p>FOMEMA covers Peninsular Malaysia and Labuan. Sabah and Sarawak have their own arrangements. In <strong>Sarawak</strong>, foreign worker health screening is run through <a href="https://safhis.sarawak.gov.my/" target="_blank" rel="noopener">SAFHIS</a>, and employers see a fit or unfit result. In <strong>Sabah</strong>, check with the state Immigration office or your appointed medical provider.</p>` },
+<p>Some long-term conditions, such as diabetes and high blood pressure, can be cleared through a 6-month monitoring programme. Our <a href="/articles/fomema-medical-check-up/">full guide to the FOMEMA medical check-up</a> covers the tests, fees and appeals.</p>` },
+      { id: 'sabah-sarawak', h: 'Sabah and Sarawak', tocLabel: 'Sabah and Sarawak', html: `<p>FOMEMA covers Peninsular Malaysia and Labuan, and Sabah and Sarawak have their own arrangements. In Sarawak, foreign worker health screening runs through <a href="https://safhis.sarawak.gov.my/" target="_blank" rel="noopener">SAFHIS</a>, and employers see a fit or unfit result. In Sabah, check with the state Immigration office or your appointed medical provider.</p>` },
     ],
     clinicsMode: 'directory',
     clinicsHeading: 'Find a FOMEMA panel clinic',
     clinicsTocLabel: 'FOMEMA clinics',
-    clinicsIntro: 'Our directory lists clinics that are on the FOMEMA panel, with opening hours and directions. Panels can change, so check the clinic on the official FOMEMA website before you register a worker.',
+    clinicsIntro: 'Our directory lists clinics on the FOMEMA panel, with opening hours and directions. Panels can change, so check the clinic on the official FOMEMA website before you register a worker.',
     clinicLinks: [['/clinics/fomema-clinics/', 'FOMEMA panel clinics'], ['/clinics/open-saturday/', 'Clinics open on Saturday'], ['/clinics/gp-clinics/', 'GP clinics']],
     faqs: [
-      ['How do I check my medical report online in Malaysia by passport number?', 'For a foreign worker’s FOMEMA medical examination, open the Immigration Department’s MyIMMs “Fomema Status Inquiries” page, enter the passport number and choose the nationality. It is free and doesn’t need a login.'],
+      ['How do I check my medical report online in Malaysia by passport number?', 'For a foreign worker’s FOMEMA medical examination, open the Immigration Department’s MyIMMs “Fomema Status Inquiries” page, enter the passport number and choose the nationality. It is free and you don’t need to log in.'],
       ['How do I check my FOMEMA result online?', 'Open the Immigration Department’s MyIMMs “Fomema Status Inquiries” page and enter your passport number or name with your nationality. Employers can log in to the FOMEMA portal and open “Medical Result”.'],
-      ['Can a worker check their own FOMEMA result?', 'Yes. The MyIMMs page is public and doesn’t need a login. For the full medical report, ask your employer or agency.'],
-      ['How long does a FOMEMA result take?', 'Under normal circumstances, the result reaches Immigration within 7 working days of the examination. Cases under FOMEMA Review get a final result within 5 working days after certification.'],
-      ['What does Pending for Certification mean?', 'The clinic has not yet sent the result to FOMEMA. Contact the clinic that did the examination.'],
-      ['Why is my FOMEMA result not showing?', 'It may still be pending. If there is no record at Immigration, check that the passport number, name, gender, date of birth and nationality match exactly.'],
-      ['How long is a FOMEMA result valid?', 'It is valid at Immigration for 180 days from the examination date.'],
+      ['Can a worker check their own FOMEMA result?', 'Yes. The MyIMMs page is public and you don’t need to log in. For the full medical report, ask your employer or agency.'],
+      ['How long does a FOMEMA result take?', 'Under normal circumstances it reaches Immigration within 7 working days of the examination. A case under FOMEMA Review gets its final result within 5 working days after certification.'],
+      ['What does Pending for Certification mean?', 'The clinic hasn’t sent the result to FOMEMA yet, so contact the clinic that did the examination.'],
+      ['Why is my FOMEMA result not showing?', 'It may still be pending. If Immigration has no record, check that the passport number, name, gender, date of birth and nationality match exactly.'],
+      ['How long is a FOMEMA result valid?', 'Immigration accepts it for 180 days from the examination date.'],
       ['Does FOMEMA cover Sabah and Sarawak?', 'No. FOMEMA covers Peninsular Malaysia and Labuan. Sabah and Sarawak have their own screening arrangements.'],
       ['What is the FOMEMA login page?', 'Employers and agencies log in at portal.fomema.my. FOMEMA’s official website is fomema2u.com.my.'],
     ],
