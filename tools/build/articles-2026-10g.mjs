@@ -12,33 +12,30 @@ export const OCT_2026_G = [
     title: 'PeKa B40 (PeKa Sihat): who qualifies, free screening, benefits and how to check',
     crumb: 'PeKa B40',
     desc: 'PeKa B40 eligibility (kelayakan), how to check (semakan), the free health screening, RM20,000 medical device aid and other benefits, plus mySalam and PERKESO screening.',
-    excerpt: 'If you receive STR and are 40 or over, you can get a free health screening at a private GP clinic, plus help with medical devices and cancer treatment costs. Who qualifies for PeKa B40, how to check, what the screening includes, and the other schemes you may be entitled to.',
-    standfirst: 'PeKa B40 is the government’s health scheme for lower-income Malaysians aged 40 and above. It pays for a free health screening at a panel clinic and helps with the cost of medical devices, cancer treatment and travel to hospital. In 2025, almost half of the people screened found a health problem they didn’t know about. Here is how it works, and how it fits with mySalam and PERKESO screening.',
-    cat: 'guides', catLabel: 'Guides', published: PUB, modified: PUB, author: AUTHOR, news: false, medical: false,
+    excerpt: 'If you receive STR and are 40 or over, PeKa B40 gives you a free health screening at a private GP clinic, plus help with medical devices and cancer treatment costs. There is nothing to register for: check your eligibility online and bring your MyKad to a panel clinic.',
+    standfirst: 'PeKa B40 is the government’s health scheme for lower-income Malaysians aged 40 and above. It pays for a free health screening at a panel clinic and helps with the cost of medical devices, cancer treatment and travel to hospital. In 2025, almost half of the people screened found a health problem they didn’t know about.',
+    cat: 'guides', catLabel: 'Guides', published: PUB, modified: '2026-12-07', author: AUTHOR, news: false, medical: false,
     about: ['PeKa B40', 'Skim Peduli Kesihatan untuk Kumpulan B40', 'mySalam'],
     image: 'clinic-waiting-room', imageAlt: 'A bright clinic waiting room with red sofas and a large potted plant',
     keyPoints: [
-      'PeKa B40 is for Sumbangan Tunai Rahmah (STR) recipients and their spouses aged 40 and above. There is no need to register: just bring your MyKad to a panel clinic.',
+      'PeKa B40 is for Sumbangan Tunai Rahmah (STR) recipients and their spouses aged 40 and above. You don’t need to register: just bring your MyKad to a panel clinic.',
       'The free screening covers a check-up, blood tests for diabetes (HbA1c), cholesterol and kidney function, a urine test and a mental health check, with a second visit to go through the results.',
-      'Other benefits: medical device aid of up to RM20,000, a RM1,000 incentive for completing cancer treatment, and help with transport costs.',
+      'The scheme also pays up to RM20,000 for medical devices, a RM1,000 incentive for completing cancer treatment, and help with transport costs.',
       'Check your eligibility at kelayakan.pekab40.com.my. The scheme is being renamed PeKa Sihat, with the same benefits.',
-      'mySalam (critical illness and hospital income) continues in 2027. PERKESO offers separate free screening to contributors aged 40 to 59.',
+      'mySalam, which covers critical illness and hospital income, continues in 2027. PERKESO offers its own free screening to contributors aged 40 to 59.',
     ],
     sections: [
-      { id: 'what', h: 'What is PeKa B40?', tocLabel: 'What PeKa B40 is', html: `<p><strong>PeKa B40</strong> (Skim Peduli Kesihatan untuk Kumpulan B40) is a Ministry of Health scheme, run by ProtectHealth Corporation since April 2019, to help lower-income Malaysians catch diseases such as diabetes, high blood pressure and kidney disease early, and to ease the cost of treatment.</p>
+      { id: 'what', h: 'What is PeKa B40?', tocLabel: 'What PeKa B40 is', html: `<p>PeKa B40 (Skim Peduli Kesihatan untuk Kumpulan B40) is a Ministry of Health scheme, run by ProtectHealth Corporation since April 2019. It helps lower-income Malaysians catch diseases such as diabetes, high blood pressure and kidney disease early, and eases the cost of treatment.</p>
 <p>On 16 October 2026, the government announced that PeKa B40 will be renamed <strong>PeKa Sihat</strong>. The benefits stay the same, and the Ministry of Health will announce the details. Budget 2027 allocates RM80 million to the scheme.</p>
-<p>The screening matters: of the 328,302 people screened in 2025, <strong>44.5% had at least one health problem that hadn’t been detected before</strong>.</p>` },
-      { id: 'eligibility', h: 'Who qualifies? (Kelayakan PeKa B40)', tocLabel: 'Who qualifies', html: `<ul>
-<li>You receive <strong>Sumbangan Tunai Rahmah (STR)</strong>, or you are the registered spouse of an STR recipient, <strong>and</strong></li>
-<li>you are a Malaysian aged <strong>40 or above</strong>.</li>
-</ul>
-<p>You don’t need to apply or register separately. If you are eligible, you can go straight to a PeKa B40 panel clinic with your MyKad.</p>` },
+<p>Of the 328,302 people screened in 2025, <strong>44.5% had at least one health problem that hadn’t been detected before</strong>.</p>` },
+      { id: 'eligibility', h: 'Who qualifies? (Kelayakan PeKa B40)', tocLabel: 'Who qualifies', html: `<p>You qualify if you are a Malaysian aged <strong>40 or above</strong> and you receive <strong>Sumbangan Tunai Rahmah (STR)</strong> or are the registered spouse of an STR recipient.</p>
+<p>You don’t need to apply or register separately. If you are eligible, go straight to a PeKa B40 panel clinic with your MyKad.</p>` },
       { id: 'check', h: 'How to check your eligibility (Semakan PeKa B40)', tocLabel: 'How to check', html: `<ol>
 <li>Go to the official eligibility checker at <a href="https://kelayakan.pekab40.com.my/semakan-kelayakan" target="_blank" rel="noopener">kelayakan.pekab40.com.my</a>.</li>
 <li>Enter your MyKad number.</li>
 <li>If you are eligible, find a panel clinic using the <a href="https://bms.pekab40.com.my/provider" target="_blank" rel="noopener">PeKa B40 provider search</a>, or look for the PeKa sticker at your local clinic.</li>
 </ol>
-<p>Only use the official websites, and never pay anyone to “register” you for PeKa B40: the scheme is free and there is nothing to register for.</p>` },
+<p>Only use the official websites, and never pay anyone to “register” you for PeKa B40. The scheme is free and there is nothing to register for.</p>` },
       { id: 'benefits', h: 'The four PeKa B40 benefits', tocLabel: 'Benefits', html: `<div class="table-wrap"><table>
 <thead><tr><th>Benefit</th><th>What you get</th></tr></thead>
 <tbody>
@@ -47,42 +44,42 @@ export const OCT_2026_G = [
 <tr><td>3. Cancer treatment completion incentive</td><td><strong>RM1,000</strong>: RM300 when you start treatment and RM700 when you complete it</td></tr>
 <tr><td>4. Transport incentive</td><td>Up to <strong>RM500</strong> in Peninsular Malaysia, or up to <strong>RM1,000</strong> in Sabah, Sarawak and Labuan, for people receiving benefit 2 or 3</td></tr>
 </tbody></table></div>` },
-      { id: 'screening', h: 'What the free health screening includes', tocLabel: 'The screening', html: `<p>The screening takes <strong>two visits</strong> to the same clinic. You don’t need to fast.</p>
+      { id: 'screening', h: 'What the free health screening includes', tocLabel: 'The screening', html: `<p>The screening takes <strong>two visits</strong> to the same clinic, and you don’t need to fast.</p>
 <ul>
-<li><strong>First visit:</strong> questions about your health and your family’s medical history, a mental health screening questionnaire, and a physical examination (including blood pressure and weight). Women may have a clinical breast examination, and men at risk a prostate check. Blood is taken for a full blood count, <strong>HbA1c</strong> (for diabetes), <strong>cholesterol</strong> and <strong>kidney function</strong>, plus a urine test.</li>
-<li><strong>Second visit:</strong> the doctor goes through your results, gives advice, and refers you for treatment if anything needs follow-up.</li>
+<li>At the first visit, you answer questions about your health and your family’s medical history, fill in a mental health questionnaire and have a physical examination, including blood pressure and weight. Women may have a clinical breast examination, and men at risk a prostate check. Blood is taken for a full blood count, HbA1c (for diabetes), cholesterol and kidney function, and you give a urine sample.</li>
+<li>At the second visit, the doctor goes through your results, gives advice, and refers you for treatment if anything needs follow-up.</li>
 </ul>
-<p>If your results show a problem, don’t ignore it. Diabetes, high blood pressure and high cholesterol usually have no symptoms until they cause damage.</p>
+<p>If your results show a problem, act on it. Diabetes, high blood pressure and high cholesterol usually cause no symptoms until they have done damage.</p>
 ${figure('blood-sample', 'A gloved hand holding a blood sample tube', 'The PeKa B40 screening includes blood tests for diabetes, cholesterol and kidney function.')}` },
-      { id: 'mysalam', h: 'mySalam: critical illness and hospital income', tocLabel: 'mySalam', html: `<p><strong>mySalam</strong> is a separate free protection scheme for STR recipients and their spouses, up to age 65, run through a trust fund under the Ministry of Finance. The Budget 2027 speech confirmed it will continue in 2027.</p>
+      { id: 'mysalam', h: 'mySalam: critical illness and hospital income', tocLabel: 'mySalam', html: `<p>mySalam is a separate free protection scheme for STR recipients and their spouses up to age 65, run through a trust fund under the Ministry of Finance. The Budget 2027 speech confirmed it will continue in 2027. It pays:</p>
 <ul>
-<li><strong>Up to RM8,000</strong>, paid once, if you are diagnosed with one of 50 critical illnesses.</li>
-<li><strong>RM50 a day</strong> in income replacement when you are admitted to a government hospital, for up to 14 days (RM700) a year.</li>
-<li>Help with <strong>medical devices</strong> of up to RM30,000.</li>
+<li><strong>Up to RM8,000</strong>, once, if you are diagnosed with one of 50 critical illnesses</li>
+<li><strong>RM50 a day</strong> for lost income when you are admitted to a government hospital, for up to 14 days (RM700) a year</li>
+<li>Up to RM30,000 towards medical devices</li>
 </ul>
-<p>By the end of 2025, about 1.88 million people had received mySalam payouts, totalling RM1.42 billion. See our <a href="/articles/mysalam-malaysia/">mySalam guide</a> for how to check your status and make a claim, or go to the official <a href="https://www.mysalam.com.my/" target="_blank" rel="noopener">mySalam website</a>.</p>` },
-      { id: 'madani', h: 'What happened to Skim Perubatan Madani?', tocLabel: 'Skim Perubatan Madani', html: `<p><strong>Skim Perubatan Madani (SPM)</strong> began in June 2023 and let STR recipients see a private GP for minor illnesses such as coughs, colds, diarrhoea and minor wounds, up to RM250 a year for a household, RM125 for a senior living alone and RM75 for a single adult. From February 2024 it ran in 10 districts only, including Kuala Lumpur, Petaling, Klang, Gombak and Hulu Langat.</p>
-<p>Its budget was halved to RM50 million for 2026, and the scheme was <strong>reportedly not funded in Budget 2027</strong>. The Ministry of Health hasn’t issued a closure notice, so check <a href="https://www.protecthealth.com.my/" target="_blank" rel="noopener">ProtectHealth</a> or MySejahtera for the latest before you go. Klinik Kesihatan remain the lowest-cost option for everyday illness.</p>` },
-      { id: 'perkeso', h: 'PERKESO free health screening (for workers)', tocLabel: 'PERKESO screening', html: `<p>If you work and contribute to PERKESO (SOCSO), you may qualify for its free <strong>Health Screening Programme (HSP)</strong>, separate from PeKa B40:</p>
+<p>By the end of 2025, about 1.88 million people had received mySalam payouts totalling RM1.42 billion. Our <a href="/articles/mysalam-malaysia/">mySalam guide</a> explains how to check your status and make a claim, or you can go to the official <a href="https://www.mysalam.com.my/" target="_blank" rel="noopener">mySalam website</a>.</p>` },
+      { id: 'madani', h: 'What happened to Skim Perubatan Madani?', tocLabel: 'Skim Perubatan Madani', html: `<p>Skim Perubatan Madani (SPM) began in June 2023. It let STR recipients see a private GP for minor illnesses such as coughs, colds, diarrhoea and minor wounds, up to RM250 a year for a household, RM125 for a senior living alone and RM75 for a single adult. From February 2024 it ran in only 10 districts, including Kuala Lumpur, Petaling, Klang, Gombak and Hulu Langat.</p>
+<p>Its budget was halved to RM50 million for 2026, and the scheme was <strong>reportedly not funded in Budget 2027</strong>. The Ministry of Health hasn’t issued a closure notice, so check <a href="https://www.protecthealth.com.my/" target="_blank" rel="noopener">ProtectHealth</a> or MySejahtera before you go. For everyday illness, Klinik Kesihatan are still the cheapest option.</p>` },
+      { id: 'perkeso', h: 'PERKESO free health screening (for workers)', tocLabel: 'PERKESO screening', html: `<p>If you work and contribute to PERKESO (SOCSO), you may qualify for its free <strong>Health Screening Programme (HSP)</strong>, which is separate from PeKa B40.</p>
 <ul>
-<li><strong>Who:</strong> Malaysian citizens aged <strong>40 to 59</strong> who are active contributors under the Invalidity Scheme, with at least 12 months of contributions.</li>
-<li><strong>What:</strong> a physical examination, mental health screening, blood tests (including HbA1c, cholesterol, kidney and liver function), a urine test, and a Pap smear and mammogram for women.</li>
-<li><strong>How:</strong> check your eligibility and book a panel clinic in PERKESO’s <a href="https://sehati.perkeso.gov.my/" target="_blank" rel="noopener">SEHATi</a> app or portal.</li>
+<li>It is for Malaysian citizens aged <strong>40 to 59</strong> who are active contributors under the Invalidity Scheme, with at least 12 months of contributions.</li>
+<li>It covers a physical examination, mental health screening, blood tests (including HbA1c, cholesterol, kidney and liver function), a urine test, and a Pap smear and mammogram for women.</li>
+<li>You check your eligibility and book a panel clinic in PERKESO’s <a href="https://sehati.perkeso.gov.my/" target="_blank" rel="noopener">SEHATi</a> app or portal.</li>
 </ul>
-<p>The results show why it matters: among workers screened from 2023 to 2025, about 19% had diabetes and more than 17% had high blood pressure. For other free options, see our guide to <a href="/articles/free-health-screening-malaysia/">free health screening in Malaysia</a>.</p>` },
+<p>Among workers screened from 2023 to 2025, about 19% had diabetes and more than 17% had high blood pressure. Our guide to <a href="/articles/free-health-screening-malaysia/">free health screening in Malaysia</a> covers the other free options.</p>` },
     ],
     clinicsMode: 'directory',
     clinicsHeading: 'Find a PeKa B40 or PERKESO panel clinic',
     clinicsTocLabel: 'Panel clinics',
-    clinicsIntro: 'Our directory shows clinics that list PeKa B40 and PERKESO screening among their panels, with opening hours and directions. Panels can change, so call the clinic before you go, and use the official PeKa B40 provider search for the full list of more than 5,000 panel clinics nationwide.',
+    clinicsIntro: 'Our directory shows clinics that list PeKa B40 and PERKESO screening among their panels, with opening hours and directions. Panels can change, so call the clinic before you go. The official PeKa B40 provider search has the full list of more than 5,000 panel clinics nationwide.',
     clinicLinks: [['/clinics/peka-b40-clinics/', 'PeKa B40 panel clinics'], ['/clinics/perkeso-panel-clinics/', 'PERKESO panel clinics'], ['/clinics/gp-clinics/', 'GP clinics']],
     faqs: [
       ['Who is eligible for PeKa B40?', 'Malaysians aged 40 and above who receive Sumbangan Tunai Rahmah (STR), and their registered spouses aged 40 and above. There is no separate registration.'],
-      ['How do I check if I qualify for PeKa B40?', 'Enter your MyKad number on the official checker at kelayakan.pekab40.com.my. If eligible, bring your MyKad to a PeKa B40 panel clinic.'],
-      ['Is the PeKa B40 health screening free?', 'Yes. The screening, including blood and urine tests and the follow-up visit, is free for eligible people at panel clinics.'],
-      ['Do I need to fast before the PeKa B40 screening?', 'No. The blood tests used, including HbA1c for diabetes, don’t require fasting.'],
-      ['What is PeKa Sihat?', 'PeKa Sihat is the new name for PeKa B40, announced in October 2026. The benefits remain the same, and the Ministry of Health will announce further details.'],
-      ['How much is the PeKa B40 medical device aid?', 'Up to RM20,000 for devices in 10 categories, applied for by a Ministry of Health specialist for patients at government hospitals, after the person has done the PeKa B40 screening.'],
+      ['How do I check if I qualify for PeKa B40?', 'Enter your MyKad number on the official checker at kelayakan.pekab40.com.my. If you are eligible, bring your MyKad to a PeKa B40 panel clinic.'],
+      ['Is the PeKa B40 health screening free?', 'Yes. For eligible people the screening is free at panel clinics, including the blood and urine tests and the follow-up visit.'],
+      ['Do I need to fast before the PeKa B40 screening?', 'No. The blood tests it uses, including HbA1c for diabetes, don’t need fasting.'],
+      ['What is PeKa Sihat?', 'It is the new name for PeKa B40, announced in October 2026. The benefits stay the same, and the Ministry of Health will announce further details.'],
+      ['How much is the PeKa B40 medical device aid?', 'Up to RM20,000 for devices in 10 categories. A Ministry of Health specialist applies for it for patients at government hospitals, after the patient has done the PeKa B40 screening.'],
       ['Is mySalam still available?', 'Yes. The Budget 2027 speech confirmed mySalam continues in 2027 for STR recipients and their spouses up to age 65, with up to RM8,000 for critical illness and RM50 a day for hospital stays.'],
       ['Who can get PERKESO’s free health screening?', 'Malaysian PERKESO contributors aged 40 to 59 who are active under the Invalidity Scheme with at least 12 months of contributions. Check and book in the SEHATi app.'],
     ],

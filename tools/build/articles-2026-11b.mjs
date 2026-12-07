@@ -236,27 +236,27 @@ ${figure('mother-child', 'A mother and daughter sitting together', 'Scabies ofte
     title: 'mySalam 2026: who qualifies, how to check (semakan), benefits and how to claim',
     crumb: 'mySalam',
     desc: 'mySalam 2026 explained: who qualifies through STR, how to check your status (semakan), the RM8,000 critical illness payout, RM50 a day hospital income and how to claim.',
-    excerpt: 'mySalam gives STR recipients and their spouses free protection: RM8,000 if diagnosed with one of 50 critical illnesses, RM50 a day for government hospital stays, and help with medical devices. Who qualifies, how to check, and how to make a claim without it being rejected.',
-    standfirst: 'mySalam is a free takaful protection scheme for lower-income Malaysians. If you receive Sumbangan Tunai Rahmah (STR), you and your spouse are covered automatically, with no sign-up and nothing to pay. The Budget 2027 speech confirmed it continues next year. Here is what it pays for, how to check your status, and how to claim.',
-    cat: 'guides', catLabel: 'Guides', published: PUB, modified: PUB, author: AUTHOR, news: false, medical: false,
+    excerpt: 'If you receive STR, mySalam covers you and your spouse for free: RM8,000 if you are diagnosed with one of 50 critical illnesses, RM50 a day for government hospital stays, and help with medical devices. You claim online or at a hospital kiosk, and missing documents are the main reason claims are rejected.',
+    standfirst: 'mySalam is a free takaful protection scheme for lower-income Malaysians. If you receive Sumbangan Tunai Rahmah (STR), you and your spouse are covered automatically, with no sign-up and nothing to pay. The Budget 2027 speech confirmed it continues next year, and you make any claim yourself, online or at a hospital kiosk.',
+    cat: 'guides', catLabel: 'Guides', published: PUB, modified: '2026-12-07', author: AUTHOR, news: false, medical: false,
     about: ['mySalam', 'Sumbangan Tunai Rahmah', 'Takaful'],
     image: 'caring-hands', imageAlt: 'A younger person holding an older woman’s hands',
     keyPoints: [
-      'mySalam covers STR recipients aged 18 to 65 and their spouses. Enrolment is automatic through STR data, so there is no registration and no contribution.',
+      'mySalam covers STR recipients aged 18 to 65 and their spouses. You are enrolled automatically through STR data, so there is nothing to register for or pay.',
       'It pays RM8,000 once if you are diagnosed with one of 50 critical illnesses, including cancer, heart attack, stroke and, since 2025, some mental illnesses.',
       'It also pays RM50 a day when you are admitted to a government hospital, for up to 14 days (RM700) a year, and helps with some medical devices.',
       'You claim online on the mySalam portal or at mySalam kiosks in government hospitals. Missing documents are the main reason claims are rejected.',
-      'About 1.88 million people had received mySalam payouts by the end of 2025, totalling RM1.42 billion.',
+      'By the end of 2025, about 1.88 million people had received mySalam payouts, totalling RM1.42 billion.',
     ],
     sections: [
-      { id: 'what', h: 'What is mySalam?', tocLabel: 'What it is', html: `<p>mySalam is a national health protection scheme launched in 2019 for the B40 (lower-income) group. It is funded through a trust fund managed by the Ministry of Finance and administered by Great Eastern Takaful Berhad. It doesn’t pay your medical bills. Instead it gives you <strong>cash</strong> when you are diagnosed with a serious illness or admitted to hospital, to help with lost income and other costs.</p>
-<p>It is separate from <a href="/articles/peka-b40-malaysia/">PeKa B40</a>, which offers free health screening and other help for STR recipients aged 40 and over, and from <a href="/articles/mediasas-malaysia/">MediAsas</a>, the voluntary medical insurance plan starting in January 2027.</p>` },
+      { id: 'what', h: 'What is mySalam?', tocLabel: 'What it is', html: `<p>mySalam is a national health protection scheme launched in 2019 for the B40 (lower-income) group. It is funded through a trust fund managed by the Ministry of Finance and administered by Great Eastern Takaful Berhad. It doesn’t pay your medical bills. It gives you <strong>cash</strong> when you are diagnosed with a serious illness or admitted to hospital, to help with lost income and other costs.</p>
+<p>It is separate from <a href="/articles/peka-b40-malaysia/">PeKa B40</a>, which offers free health screening and other help for STR recipients aged 40 and over. It is also separate from <a href="/articles/mediasas-malaysia/">MediAsas</a>, the voluntary medical insurance plan starting in January 2027.</p>` },
       { id: 'who', h: 'Who qualifies for mySalam in 2026?', tocLabel: 'Who qualifies', html: `<ul>
-<li><strong>STR recipients aged 18 to 65</strong>, and their <strong>spouses</strong>, are covered. About 9.15 million STR recipients are eligible in 2026.</li>
-<li><strong>Coverage is automatic.</strong> mySalam uses the STR records from the Inland Revenue Board (LHDN), so you don’t need to register or pay anything.</li>
-<li><strong>If you don’t receive STR</strong>, you aren’t covered. If you think you qualify for STR but haven’t applied, apply for STR first through LHDN.</li>
+<li>STR recipients aged 18 to 65 and their spouses are covered. About 9.15 million STR recipients are eligible in 2026.</li>
+<li>Coverage is automatic. mySalam uses the STR records from the Inland Revenue Board (LHDN), so you don’t need to register or pay anything.</li>
+<li>If you don’t receive STR, you aren’t covered. If you think you qualify for STR but haven’t applied, apply to LHDN for STR first.</li>
 </ul>
-<p>Coverage follows your STR status for the year, so check your status each year rather than assuming you are still covered.</p>` },
+<p>Coverage follows your STR status for the year, so check your status each year instead of assuming you are still covered.</p>` },
       { id: 'benefits', h: 'mySalam benefits', tocLabel: 'Benefits', html: `<div class="table-wrap"><table>
 <thead><tr><th>Benefit</th><th>What you get</th></tr></thead>
 <tbody>
@@ -264,21 +264,17 @@ ${figure('mother-child', 'A mother and daughter sitting together', 'Scabies ofte
 <tr><td>Hospital income</td><td><strong>RM50 a day</strong> when you are admitted to a government hospital, up to 14 days (<strong>RM700</strong>) a year</td></tr>
 <tr><td>Medical devices</td><td>Help with the cost of some medical devices, such as heart stents, of up to <strong>RM30,000</strong></td></tr>
 </tbody></table></div>
-<p><strong>The 50 critical illnesses</strong> include common conditions such as cancer, heart attack, stroke and kidney failure. From 2025, the list was expanded from 45 to 50 illnesses, adding conditions including <strong>schizophrenia, bipolar disorder and major depressive disorder</strong>, thalassaemia major, aplastic anaemia, psoriasis, pemphigus vulgaris, rheumatoid arthritis and some rare diseases. The full list is on the mySalam website.</p>
-<p>The hospital income is paid for stays in government hospitals, which reports describe as including military and university hospitals. It is not paid for private hospital stays.</p>` },
+<p>The 50 critical illnesses include common conditions such as cancer, heart attack, stroke and kidney failure. In 2025 the list grew from 45 to 50 illnesses, adding conditions including <strong>schizophrenia, bipolar disorder and major depressive disorder</strong>, thalassaemia major, aplastic anaemia, psoriasis, pemphigus vulgaris, rheumatoid arthritis and some rare diseases. The full list is on the mySalam website.</p>
+<p>Hospital income is paid for stays in government hospitals, which reports say include military and university hospitals. It isn’t paid for private hospital stays.</p>` },
       { id: 'semakan', h: 'How to check your mySalam status (semakan)', tocLabel: 'How to check', html: `<ol>
 <li>Go to the official mySalam website at <a href="https://www.mysalam.com.my/" target="_blank" rel="noopener">www.mysalam.com.my</a>.</li>
 <li>Choose the eligibility check (<em>semakan kelayakan</em>) and enter your <strong>MyKad number</strong>.</li>
 <li>The result shows whether you are covered for the year.</li>
 </ol>
-<p>“mySalam login” refers to your account on the same website, which you sign in to with your MyKad number. You use it to check your status, submit claims, follow a claim and update your bank details.</p>
-<p><strong>Beware of fakes.</strong> mySalam is free. Use only the official website, and never pay anyone or share your banking password to “register” or speed up a claim.</p>` },
-      { id: 'claim', h: 'How to make a mySalam claim', tocLabel: 'How to claim', html: `<p>You make the claim yourself. The hospital doesn’t submit it for you. You can claim:</p>
-<ul>
-<li><strong>online</strong> through your account on the mySalam website, or</li>
-<li>at a <strong>mySalam kiosk</strong>: there are more than 140 in government hospitals.</li>
-</ul>
-<p><strong>Documents you need:</strong></p>
+<p>The “mySalam login” is your account on the same website, which you sign in to with your MyKad number. You use it to check your status, submit and follow claims, and update your bank details.</p>
+<p>mySalam is free, so be wary of fakes. Use only the official website, and never pay anyone or share your banking password to “register” or speed up a claim.</p>` },
+      { id: 'claim', h: 'How to make a mySalam claim', tocLabel: 'How to claim', html: `<p>You make the claim yourself, because the hospital doesn’t submit it for you. You can claim online through your account on the mySalam website, or at a <strong>mySalam kiosk</strong>. There are more than 140 of them in government hospitals.</p>
+<p>You need these documents:</p>
 <div class="table-wrap"><table>
 <thead><tr><th>Claim</th><th>Documents</th></tr></thead>
 <tbody>
@@ -286,10 +282,10 @@ ${figure('mother-child', 'A mother and daughter sitting together', 'Scabies ofte
 <tr><td>Hospital income</td><td>Your hospital discharge note, and a copy of the front and back of your MyKad</td></tr>
 </tbody></table></div>
 <p>Upload clear PDF or JPEG copies. Approved payments go into the bank account registered in your mySalam account, so make sure your details are correct.</p>
-<p><strong>Deadline:</strong> claims have had to be submitted by <strong>30 June of the following year</strong>. For example, 2025 claims were due by 30 June 2026. Check the website for the current deadline and claim as soon as you can.</p>` },
+<p>Claims have had to be submitted by <strong>30 June of the following year</strong>, so 2025 claims were due by 30 June 2026. Check the website for the current deadline, and claim as soon as you can.</p>` },
       { id: 'rejected', h: 'Why mySalam claims are rejected', tocLabel: 'Rejected claims', html: `<p>A November 2025 report found that only about <strong>54%</strong> of claims made from 2019 to 2024 were paid. Common problems include:</p>
 <ul>
-<li><strong>missing or unclear documents</strong>, such as a blurry discharge note or an incomplete doctor’s form</li>
+<li>missing or unclear documents, such as a blurry discharge note or an incomplete doctor’s form</li>
 <li>an illness that isn’t on the list of 50, or doesn’t meet its definition</li>
 <li>a stay in a private hospital, which isn’t covered for hospital income</li>
 <li>not being an STR recipient, or the spouse of one, in that year</li>
@@ -297,13 +293,13 @@ ${figure('mother-child', 'A mother and daughter sitting together', 'Scabies ofte
 </ul>
 <p>If your claim is rejected for missing documents, collect them and claim again before the deadline.</p>
 ${figure('doctor-notes', 'A doctor in blue gloves writing notes on a clipboard', 'For a critical illness claim, ask your doctor to complete the mySalam form when you are diagnosed.')}` },
-      { id: 'numbers', h: 'mySalam in numbers', tocLabel: 'In numbers', html: `<p>According to figures given by the government in June 2026, by 31 December 2025:</p>
+      { id: 'numbers', h: 'mySalam in numbers', tocLabel: 'In numbers', html: `<p>According to figures the government gave in June 2026, by 31 December 2025:</p>
 <ul>
 <li>about <strong>1.29 million</strong> people had received hospital income payouts, totalling RM394.9 million</li>
 <li><strong>89,085</strong> people had received critical illness payouts, totalling RM712.7 million</li>
-<li><strong>13,128</strong> people had received medical device help, totalling RM65.3 million</li>
+<li><strong>13,128</strong> people had received help with medical devices, totalling RM65.3 million</li>
 </ul>
-<p>In all, about 1.88 million people had received RM1.42 billion. The scheme was extended into 2026 in Budget 2026, and the Budget 2027 speech in October 2026 said it will continue in 2027.</p>` },
+<p>Altogether, about 1.88 million people had received RM1.42 billion. Budget 2026 extended the scheme into 2026, and the Budget 2027 speech in October 2026 said it will continue in 2027.</p>` },
       { id: 'compare', h: 'mySalam, PeKa B40 and MediAsas compared', tocLabel: 'Compared', html: `<div class="table-wrap"><table>
 <thead><tr><th></th><th>mySalam</th><th>PeKa B40</th><th>MediAsas</th></tr></thead>
 <tbody>
@@ -311,22 +307,22 @@ ${figure('doctor-notes', 'A doctor in blue gloves writing notes on a clipboard',
 <tr><td>Cost</td><td>Free, automatic</td><td>Free</td><td>Paid premium; EPF savings can be used</td></tr>
 <tr><td>What it gives</td><td>Cash for critical illness and government hospital stays; medical device help</td><td>Free screening, medical device aid, cancer treatment and transport incentives</td><td>Medical insurance for hospital treatment</td></tr>
 </tbody></table></div>
-<p>If you qualify for both mySalam and PeKa B40, you can use both. PeKa B40’s free screening, at a panel clinic, can pick up conditions such as diabetes, high blood pressure and some cancers early. See our guide to <a href="/articles/free-health-screening-malaysia/">free health screening in Malaysia</a>.</p>` },
+<p>If you qualify for both mySalam and PeKa B40, you can use both. PeKa B40’s free screening at a panel clinic can pick up conditions such as diabetes, high blood pressure and some cancers early. Our guide to <a href="/articles/free-health-screening-malaysia/">free health screening in Malaysia</a> lists the other free options.</p>` },
     ],
     clinicsMode: 'directory',
     clinicsHeading: 'Get screened early at a clinic',
     clinicsTocLabel: 'Find a clinic',
-    clinicsIntro: 'mySalam pays out after a diagnosis, but catching an illness early matters more. If you receive STR and are 40 or over, you can get free health screening at a PeKa B40 panel clinic. Our directory lists PeKa B40 panel clinics and GP clinics across Kuala Lumpur, Selangor and other states.',
+    clinicsIntro: 'mySalam pays out after a diagnosis, but it is better to catch an illness early. If you receive STR and are 40 or over, you can get free health screening at a PeKa B40 panel clinic. Our directory lists PeKa B40 panel clinics and GP clinics across Kuala Lumpur, Selangor and other states.',
     clinicLinks: [['/clinics/peka-b40-clinics/', 'PeKa B40 panel clinics'], ['/clinics/gp-clinics/', 'GP clinics'], ['/clinics/near-me/', 'Clinics near me']],
     faqs: [
-      ['Who is eligible for mySalam?', 'STR recipients aged 18 to 65 and their spouses. Coverage is automatic through STR records, with no registration or payment.'],
+      ['Who is eligible for mySalam?', 'STR recipients aged 18 to 65 and their spouses. Coverage comes automatically through STR records, with nothing to register for or pay.'],
       ['How do I check if I am covered by mySalam?', 'Enter your MyKad number in the eligibility check on the official mySalam website, www.mysalam.com.my.'],
       ['How much does mySalam pay?', 'RM8,000 once for one of 50 critical illnesses, RM50 a day for government hospital stays up to RM700 a year, and help of up to RM30,000 with some medical devices.'],
-      ['What is the mySalam RM700?', 'It is the yearly maximum for hospital income: RM50 a day for up to 14 days in a government hospital.'],
-      ['Does mySalam cover private hospitals?', 'The hospital income benefit is for stays in government hospitals, including military and university hospitals, not private hospitals.'],
+      ['What is the mySalam RM700?', 'It is the most hospital income you can get in a year: RM50 a day for up to 14 days in a government hospital.'],
+      ['Does mySalam cover private hospitals?', 'No. The hospital income benefit is for stays in government hospitals, including military and university hospitals.'],
       ['How do I claim mySalam?', 'Online through your account on the mySalam website, or at a mySalam kiosk in a government hospital. You need your doctor’s critical illness form or your discharge note, plus a copy of your MyKad.'],
       ['Is mySalam continuing in 2027?', 'Yes. The Budget 2027 speech in October 2026 said mySalam will continue in 2027.'],
-      ['Do I need to pay or register for mySalam?', 'No. It is free and automatic for eligible STR recipients and their spouses. Don’t pay anyone who offers to register you.'],
+      ['Do I need to pay or register for mySalam?', 'No. It is free and automatic for eligible STR recipients and their spouses, so don’t pay anyone who offers to register you.'],
     ],
     sources: [
       ['The Star — Nearly 1.9 million benefit from mySalam health safety scheme (13 Jun 2026)', 'https://www.thestar.com.my/news/nation/2026/06/13/nearly-19-million-benefit-from-mysalam-health-safety-scheme'],
