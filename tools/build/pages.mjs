@@ -243,7 +243,7 @@ ${img('kl-skyline', 'Kuala Lumpur skyline with Menara Kuala Lumpur under a blue 
 <div class="stack g12">
 <span class="eyebrow">Panel clinics</span>
 <h2 id="aw-h">Have a medical card from work or your insurer? Find a clinic that takes it.</h2>
-<p>See which clinics list <a href="/clinics/aia-panel-clinics/">AIA</a>, <a href="/clinics/micare-panel-clinics/">MiCare</a>, <a href="/clinics/health-connect-panel-clinics/">Health Connect</a>, <a href="/clinics/perkeso-panel-clinics/">PERKESO</a> or <a href="/clinics/peka-b40-clinics/">PeKa B40</a> among their panels, and call ahead to confirm.</p>
+<p>See which clinics list <a href="/clinics/aia-panel-clinics/">AIA</a>, <a href="/clinics/micare-panel-clinics/">MiCare</a>, <a href="/clinics/healthmetrics-panel-clinics/">HealthMetrics</a>, <a href="/clinics/health-connect-panel-clinics/">Health Connect</a>, <a href="/clinics/compumed-panel-clinics/">CompuMed</a>,<a href="/clinics/perkeso-panel-clinics/">PERKESO</a> or <a href="/clinics/peka-b40-clinics/">PeKa B40</a> among their panels, and call ahead to confirm.</p>
 </div>
 <a class="btn btn--pink" href="/clinics/">Browse all clinics</a>
 </article>

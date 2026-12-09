@@ -344,6 +344,41 @@ ${[...new Set(cs.map(stateName))].map((st) => `<h3>Klinik 24 jam in ${esc(st)}</
         ['How do I know if I can use a Health Connect panel clinic?', 'Your employer chooses who runs your outpatient benefits. If it is Health Connect, your HR team can confirm what you are entitled to and which clinics you can use.'],
       ],
     },
+    // Batch 2 (Dec 2026). Facts from healthmetrics.com, the HealthMetrics app listing and compumed.com.my.
+    {
+      slug: 'healthmetrics-panel-clinics', crumb: 'HealthMetrics panel clinics', name: `HealthMetrics panel clinics in ${scope}`,
+      test: (c) => hasPanel(c, 'HealthMetrics'),
+      eyebrow: 'Klinik panel HealthMetrics', h1: '<em>HealthMetrics</em> panel clinics',
+      intro: `Clinics ${around} that list HealthMetrics among their panels. HealthMetrics runs health benefits for employers through its app, which staff also use to verify themselves at a panel clinic. Call ahead to confirm.`,
+      title: () => `HealthMetrics Panel Clinics in ${scope} (Klinik Panel)`,
+      desc: (n) => `${n} HealthMetrics panel clinics (klinik panel HealthMetrics) ${around}, with opening hours, phone numbers, directions and other panels accepted.`,
+      column: ['Other panels', (c) => panels(c).filter((p) => p !== 'HealthMetrics').join(', ') || 'None listed'],
+      body: `<h2 id="about-healthmetrics">Using a HealthMetrics panel clinic</h2>
+<p>HealthMetrics manages health benefits on behalf of employers, so your company decides what is covered and which clinics you can use. At a panel clinic you verify your identity with the HealthMetrics app, which also shows your benefit limits and the charges and MC the clinic gives you. Anything outside your plan may be charged to you.</p>
+<p>We list only the HealthMetrics panel clinics in our directory. To find every clinic on your company’s panel, search for the nearest panel provider in the HealthMetrics app, or use the clinic finder on the <a href="https://healthmetrics.com/" target="_blank" rel="noopener">HealthMetrics website</a>, which asks for your IC number so it can match your company’s plan. Each clinic’s panels are shown as the clinic listed them, and panels change, so call before you go.</p>`,
+      faqs: () => [
+        ['What is HealthMetrics?', 'HealthMetrics Sdn Bhd is a Malaysian company that runs health benefits for employers. Staff use the HealthMetrics app to check their coverage, find panel clinics and verify their identity at the clinic.'],
+        ['How do I find a HealthMetrics panel clinic near me?', 'Search for the nearest panel provider in the HealthMetrics app, or use the clinic finder on the HealthMetrics website with your IC number. This page lists only the HealthMetrics panel clinics in our directory.'],
+        ['Who do I contact about my HealthMetrics benefits?', 'Your HR team, or HealthMetrics support in Malaysia at corp-support@healthmetrics.com or +60 16 699 9464.'],
+      ],
+    },
+    {
+      slug: 'compumed-panel-clinics', crumb: 'CompuMed panel clinics', name: `CompuMed panel clinics in ${scope}`,
+      test: (c) => hasPanel(c, 'Compumed'),
+      eyebrow: 'Klinik panel CompuMed', h1: '<em>CompuMed</em> panel clinics',
+      intro: `Clinics ${around} that list CompuMed among their panels. CompuMed is a third-party administrator that runs medical benefits for insurers and companies. Show the medical card or details you were given, and call ahead to confirm.`,
+      title: () => `CompuMed Panel Clinics in ${scope} (Klinik Panel CompuMed)`,
+      desc: (n) => `${n} CompuMed panel clinics (klinik panel CompuMed) ${around}, with opening hours, phone numbers, directions and the other panels each clinic accepts.`,
+      column: ['Other panels', (c) => panels(c).filter((p) => p !== 'Compumed').join(', ') || 'None listed'],
+      body: `<h2 id="about-compumed">Using a CompuMed panel clinic</h2>
+<p>CompuMed administers medical benefits on behalf of insurance companies and employers, so your insurer or company decides what is covered. At the clinic, show the medical card or details you were given, and ask at the counter if you aren’t sure what your plan covers. Anything outside it may be charged to you.</p>
+<p>We list only the CompuMed panel clinics in our directory. CompuMed’s website has no public clinic finder, so for your full panel ask your HR team or insurer, or contact <a href="https://compumed.com.my/" target="_blank" rel="noopener">CompuMed</a> on 03-2089 3888. Each clinic’s panels are shown as the clinic listed them, and panels change, so call before you go.</p>`,
+      faqs: () => [
+        ['What is CompuMed?', 'CompuMed Services Sdn Bhd is a third-party administrator (TPA) based in Kuala Lumpur and part of the Sumitomo Corporation Group. It runs medical benefits for insurance and corporate clients, with more than 300,000 members.'],
+        ['How do I check which clinics are on my CompuMed panel?', 'Ask your HR team or insurer, or contact CompuMed on 03-2089 3888. This page lists only the CompuMed panel clinics in our directory.'],
+        ['Do I pay anything at a CompuMed panel clinic?', 'It depends on your plan. Anything your insurer or employer doesn’t cover may be charged to you, so ask at the counter before you see the doctor.'],
+      ],
+    },
   ];
   // Town pages for places outside Kuala Lumpur with several clinics, e.g. Petaling Jaya.
   // A town with an area page of the same name (e.g. Ampang, Kajang) uses the area page instead.
