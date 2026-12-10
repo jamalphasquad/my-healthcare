@@ -10290,11 +10290,11 @@ export const RESEARCHED_2026_11 = [
   "areaLabel": "Puchong",
   "locality": "Puchong",
   "state": "Selangor",
-  "street": "Batu 14, Jalan Puchong (Taman Puchong Utama)",
+  "street": "1, Jalan PU 5, Taman Puchong Utama",
   "postcode": "47100",
-  "phone": "03-8061 1814",
-  "phoneIntl": "+60380611814",
-  "checked": "2026-11-22",
+  "phone": "03-8051 2815",
+  "phoneIntl": "+60380512815",
+  "checked": "2026-12-10",
   "geo": [
    2.994085,
    101.619701
@@ -10353,7 +10353,7 @@ export const RESEARCHED_2026_11 = [
    ],
    "6": []
   },
-  "hoursNote": "Standard Klinik Kesihatan hours for this state under the Ministry of Health’s Polisi Operasi Klinik Kesihatan 2024, checked 22 November 2026. Only emergencies are seen during the lunch break, and registration closes 30 minutes before closing. Please call ahead, especially on public holidays.",
+  "hoursNote": "Standard Klinik Kesihatan hours for Selangor under the Ministry of Health’s Polisi Operasi Klinik Kesihatan 2024, in line with the 8am to 5pm weekday hours on the clinic’s Google listing. Only emergencies are seen during the lunch break, and registration closes 30 minutes before closing. Checked 10 December 2026. Please call ahead, especially on public holidays.",
   "serviceKeys": [
    "gp",
    "chronic",
@@ -10365,7 +10365,7 @@ export const RESEARCHED_2026_11 = [
   ],
   "services": [
    {
-    "name": "General outpatient"
+    "name": "General outpatient (walk-in)"
    },
    {
     "name": "Maternal and child health (antenatal, postnatal, child immunisation and development)"
@@ -10393,11 +10393,12 @@ export const RESEARCHED_2026_11 = [
    "Government clinic"
   ],
   "cardSpec": "Government clinic",
-  "intro": "A Ministry of Health government clinic in Puchong, open on weekdays. Malaysians pay RM1 to see a doctor.",
-  "about": "<h2 id=\"about\">About this clinic</h2><p>Klinik Kesihatan Puchong is a government health clinic run by the Ministry of Health (KKM). See our <a href=\"/articles/klinik-kesihatan-malaysia/\">Klinik Kesihatan guide</a> for fees, services and what to bring.</p><p style=\"font-size:14px;color:var(--muted)\">Listing details checked against <a href=\"https://www.moh.gov.my/images/04-penerbitan/garis-panduan-kkm/POLISI%20OPERASI%20KLINIK%20KESIHATAN%202024.pdf\" target=\"_blank\" rel=\"noopener\">moh.gov.my</a>, <a href=\"https://jknselangor.moh.gov.my/index.php/klinik-kesihatan-daerah-petaling\" target=\"_blank\" rel=\"noopener\">jknselangor.moh.gov.my</a> in November 2026. If something has changed, <a href=\"/contact/\">let us know</a>.</p>",
+  "intro": "A Ministry of Health clinic in Taman Puchong Utama, at Batu 14 on Jalan Puchong, open on weekdays. Malaysians pay RM1 to see a doctor.",
+  "about": "<h2 id=\"about\">About this clinic</h2><p>Klinik Kesihatan Puchong is a government health clinic run by the Ministry of Health (KKM) in Taman Puchong Utama. It sees walk-in outpatients and runs the usual Klinik Kesihatan programmes: antenatal and postnatal care, baby immunisations and development checks, family planning, and Klinik Warga Sihat screening for diabetes, blood pressure and cholesterol.</p><p>The other government clinic we list in Puchong, <a href=\"/clinics/klinik-kesihatan-batu-13-puchong/\">Klinik Kesihatan Batu 13</a>, is about 4 km away in Kampung Kenangan. Google reviewers here also mention a dental clinic and physiotherapy, so ask at the counter how to get an appointment for those. Both close in the evening and at weekends; for those times, see the <a href=\"/clinics/puchong/\">clinics in Puchong</a> that open later.</p><p>Our <a href=\"/articles/klinik-kesihatan-malaysia/\">Klinik Kesihatan guide</a> explains fees, what to bring and how appointments work.</p><p style=\"font-size:14px;color:var(--muted)\">Listing details checked against <a href=\"https://www.moh.gov.my/images/04-penerbitan/garis-panduan-kkm/POLISI%20OPERASI%20KLINIK%20KESIHATAN%202024.pdf\" target=\"_blank\" rel=\"noopener\">moh.gov.my</a>, <a href=\"https://jknselangor.moh.gov.my/index.php/klinik-kesihatan-daerah-petaling\" target=\"_blank\" rel=\"noopener\">jknselangor.moh.gov.my</a> and <a href=\"https://www.google.com/maps/search/?api=1&query=Puchong%20Batu%2014%20Health%20Clinic\" target=\"_blank\" rel=\"noopener\">its Google Maps listing</a> in November and December 2026. If something has changed, <a href=\"/contact/\">let us know</a>.</p>",
   "areaServed": [
    "Puchong"
-  ]
+  ],
+  "gettingThere": "In Taman Puchong Utama, off Jalan Puchong at Batu 14. The nearest LRT station, Puchong Perdana, is about 2 km away. The clinic’s Google listing shows wheelchair-accessible parking and an accessible entrance."
  },
  {
   "slug": "klinik-kesihatan-batu-13-puchong",
@@ -10406,11 +10407,11 @@ export const RESEARCHED_2026_11 = [
   "areaLabel": "Puchong",
   "locality": "Puchong",
   "state": "Selangor",
-  "street": "Batu 13, Jalan Klang Lama",
+  "street": "72, Lorong Masjid, Kampung Kenangan, Batu 13",
   "postcode": "47100",
   "phone": "03-8062 3984",
   "phoneIntl": "+60380623984",
-  "checked": "2026-11-22",
+  "checked": "2026-12-10",
   "geo": [
    3.020944,
    101.592607
@@ -10469,7 +10470,7 @@ export const RESEARCHED_2026_11 = [
    ],
    "6": []
   },
-  "hoursNote": "Standard Klinik Kesihatan hours for this state under the Ministry of Health’s Polisi Operasi Klinik Kesihatan 2024, checked 22 November 2026. Only emergencies are seen during the lunch break, and registration closes 30 minutes before closing. Please call ahead, especially on public holidays.",
+  "hoursNote": "Standard Klinik Kesihatan hours for Selangor under the Ministry of Health’s Polisi Operasi Klinik Kesihatan 2024, in line with the 8am to 5pm weekday hours on the clinic’s Google listing. Only emergencies are seen during the lunch break, and registration closes 30 minutes before closing. Checked 10 December 2026. Please call ahead, especially on public holidays.",
   "serviceKeys": [
    "gp",
    "chronic",
@@ -10481,7 +10482,7 @@ export const RESEARCHED_2026_11 = [
   ],
   "services": [
    {
-    "name": "General outpatient"
+    "name": "General outpatient (walk-in)"
    },
    {
     "name": "Maternal and child health (antenatal, postnatal, child immunisation and development)"
@@ -10509,11 +10510,12 @@ export const RESEARCHED_2026_11 = [
    "Government clinic"
   ],
   "cardSpec": "Government clinic",
-  "intro": "A Ministry of Health government clinic in Puchong, open on weekdays. Malaysians pay RM1 to see a doctor.",
-  "about": "<h2 id=\"about\">About this clinic</h2><p>Klinik Kesihatan Batu 13 Puchong is a government health clinic run by the Ministry of Health (KKM). See our <a href=\"/articles/klinik-kesihatan-malaysia/\">Klinik Kesihatan guide</a> for fees, services and what to bring.</p><p style=\"font-size:14px;color:var(--muted)\">Listing details checked against <a href=\"https://www.moh.gov.my/images/04-penerbitan/garis-panduan-kkm/POLISI%20OPERASI%20KLINIK%20KESIHATAN%202024.pdf\" target=\"_blank\" rel=\"noopener\">moh.gov.my</a>, <a href=\"https://jknselangor.moh.gov.my/index.php/klinik-kesihatan-daerah-petaling\" target=\"_blank\" rel=\"noopener\">jknselangor.moh.gov.my</a> in November 2026. If something has changed, <a href=\"/contact/\">let us know</a>.</p>",
+  "intro": "A Ministry of Health clinic in Kampung Kenangan at Batu 13 Puchong, open on weekdays. Malaysians pay RM1 to see a doctor.",
+  "about": "<h2 id=\"about\">About this clinic</h2><p>Klinik Kesihatan Batu 13 Puchong is a government health clinic run by the Ministry of Health (KKM) in Kampung Kenangan. Alongside walk-in outpatient care it runs maternal and child health, family planning, elderly and adolescent health, and Klinik Warga Sihat screening for diabetes, blood pressure and cholesterol.</p><p>Most Google reviews of this clinic are about antenatal check-ups, opening the pink antenatal record book, and baby immunisations. <a href=\"/clinics/klinik-kesihatan-puchong/\">Klinik Kesihatan Puchong</a> in Taman Puchong Utama, about 4 km away, is the other government clinic we list in Puchong.</p><p>Our <a href=\"/articles/klinik-kesihatan-malaysia/\">Klinik Kesihatan guide</a> explains fees, what to bring and how appointments work, and our <a href=\"/articles/baby-vaccination-schedule-malaysia/\">baby vaccination guide</a> lists which jabs are due at each visit.</p><p style=\"font-size:14px;color:var(--muted)\">Listing details checked against <a href=\"https://www.moh.gov.my/images/04-penerbitan/garis-panduan-kkm/POLISI%20OPERASI%20KLINIK%20KESIHATAN%202024.pdf\" target=\"_blank\" rel=\"noopener\">moh.gov.my</a>, <a href=\"https://jknselangor.moh.gov.my/index.php/klinik-kesihatan-daerah-petaling\" target=\"_blank\" rel=\"noopener\">jknselangor.moh.gov.my</a> and <a href=\"https://www.google.com/maps/search/?api=1&query=Puchong%20Batu%2013%20Health%20Clinic\" target=\"_blank\" rel=\"noopener\">its Google Maps listing</a> in November and December 2026. If something has changed, <a href=\"/contact/\">let us know</a>.</p>",
   "areaServed": [
    "Puchong"
-  ]
+  ],
+  "gettingThere": "In Kampung Kenangan at Batu 13, Puchong. The nearest LRT station is Puchong Perdana, about 2 km away. The clinic’s Google listing shows wheelchair-accessible parking, entrance and toilet."
  },
  {
   "slug": "klinik-mediviron-puchong-jaya",
@@ -10527,7 +10529,7 @@ export const RESEARCHED_2026_11 = [
   "phone": "03-8070 0422",
   "phoneIntl": "+60380700422",
   "website": "https://mediviron.com.my/listings/klinik-mediviron-puchong-jaya/",
-  "checked": "2026-11-15",
+  "checked": "2026-12-10",
   "geo": [
    3.045639,
    101.62337
@@ -10576,7 +10578,7 @@ export const RESEARCHED_2026_11 = [
     ]
    ]
   },
-  "hoursNote": "Hours as published by mediviron.com.my, checked 15 November 2026. Please call ahead on public holidays.",
+  "hoursNote": "Hours as published by mediviron.com.my: 8.30am to 8.30pm every day, including Sundays and public holidays. The clinic’s Google listing shows the same. Checked 10 December 2026.",
   "serviceKeys": [
    "gp"
   ],
@@ -10591,18 +10593,19 @@ export const RESEARCHED_2026_11 = [
     "name": "Ultrasound"
    },
    {
-    "name": "Influenza test"
+    "name": "Influenza and COVID-19 tests"
    }
   ],
   "tags": [
    "Open 7 days"
   ],
   "cardSpec": "General practice",
-  "intro": "A general practice clinic in Puchong, open seven days a week.",
-  "about": "<h2 id=\"about\">About this clinic</h2><p>Klinik Mediviron Puchong Jaya is a private general practice clinic in Puchong.</p><p style=\"font-size:14px;color:var(--muted)\">Listing details checked against <a href=\"https://mediviron.com.my/listings/klinik-mediviron-puchong-jaya/\" target=\"_blank\" rel=\"noopener\">mediviron.com.my</a> in November 2026. If something has changed, <a href=\"/contact/\">let us know</a>.</p>",
+  "intro": "A private GP clinic in Bandar Puchong Jaya, a short walk from IOI Puchong Jaya LRT station, open 8.30am to 8.30pm every day, public holidays included.",
+  "about": "<h2 id=\"about\">About this clinic</h2><p>Klinik Mediviron Puchong Jaya is a private general practice clinic, part of the Mediviron group, which has run GP clinics in Malaysia since 1984. Besides GP consultations it has ECG and ultrasound on site, and it does influenza and COVID-19 tests. It keeps the same hours every day of the week, public holidays included.</p><p>The <a href=\"/clinics/klinik-mediviron-puchong-avenue/\">Puchong Avenue</a> branch also has ultrasound. For X-ray or a FOMEMA exam, the <a href=\"/clinics/klinik-mediviron-pusat-bandar-puchong/\">Pusat Bandar Puchong</a> branch has both. Its Google listing shows card and contactless payment.</p><p style=\"font-size:14px;color:var(--muted)\">Listing details checked against <a href=\"https://mediviron.com.my/listings/klinik-mediviron-puchong-jaya/\" target=\"_blank\" rel=\"noopener\">mediviron.com.my</a> and <a href=\"https://www.google.com/maps/search/?api=1&query=Klinik%20Mediviron%20Puchong%20Jaya\" target=\"_blank\" rel=\"noopener\">its Google Maps listing</a> in December 2026. If something has changed, <a href=\"/contact/\">let us know</a>.</p>",
   "areaServed": [
    "Puchong"
-  ]
+  ],
+  "gettingThere": "On Jalan Kenari 19A in Bandar Puchong Jaya, about 400 m from IOI Puchong Jaya LRT station."
  },
  {
   "slug": "klinik-mediviron-pusat-bandar-puchong",
@@ -10611,12 +10614,12 @@ export const RESEARCHED_2026_11 = [
   "areaLabel": "Puchong",
   "locality": "Puchong",
   "state": "Selangor",
-  "street": "No. 9, Jalan Bandar 10, Pusat Bandar Puchong",
+  "street": "G-9, Jalan Bandar 10, Pusat Bandar Puchong",
   "postcode": "47100",
-  "phone": "03-5889 9513",
-  "phoneIntl": "+60358899513",
-  "website": "https://mediviron.com.my/listings/klinik-mediviron-pusat-bandar-puchong/",
-  "checked": "2026-11-15",
+  "phone": "011-1218 9538",
+  "phoneIntl": "+601112189538",
+  "website": "https://mediviron-pusatbandarpuchong.com/",
+  "checked": "2026-12-10",
   "geo": [
    3.033625,
    101.614086
@@ -10665,10 +10668,11 @@ export const RESEARCHED_2026_11 = [
     ]
    ]
   },
-  "hoursNote": "Hours as published by mediviron.com.my, checked 15 November 2026. Please call ahead on public holidays.",
+  "hoursNote": "Hours as published by mediviron.com.my and the clinic’s own website: 8.30am to 8pm every day, including Sundays and public holidays. Checked 10 December 2026.",
   "serviceKeys": [
    "gp",
    "screening",
+   "vaccination",
    "occupational"
   ],
   "services": [
@@ -10691,7 +10695,13 @@ export const RESEARCHED_2026_11 = [
     "name": "DOSH-registered occupational health"
    },
    {
-    "name": "Influenza test"
+    "name": "Health screening packages"
+   },
+   {
+    "name": "Vaccinations (including HPV, influenza and typhoid)"
+   },
+   {
+    "name": "Online consultation"
    }
   ],
   "tags": [
@@ -10699,13 +10709,20 @@ export const RESEARCHED_2026_11 = [
   ],
   "cardSpec": "General practice",
   "panels": [
-   "FOMEMA"
+   "AIA",
+   "MiCare",
+   "FOMEMA",
+   "PMCare",
+   "Mediclinic",
+   "Red Alert",
+   "Health Connect"
   ],
-  "intro": "A general practice clinic in Puchong, open seven days a week.",
-  "about": "<h2 id=\"about\">About this clinic</h2><p>Klinik Mediviron Pusat Bandar Puchong is a private general practice clinic in Puchong.</p><h2 id=\"panels\">Panels</h2><p>The clinic is listed on these panels: <strong>FOMEMA</strong>. Panel arrangements change, so check with the clinic before your visit.</p><p style=\"font-size:14px;color:var(--muted)\">Listing details checked against <a href=\"https://mediviron.com.my/listings/klinik-mediviron-pusat-bandar-puchong/\" target=\"_blank\" rel=\"noopener\">mediviron.com.my</a> in November 2026. If something has changed, <a href=\"/contact/\">let us know</a>.</p>",
+  "intro": "A private GP clinic a few minutes’ walk from Pusat Bandar Puchong LRT station, with X-ray on site and FOMEMA medical exams. Open 8.30am to 8pm every day, public holidays included.",
+  "about": "<h2 id=\"about\">About this clinic</h2><p>Klinik Mediviron Pusat Bandar Puchong opened in 2018 and is part of the Mediviron group, which has run GP clinics in Malaysia since 1984. It has X-ray, ECG and a full blood count machine on site, does FOMEMA exams for foreign workers, and is registered with DOSH for occupational health. It also sells health screening packages and vaccinations, and offers online consultations through its website.</p><p>The clinic shares its owner with <a href=\"/clinics/klinik-mediviron-puchong-avenue/\">Klinik Mediviron Puchong Avenue</a>, and both list the same insurance panels. Its landline is 03-5889 9513.</p><h2 id=\"panels\">Panels</h2><p>The clinic lists these panels: <strong>AIA, MiCare, FOMEMA, PMCare, Mediclinic, Red Alert, Health Connect</strong>. Panel arrangements change, so check with the clinic before your visit.</p><p style=\"font-size:14px;color:var(--muted)\">Listing details checked against <a href=\"https://mediviron.com.my/listings/klinik-mediviron-pusat-bandar-puchong/\" target=\"_blank\" rel=\"noopener\">mediviron.com.my</a>, <a href=\"https://mediviron-pusatbandarpuchong.com/\" target=\"_blank\" rel=\"noopener\">the clinic’s website</a> and <a href=\"https://www.google.com/maps/search/?api=1&query=Klinik%20Mediviron%20Pusat%20Bandar%20Puchong\" target=\"_blank\" rel=\"noopener\">its Google Maps listing</a> in December 2026. If something has changed, <a href=\"/contact/\">let us know</a>.</p>",
   "areaServed": [
    "Puchong"
-  ]
+  ],
+  "gettingThere": "On Jalan Bandar 10 in Pusat Bandar Puchong, about 250 m from Pusat Bandar Puchong LRT station. The clinic’s Google listing shows a wheelchair-accessible entrance and toilet."
  },
  {
   "slug": "klinik-mediviron-puchong-avenue",
@@ -10716,10 +10733,10 @@ export const RESEARCHED_2026_11 = [
   "state": "Selangor",
   "street": "No. G-6, Prima Avenue 3, Jalan Cenuk 1, Puchong Jaya",
   "postcode": "47170",
-  "phone": "03-8082 4545",
-  "phoneIntl": "+60380824545",
-  "website": "https://mediviron.com.my/listings/klinik-mediviron-puchong-avenue/",
-  "checked": "2026-11-15",
+  "phone": "011-3143 9425",
+  "phoneIntl": "+601131439425",
+  "website": "https://mediviron-puchongavenue.com/",
+  "checked": "2026-12-10",
   "geo": [
    3.05666,
    101.629096
@@ -10768,9 +10785,12 @@ export const RESEARCHED_2026_11 = [
     ]
    ]
   },
-  "hoursNote": "Hours as published by mediviron.com.my, checked 15 November 2026. Please call ahead on public holidays.",
+  "hoursNote": "Hours as published by mediviron.com.my and the clinic’s own website: 8.30am to 9pm every day. Checked 10 December 2026. Please call ahead on public holidays.",
   "serviceKeys": [
    "gp",
+   "screening",
+   "vaccination",
+   "womens",
    "occupational"
   ],
   "services": [
@@ -10790,7 +10810,13 @@ export const RESEARCHED_2026_11 = [
     "name": "DOSH-registered occupational health"
    },
    {
-    "name": "Influenza test"
+    "name": "Health screening packages, including women’s screening with a Pap smear"
+   },
+   {
+    "name": "Vaccinations (including HPV, influenza and typhoid)"
+   },
+   {
+    "name": "Online consultation"
    }
   ],
   "tags": [
@@ -10798,11 +10824,20 @@ export const RESEARCHED_2026_11 = [
    "Open late"
   ],
   "cardSpec": "General practice",
-  "intro": "A general practice clinic in Puchong, open seven days a week.",
-  "about": "<h2 id=\"about\">About this clinic</h2><p>Klinik Mediviron Puchong Avenue is a private general practice clinic in Puchong.</p><p style=\"font-size:14px;color:var(--muted)\">Listing details checked against <a href=\"https://mediviron.com.my/listings/klinik-mediviron-puchong-avenue/\" target=\"_blank\" rel=\"noopener\">mediviron.com.my</a> in November 2026. If something has changed, <a href=\"/contact/\">let us know</a>.</p>",
+  "intro": "A private GP clinic in Puchong Jaya open 8.30am to 9pm every day, with ultrasound, health screening packages and vaccinations.",
+  "about": "<h2 id=\"about\">About this clinic</h2><p>Klinik Mediviron Puchong Avenue opened in 2013 and is part of the Mediviron group, which has run GP clinics in Malaysia since 1984. Besides GP consultations it has ECG, ultrasound and a full blood count machine, and it is registered with DOSH for occupational health. Its website sells health screening packages, including women’s packages with a Pap smear and pelvic and breast ultrasound, along with vaccinations and online consultations.</p><p>It is open until 9pm every day. It shares its owner and panels with <a href=\"/clinics/klinik-mediviron-pusat-bandar-puchong/\">Klinik Mediviron Pusat Bandar Puchong</a>, which also has X-ray and does FOMEMA exams. Its landline is 03-8082 4545.</p><h2 id=\"panels\">Panels</h2><p>The clinic lists these panels: <strong>AIA, MiCare, PMCare, Mediclinic, Red Alert, Health Connect</strong>. Panel arrangements change, so check with the clinic before your visit.</p><p style=\"font-size:14px;color:var(--muted)\">Listing details checked against <a href=\"https://mediviron.com.my/listings/klinik-mediviron-puchong-avenue/\" target=\"_blank\" rel=\"noopener\">mediviron.com.my</a>, <a href=\"https://mediviron-puchongavenue.com/\" target=\"_blank\" rel=\"noopener\">the clinic’s website</a> and <a href=\"https://www.google.com/maps/search/?api=1&query=Klinik%20Mediviron%20Puchong%20Avenue\" target=\"_blank\" rel=\"noopener\">its Google Maps listing</a> in December 2026. If something has changed, <a href=\"/contact/\">let us know</a>.</p>",
   "areaServed": [
    "Puchong"
-  ]
+  ],
+  "panels": [
+   "AIA",
+   "MiCare",
+   "PMCare",
+   "Mediclinic",
+   "Red Alert",
+   "Health Connect"
+  ],
+  "gettingThere": "In Prima Avenue 3 on Jalan Cenuk 1, Puchong Jaya. The nearest LRT stations, IOI Puchong Jaya and Kinrara BK5, are about 1.5 to 2 km away. The clinic’s Google listing shows a wheelchair-accessible entrance and toilet."
  },
  {
   "slug": "klinik-mediviron-puchong-16-sierra",
@@ -10816,7 +10851,7 @@ export const RESEARCHED_2026_11 = [
   "phone": "03-8953 8850",
   "phoneIntl": "+60389538850",
   "website": "https://mediviron.com.my/listings/klinik-mediviron-puchong-16-sierra/",
-  "checked": "2026-11-15",
+  "checked": "2026-12-10",
   "geo": [
    2.973389,
    101.656979
@@ -10865,7 +10900,7 @@ export const RESEARCHED_2026_11 = [
     ]
    ]
   },
-  "hoursNote": "Hours as published by mediviron.com.my, checked 15 November 2026. Please call ahead on public holidays.",
+  "hoursNote": "Hours as published by mediviron.com.my: 8am to 9pm on weekdays, and 9am to 1pm on Saturdays, Sundays and public holidays. The clinic’s Google listing also shows a lunch break from 1pm to 2pm on weekdays, so call ahead around lunchtime. Checked 10 December 2026.",
   "serviceKeys": [
    "gp"
   ],
@@ -10880,7 +10915,7 @@ export const RESEARCHED_2026_11 = [
     "name": "Full blood count"
    },
    {
-    "name": "Influenza test"
+    "name": "Influenza and COVID-19 tests"
    }
   ],
   "tags": [
@@ -10888,11 +10923,12 @@ export const RESEARCHED_2026_11 = [
    "Open late"
   ],
   "cardSpec": "General practice",
-  "intro": "A general practice clinic in Puchong, open seven days a week.",
-  "about": "<h2 id=\"about\">About this clinic</h2><p>Klinik Mediviron Puchong 16 Sierra is a private general practice clinic in Puchong.</p><p style=\"font-size:14px;color:var(--muted)\">Listing details checked against <a href=\"https://mediviron.com.my/listings/klinik-mediviron-puchong-16-sierra/\" target=\"_blank\" rel=\"noopener\">mediviron.com.my</a> in November 2026. If something has changed, <a href=\"/contact/\">let us know</a>.</p>",
+  "intro": "A private GP clinic in Bandar 16 Sierra, about 1 km from 16 Sierra MRT station, open until 9pm on weekdays and on weekend and public holiday mornings.",
+  "about": "<h2 id=\"about\">About this clinic</h2><p>Klinik Mediviron Puchong 16 Sierra is a private general practice clinic in Bandar 16 Sierra, part of the Mediviron group, which has run GP clinics in Malaysia since 1984. It does GP consultations, ECG, full blood counts, and influenza and COVID-19 tests. It opens on Saturday, Sunday and public holiday mornings, which helps when the government clinics in Puchong are closed.</p><p>This branch has no X-ray or ultrasound. For X-ray, the <a href=\"/clinics/klinik-mediviron-pusat-bandar-puchong/\">Pusat Bandar Puchong</a> branch has it on site; for ultrasound, try <a href=\"/clinics/klinik-mediviron-puchong-jaya/\">Puchong Jaya</a> or <a href=\"/clinics/klinik-mediviron-puchong-avenue/\">Puchong Avenue</a>.</p><p style=\"font-size:14px;color:var(--muted)\">Listing details checked against <a href=\"https://mediviron.com.my/listings/klinik-mediviron-puchong-16-sierra/\" target=\"_blank\" rel=\"noopener\">mediviron.com.my</a> and <a href=\"https://www.google.com/maps/search/?api=1&query=Klinik%20Mediviron%2016%20Sierra\" target=\"_blank\" rel=\"noopener\">its Google Maps listing</a> in December 2026. If something has changed, <a href=\"/contact/\">let us know</a>.</p>",
   "areaServed": [
    "Puchong"
-  ]
+  ],
+  "gettingThere": "In Sierra Zentro 1 on Jalan Sierra 10/1, Bandar 16 Sierra, about 1 km from 16 Sierra MRT station on the Putrajaya line. The clinic’s Google listing shows wheelchair-accessible parking, entrance and toilet."
  },
  {
   "slug": "klinik-mediviron-meranti-jaya-puchong",

@@ -126,9 +126,9 @@ const THIN_CLINICS = new Set([
   'klinik-mediviron-taman-putra-kajang', 'klinik-mediviron-sungai-long-kajang', 'klinik-kesihatan-ayer-molek-melaka',
   'klinik-kesihatan-bukit-rambai-melaka', 'klinik-kesihatan-cheng-melaka', 'klinik-kesihatan-klebang-besar-melaka',
   'klinik-kesihatan-jalan-gereja-melaka', 'klinik-kesihatan-tengkera-melaka', 'klinik-kesihatan-batu-berendam-melaka',
-  'klinik-medic-360-ss2-petaling-jaya', 'klinik-kesihatan-puchong', 'klinik-kesihatan-batu-13-puchong',
-  'klinik-mediviron-puchong-jaya', 'klinik-mediviron-pusat-bandar-puchong', 'klinik-mediviron-puchong-avenue',
-  'klinik-mediviron-puchong-16-sierra', 'klinik-kesihatan-seremban-2', 'klinik-kesihatan-senawang-seremban',
+  'klinik-medic-360-ss2-petaling-jaya',  
+    
+   'klinik-kesihatan-seremban-2', 'klinik-kesihatan-senawang-seremban',
   'klinik-kesihatan-ampangan-seremban', 'klinik-kesihatan-sikamat-seremban', 'klinik-mediviron-shah-alam-seksyen-7',
   'klinik-mediviron-i-city-shah-alam', 'klinik-mediviron-bukit-jelutong', 'klinik-mediviron-eco-ardence-shah-alam',
   'klinik-mediviron-kota-kemuning-shah-alam', 'klinik-mediviron-harmoni-square-elmina-shah-alam',
