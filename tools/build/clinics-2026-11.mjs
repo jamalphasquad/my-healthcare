@@ -5291,7 +5291,7 @@ export const RESEARCHED_2026_11 = [
   "postcode": "43000",
   "phone": "03-8733 6775",
   "phoneIntl": "+60387336775",
-  "checked": "2026-11-22",
+  "checked": "2026-12-14",
   "geo": [
    2.98587,
    101.771437
@@ -5350,24 +5350,45 @@ export const RESEARCHED_2026_11 = [
    ],
    "6": []
   },
-  "hoursNote": "Standard Klinik Kesihatan hours for this state under the Ministry of Health’s Polisi Operasi Klinik Kesihatan 2024, checked 22 November 2026. Only emergencies are seen during the lunch break, and registration closes 30 minutes before closing. Please call ahead, especially on public holidays.",
+  "hoursNote": "Standard Klinik Kesihatan hours for Selangor under the Ministry of Health’s Polisi Operasi Klinik Kesihatan 2024. The clinic’s Google listing shows the same hours. Only emergencies are seen during the lunch break, and registration closes 30 minutes before closing. Checked 14 December 2026. Please call ahead, especially on public holidays.",
   "serviceKeys": [
-   "gp"
+   "gp",
+   "chronic",
+   "children",
+   "womens",
+   "screening",
+   "vaccination"
   ],
   "services": [
    {
-    "name": "General practice"
+    "name": "General outpatient"
+   },
+   {
+    "name": "Maternal and child health (antenatal, postnatal, child growth checks and vaccination)"
+   },
+   {
+    "name": "Long-term conditions and health screening"
+   },
+   {
+    "name": "Emergency treatment during clinic hours"
+   },
+   {
+    "name": "Pharmacy and basic laboratory tests"
+   },
+   {
+    "name": "Nutrition advice and physiotherapy"
    }
   ],
   "tags": [
    "Government clinic"
   ],
   "cardSpec": "Government clinic",
-  "intro": "A Ministry of Health government clinic in Kajang, open on weekdays. Malaysians pay RM1 to see a doctor.",
-  "about": "<h2 id=\"about\">About this clinic</h2><p>Klinik Kesihatan Sungai Chua is a government health clinic run by the Ministry of Health (KKM). See our <a href=\"/articles/klinik-kesihatan-malaysia/\">Klinik Kesihatan guide</a> for fees, services and what to bring.</p><p style=\"font-size:14px;color:var(--muted)\">Listing details checked against <a href=\"https://www.moh.gov.my/images/04-penerbitan/garis-panduan-kkm/POLISI%20OPERASI%20KLINIK%20KESIHATAN%202024.pdf\" target=\"_blank\" rel=\"noopener\">moh.gov.my</a>, <a href=\"https://jknselangor.moh.gov.my/index.php/klinik-kesihatan-daerah-hulu-langat\" target=\"_blank\" rel=\"noopener\">jknselangor.moh.gov.my</a> in November 2026. If something has changed, <a href=\"/contact/\">let us know</a>.</p>",
+  "intro": "A Ministry of Health clinic beside the Sungai Chua industrial area in Kajang, open on weekdays. Malaysians pay RM1 to see a doctor.",
+  "about": "<h2 id=\"about\">About this clinic</h2><p>Klinik Kesihatan Sungai Chua is a government health clinic run by the Ministry of Health (KKM). Under the Ministry’s operating policy, every Klinik Kesihatan provides outpatient care, mother and child care, emergency treatment during clinic hours, a pharmacy, basic laboratory tests, nutrition advice and physiotherapy.</p><p>Google reviewers here also mention a dentist, HIV testing and blood tests. Call first to check which days those run.</p><p>The clinic closes at 5pm and at weekends. <a href=\"/clinics/klinik-kesihatan-kajang/\">Klinik Kesihatan Kajang</a> sees outpatients until 9pm on weekdays and on Saturday mornings. Closer by, the private <a href=\"/clinics/klinik-mediviron-taman-putra-kajang/\">Klinik Mediviron Taman Putra Kajang</a> is under 1 km away and opens until 10pm every day.</p><p>Our <a href=\"/articles/klinik-kesihatan-malaysia/\">Klinik Kesihatan guide</a> explains fees, what to bring and how appointments work.</p><p style=\"font-size:14px;color:var(--muted)\">Listing details checked against <a href=\"https://www.moh.gov.my/images/04-penerbitan/garis-panduan-kkm/POLISI%20OPERASI%20KLINIK%20KESIHATAN%202024.pdf\" target=\"_blank\" rel=\"noopener\">moh.gov.my</a>, <a href=\"https://jknselangor.moh.gov.my/index.php/klinik-kesihatan-daerah-hulu-langat\" target=\"_blank\" rel=\"noopener\">jknselangor.moh.gov.my</a> and <a href=\"https://www.google.com/maps/search/?api=1&query=Sungai%20Chua%20Health%20Clinic%20Kajang\" target=\"_blank\" rel=\"noopener\">its Google Maps listing</a> in November and December 2026. If something has changed, <a href=\"/contact/\">let us know</a>.</p>",
   "areaServed": [
    "Kajang"
-  ]
+  ],
+  "gettingThere": "On the Sungai Ramal Luar side of the Sungai Chua industrial area. The nearest MRT station, Stadium Kajang, is about 1.9 km away in a straight line. The clinic’s Google listing shows wheelchair-accessible parking, entrance and toilet."
  },
  {
   "slug": "klinik-kesihatan-sungai-sekamat-kajang",
@@ -5377,10 +5398,10 @@ export const RESEARCHED_2026_11 = [
   "locality": "Kajang",
   "state": "Selangor",
   "street": "Batu 12, Jalan Cheras, Kampung Sungai Sekamat",
-  "postcode": "43000",
+  "postcode": "43200",
   "phone": "03-8733 6312",
   "phoneIntl": "+60387336312",
-  "checked": "2026-11-22",
+  "checked": "2026-12-14",
   "geo": [
    3.023132,
    101.775748
@@ -5439,24 +5460,45 @@ export const RESEARCHED_2026_11 = [
    ],
    "6": []
   },
-  "hoursNote": "Standard Klinik Kesihatan hours for this state under the Ministry of Health’s Polisi Operasi Klinik Kesihatan 2024, checked 22 November 2026. Only emergencies are seen during the lunch break, and registration closes 30 minutes before closing. Please call ahead, especially on public holidays.",
+  "hoursNote": "Standard Klinik Kesihatan hours for Selangor under the Ministry of Health’s Polisi Operasi Klinik Kesihatan 2024. The clinic’s Google listing shows the same hours. Only emergencies are seen during the lunch break, and registration closes 30 minutes before closing. Checked 14 December 2026. Please call ahead, especially on public holidays.",
   "serviceKeys": [
-   "gp"
+   "gp",
+   "chronic",
+   "children",
+   "womens",
+   "screening",
+   "vaccination"
   ],
   "services": [
    {
-    "name": "General practice"
+    "name": "General outpatient"
+   },
+   {
+    "name": "Maternal and child health (antenatal, postnatal, child growth checks and vaccination)"
+   },
+   {
+    "name": "Long-term conditions and health screening"
+   },
+   {
+    "name": "Emergency treatment during clinic hours"
+   },
+   {
+    "name": "Pharmacy and basic laboratory tests"
+   },
+   {
+    "name": "Nutrition advice and physiotherapy"
    }
   ],
   "tags": [
    "Government clinic"
   ],
   "cardSpec": "Government clinic",
-  "intro": "A Ministry of Health government clinic in Kajang, open on weekdays. Malaysians pay RM1 to see a doctor.",
-  "about": "<h2 id=\"about\">About this clinic</h2><p>Klinik Kesihatan Sungai Sekamat is a government health clinic run by the Ministry of Health (KKM). See our <a href=\"/articles/klinik-kesihatan-malaysia/\">Klinik Kesihatan guide</a> for fees, services and what to bring.</p><p style=\"font-size:14px;color:var(--muted)\">Listing details checked against <a href=\"https://www.moh.gov.my/images/04-penerbitan/garis-panduan-kkm/POLISI%20OPERASI%20KLINIK%20KESIHATAN%202024.pdf\" target=\"_blank\" rel=\"noopener\">moh.gov.my</a>, <a href=\"https://jknselangor.moh.gov.my/index.php/klinik-kesihatan-daerah-hulu-langat\" target=\"_blank\" rel=\"noopener\">jknselangor.moh.gov.my</a> in November 2026. If something has changed, <a href=\"/contact/\">let us know</a>.</p>",
+  "intro": "A Ministry of Health clinic in Kampung Sungai Sekamat, near Bukit Dukung MRT station, open on weekdays. Malaysians pay RM1 to see a doctor.",
+  "about": "<h2 id=\"about\">About this clinic</h2><p>Klinik Kesihatan Sungai Sekamat is a government health clinic run by the Ministry of Health (KKM) on the Cheras side of Kajang. Of the government clinics we list in Kajang, it is the nearest to an MRT station.</p><p>Many of its Google reviews are about pregnancy care and the pink antenatal record book. Like every Klinik Kesihatan, it also provides outpatient care, child health checks and vaccination, a pharmacy and basic laboratory tests.</p><p>It closes at 5pm and at weekends. <a href=\"/clinics/klinik-kesihatan-kajang/\">Klinik Kesihatan Kajang</a> sees outpatients until 9pm on weekdays and on Saturday mornings. The private <a href=\"/clinics/klinik-mediviron-sungai-long-kajang/\">Klinik Mediviron Sungai Long</a>, about 2.7 km away, opens until 10pm every day.</p><p>Our <a href=\"/articles/klinik-kesihatan-malaysia/\">Klinik Kesihatan guide</a> explains fees, what to bring and how appointments work. Our <a href=\"/articles/baby-vaccination-schedule-malaysia/\">baby vaccination guide</a> lists which jabs are due at each visit.</p><p style=\"font-size:14px;color:var(--muted)\">Listing details checked against <a href=\"https://www.moh.gov.my/images/04-penerbitan/garis-panduan-kkm/POLISI%20OPERASI%20KLINIK%20KESIHATAN%202024.pdf\" target=\"_blank\" rel=\"noopener\">moh.gov.my</a>, <a href=\"https://jknselangor.moh.gov.my/index.php/klinik-kesihatan-daerah-hulu-langat\" target=\"_blank\" rel=\"noopener\">jknselangor.moh.gov.my</a> and <a href=\"https://www.google.com/maps/search/?api=1&query=Sungai%20Sekamat%20Health%20Clinic%20Kajang\" target=\"_blank\" rel=\"noopener\">its Google Maps listing</a> in November and December 2026. If something has changed, <a href=\"/contact/\">let us know</a>.</p>",
   "areaServed": [
    "Kajang"
-  ]
+  ],
+  "gettingThere": "On Jalan Cheras at Batu 12, in Kampung Sungai Sekamat, about 650 m in a straight line from Bukit Dukung MRT station. The clinic’s Google listing shows a wheelchair-accessible entrance and toilet."
  },
  {
   "slug": "klinik-kesihatan-bandar-seri-putra-kajang",
@@ -5465,11 +5507,11 @@ export const RESEARCHED_2026_11 = [
   "areaLabel": "Kajang",
   "locality": "Kajang",
   "state": "Selangor",
-  "street": "Jalan Seri Putra, Bandar Seri Putra",
+  "street": "Jalan Seri Putra 1/9, Bandar Seri Putra",
   "postcode": "43000",
   "phone": "03-8925 8518",
   "phoneIntl": "+60389258518",
-  "checked": "2026-11-22",
+  "checked": "2026-12-14",
   "hours": {
    "0": [],
    "1": [
@@ -5524,28 +5566,49 @@ export const RESEARCHED_2026_11 = [
    ],
    "6": []
   },
-  "hoursNote": "Standard Klinik Kesihatan hours for this state under the Ministry of Health’s Polisi Operasi Klinik Kesihatan 2024, checked 22 November 2026. Only emergencies are seen during the lunch break, and registration closes 30 minutes before closing. Please call ahead, especially on public holidays.",
+  "hoursNote": "Standard Klinik Kesihatan hours for Selangor under the Ministry of Health’s Polisi Operasi Klinik Kesihatan 2024. The clinic’s Google listing shows 8am to 5pm on weekdays, without the lunch break. Only emergencies are seen during the lunch break, and registration closes 30 minutes before closing. Checked 14 December 2026. Please call ahead, especially on public holidays.",
   "serviceKeys": [
-   "gp"
+   "gp",
+   "chronic",
+   "children",
+   "womens",
+   "screening",
+   "vaccination"
   ],
   "services": [
    {
-    "name": "General practice"
+    "name": "General outpatient"
+   },
+   {
+    "name": "Maternal and child health (antenatal, postnatal, child growth checks and vaccination)"
+   },
+   {
+    "name": "Long-term conditions and health screening"
+   },
+   {
+    "name": "Emergency treatment during clinic hours"
+   },
+   {
+    "name": "Pharmacy and basic laboratory tests"
+   },
+   {
+    "name": "Nutrition advice and physiotherapy"
    }
   ],
   "tags": [
    "Government clinic"
   ],
   "cardSpec": "Government clinic",
-  "intro": "A Ministry of Health government clinic in Kajang, open on weekdays. Malaysians pay RM1 to see a doctor.",
-  "about": "<h2 id=\"about\">About this clinic</h2><p>Klinik Kesihatan Bandar Seri Putra is a government health clinic run by the Ministry of Health (KKM). See our <a href=\"/articles/klinik-kesihatan-malaysia/\">Klinik Kesihatan guide</a> for fees, services and what to bring.</p><p style=\"font-size:14px;color:var(--muted)\">Listing details checked against <a href=\"https://www.moh.gov.my/images/04-penerbitan/garis-panduan-kkm/POLISI%20OPERASI%20KLINIK%20KESIHATAN%202024.pdf\" target=\"_blank\" rel=\"noopener\">moh.gov.my</a>, <a href=\"https://jknselangor.moh.gov.my/index.php/klinik-kesihatan-daerah-hulu-langat\" target=\"_blank\" rel=\"noopener\">jknselangor.moh.gov.my</a> in November 2026. If something has changed, <a href=\"/contact/\">let us know</a>.</p>",
+  "intro": "A Ministry of Health clinic in Bandar Seri Putra, south of Kajang town near Bangi KTM station, open on weekdays. Malaysians pay RM1 to see a doctor.",
+  "about": "<h2 id=\"about\">About this clinic</h2><p>Klinik Kesihatan Bandar Seri Putra is a government health clinic run by the Ministry of Health (KKM). It is the government clinic we list for Bandar Seri Putra and neighbouring Bandar Bukit Mahkota, which both have Kajang addresses but are well outside the town.</p><p>Google reviewers mention pregnancy check-ups, blood tests, the pharmacy and dental treatment. Dental clinics are not part of every Klinik Kesihatan, so call to check before you go for a tooth problem.</p><p>When it is closed, <a href=\"/clinics/klinik-as-salam-24-jam-bandar-seri-putra-kajang/\">Klinik As-Salam Bandar Seri Putra</a> is a private clinic about 300 m away that lists 24-hour opening.</p><p>Our <a href=\"/articles/klinik-kesihatan-malaysia/\">Klinik Kesihatan guide</a> explains fees, what to bring and how appointments work.</p><p style=\"font-size:14px;color:var(--muted)\">Listing details checked against <a href=\"https://www.moh.gov.my/images/04-penerbitan/garis-panduan-kkm/POLISI%20OPERASI%20KLINIK%20KESIHATAN%202024.pdf\" target=\"_blank\" rel=\"noopener\">moh.gov.my</a>, <a href=\"https://jknselangor.moh.gov.my/index.php/klinik-kesihatan-daerah-hulu-langat\" target=\"_blank\" rel=\"noopener\">jknselangor.moh.gov.my</a> and <a href=\"https://www.google.com/maps/search/?api=1&query=Bandar%20Seri%20Putra%20Health%20Clinic\" target=\"_blank\" rel=\"noopener\">its Google Maps listing</a> in November and December 2026. If something has changed, <a href=\"/contact/\">let us know</a>.</p>",
   "areaServed": [
    "Kajang"
   ],
   "geo": [
-   2.891762,
-   101.773295
-  ]
+   2.8882083,
+   101.7925131
+  ],
+  "gettingThere": "On Jalan Seri Putra 1/9 in Bandar Seri Putra, about 10 km south of Kajang town. The nearest train station, Bangi on the KTM line, is about 1.9 km away in a straight line. The clinic’s Google listing shows wheelchair-accessible parking, entrance and toilet."
  },
  {
   "slug": "klinik-mediviron-jalan-bukit-mewah-kajang",
@@ -5556,10 +5619,10 @@ export const RESEARCHED_2026_11 = [
   "state": "Selangor",
   "street": "No 4 (GF), Jalan Bukit Mewah 9, Taman Bukit Mewah",
   "postcode": "43000",
-  "phone": "03-8738 7032",
-  "phoneIntl": "+60387387032",
+  "phone": "012-452 9945",
+  "phoneIntl": "+60124529945",
   "website": "https://mediviron.com.my/listings/klinik-mediviron-jln-bukit-mewah-kajang/",
-  "checked": "2026-11-15",
+  "checked": "2026-12-14",
   "geo": [
    2.990421,
    101.798446
@@ -5608,10 +5671,11 @@ export const RESEARCHED_2026_11 = [
     ]
    ]
   },
-  "hoursNote": "Hours as published by mediviron.com.my, checked 15 November 2026. Please call ahead on public holidays.",
+  "hoursNote": "mediviron.com.my gives 8am to 10pm every day, while the clinic’s own Google listing says it is open 24 hours. We show the hours both agree on. Call before a late-night visit. Checked 14 December 2026.",
   "serviceKeys": [
    "gp",
    "screening",
+   "vaccination",
    "occupational"
   ],
   "services": [
@@ -5625,10 +5689,22 @@ export const RESEARCHED_2026_11 = [
     "name": "Ultrasound"
    },
    {
-    "name": "Full blood count"
+    "name": "X-ray (office hours only)"
    },
    {
-    "name": "Influenza and COVID tests"
+    "name": "Blood and urine tests, including full blood count"
+   },
+   {
+    "name": "Dengue, influenza and COVID-19 tests"
+   },
+   {
+    "name": "Typhoid injection"
+   },
+   {
+    "name": "Wound dressing, ear syringing and nebuliser treatment"
+   },
+   {
+    "name": "Pre-employment and GDL/PSV licence medicals"
    },
    {
     "name": "FOMEMA medical examination"
@@ -5642,11 +5718,12 @@ export const RESEARCHED_2026_11 = [
   "panels": [
    "FOMEMA"
   ],
-  "intro": "A general practice clinic in Kajang, open seven days a week.",
-  "about": "<h2 id=\"about\">About this clinic</h2><p>Klinik Mediviron Jalan Bukit Mewah, Kajang is a private general practice clinic in Kajang.</p><h2 id=\"panels\">Panels</h2><p>The clinic is listed on these panels: <strong>FOMEMA</strong>. Panel arrangements change, so check with the clinic before your visit.</p><p style=\"font-size:14px;color:var(--muted)\">Listing details checked against <a href=\"https://mediviron.com.my/listings/klinik-mediviron-jln-bukit-mewah-kajang/\" target=\"_blank\" rel=\"noopener\">mediviron.com.my</a> in November 2026. If something has changed, <a href=\"/contact/\">let us know</a>.</p>",
+  "intro": "A private GP clinic in Taman Bukit Mewah, about 1 km from Kajang station, with driving licence (GDL/PSV) medicals and FOMEMA exams.",
+  "about": "<h2 id=\"about\">About this clinic</h2><p>Klinik Mediviron Jalan Bukit Mewah is a private general practice clinic, part of the Mediviron group, which was set up in 1984. It lists medicals for jobs, FOMEMA and GDL or PSV driving licences, and small treatments such as wound dressing, ear syringing and nebuliser treatment. X-ray is available during office hours only, so call first if you need one.</p><p>The clinic’s landline is 03-8738 7032. Its Google listing shows card and contactless payment.</p><h2 id=\"panels\">Panels</h2><p>The clinic lists this panel: <strong>FOMEMA</strong>. Panel arrangements change, so check with the clinic before your visit.</p><p style=\"font-size:14px;color:var(--muted)\">Listing details checked against <a href=\"https://mediviron.com.my/listings/klinik-mediviron-jln-bukit-mewah-kajang/\" target=\"_blank\" rel=\"noopener\">mediviron.com.my</a> and <a href=\"https://www.google.com/maps/search/?api=1&query=Klinik%20Mediviron%20Kajang%20Jalan%20Bukit%20Mewah\" target=\"_blank\" rel=\"noopener\">its Google Maps listing</a> in December 2026. If something has changed, <a href=\"/contact/\">let us know</a>.</p>",
   "areaServed": [
    "Kajang"
-  ]
+  ],
+  "gettingThere": "On Jalan Bukit Mewah 9 in Taman Bukit Mewah, about 1 km in a straight line from Kajang station (KTM and MRT). The clinic’s Google listing shows wheelchair-accessible parking, entrance and toilet."
  },
  {
   "slug": "klinik-mediviron-kajang-bandar-bukit-mahkota",
@@ -5756,56 +5833,51 @@ export const RESEARCHED_2026_11 = [
   "phone": "03-8740 3276",
   "phoneIntl": "+60387403276",
   "website": "https://mediviron.com.my/listings/klinik-mediviron-kajang-sentral/",
-  "checked": "2026-11-15",
+  "checked": "2026-12-14",
   "geo": [
    2.977316,
    101.794702
   ],
   "hours": {
-   "0": [
-    [
-     480,
-     1170
-    ]
-   ],
+   "0": [],
    "1": [
     [
-     480,
+     540,
      1170
     ]
    ],
    "2": [
     [
-     480,
+     540,
      1170
     ]
    ],
    "3": [
     [
-     480,
+     540,
      1170
     ]
    ],
    "4": [
     [
-     480,
+     540,
      1170
     ]
    ],
    "5": [
     [
-     480,
+     540,
      1170
     ]
    ],
    "6": [
     [
-     480,
-     1170
+     540,
+     930
     ]
    ]
   },
-  "hoursNote": "Hours as published by mediviron.com.my, checked 15 November 2026. Please call ahead on public holidays.",
+  "hoursNote": "These are the hours on the clinic’s own Google listing. mediviron.com.my gives longer hours, 8am to 7.30pm every day including Sunday. Call before an early morning, Saturday afternoon or Sunday visit. Checked 14 December 2026.",
   "serviceKeys": [
    "gp",
    "occupational"
@@ -5821,18 +5893,17 @@ export const RESEARCHED_2026_11 = [
     "name": "FOMEMA medical examination"
    }
   ],
-  "tags": [
-   "Open 7 days"
-  ],
+  "tags": [],
   "cardSpec": "General practice",
   "panels": [
    "FOMEMA"
   ],
-  "intro": "A general practice clinic in Kajang, open seven days a week.",
-  "about": "<h2 id=\"about\">About this clinic</h2><p>Klinik Mediviron Kajang Sentral is a private general practice clinic in Kajang.</p><h2 id=\"panels\">Panels</h2><p>The clinic is listed on these panels: <strong>FOMEMA</strong>. Panel arrangements change, so check with the clinic before your visit.</p><p style=\"font-size:14px;color:var(--muted)\">Listing details checked against <a href=\"https://mediviron.com.my/listings/klinik-mediviron-kajang-sentral/\" target=\"_blank\" rel=\"noopener\">mediviron.com.my</a> in November 2026. If something has changed, <a href=\"/contact/\">let us know</a>.</p>",
+  "intro": "A private GP clinic in Kompleks Sentral Point, Taman Kajang Sentral, under 1 km from Kajang station, with ECG and FOMEMA exams.",
+  "about": "<h2 id=\"about\">About this clinic</h2><p>Klinik Mediviron Kajang Sentral is a private general practice clinic, part of the Mediviron group, which was set up in 1984. It lists ECG and FOMEMA medical examinations besides GP consultations.</p><p>For ultrasound or an X-ray, the <a href=\"/clinics/klinik-mediviron-taman-putra-kajang/\">Taman Putra Kajang</a> branch, about 2.5 km away, lists both and opens until 10pm every day.</p><h2 id=\"panels\">Panels</h2><p>The clinic lists this panel: <strong>FOMEMA</strong>. Panel arrangements change, so check with the clinic before your visit.</p><p style=\"font-size:14px;color:var(--muted)\">Listing details checked against <a href=\"https://mediviron.com.my/listings/klinik-mediviron-kajang-sentral/\" target=\"_blank\" rel=\"noopener\">mediviron.com.my</a> and <a href=\"https://www.google.com/maps/search/?api=1&query=Klinik%20Mediviron%20Kompleks%20Sentral%20Point%20Kajang\" target=\"_blank\" rel=\"noopener\">its Google Maps listing</a> in December 2026. If something has changed, <a href=\"/contact/\">let us know</a>.</p>",
   "areaServed": [
    "Kajang"
-  ]
+  ],
+  "gettingThere": "Unit G-19 in Kompleks Sentral Point on Jalan TKS 1, about 750 m in a straight line from Kajang station (KTM and MRT). The clinic’s Google listing shows a wheelchair-accessible entrance."
  },
  {
   "slug": "klinik-mediviron-mutiara-heights-kajang",
@@ -5841,12 +5912,12 @@ export const RESEARCHED_2026_11 = [
   "areaLabel": "Kajang",
   "locality": "Kajang",
   "state": "Selangor",
-  "street": "No 13A-G, Jalan Mutiara 1, Mutiara Heights",
+  "street": "No 13A-G, Mutiara Avenue, Jalan Mutiara 1, Mutiara Heights",
   "postcode": "43000",
-  "phone": "03-8734 2597",
-  "phoneIntl": "+60387342597",
-  "website": "https://mediviron.com.my/listings/klinik-mediviron-mutiara-heights/",
-  "checked": "2026-11-15",
+  "phone": "019-384 9425",
+  "phoneIntl": "+60193849425",
+  "website": "https://mediviron-mutiaraheights.com/",
+  "checked": "2026-12-14",
   "geo": [
    3.011143,
    101.812028
@@ -5895,10 +5966,11 @@ export const RESEARCHED_2026_11 = [
     ]
    ]
   },
-  "hoursNote": "Hours as published by mediviron.com.my, checked 15 November 2026. Please call ahead on public holidays.",
+  "hoursNote": "Hours as published by mediviron.com.my, the clinic’s own website and its Google listing: 8.30am to 8pm every day. Checked 14 December 2026. Please call ahead on public holidays.",
   "serviceKeys": [
    "gp",
    "screening",
+   "vaccination",
    "occupational"
   ],
   "services": [
@@ -5912,10 +5984,19 @@ export const RESEARCHED_2026_11 = [
     "name": "Full blood count"
    },
    {
-    "name": "Influenza and COVID tests"
+    "name": "Influenza and COVID-19 tests"
    },
    {
     "name": "FOMEMA medical examination"
+   },
+   {
+    "name": "Health screening packages"
+   },
+   {
+    "name": "Vaccinations (including HPV, influenza and typhoid)"
+   },
+   {
+    "name": "Online consultation"
    }
   ],
   "tags": [
@@ -5923,13 +6004,20 @@ export const RESEARCHED_2026_11 = [
   ],
   "cardSpec": "General practice",
   "panels": [
-   "FOMEMA"
+   "AIA",
+   "MiCare",
+   "FOMEMA",
+   "PMCare",
+   "Mediclinic",
+   "Red Alert",
+   "Health Connect"
   ],
-  "intro": "A general practice clinic in Kajang, open seven days a week.",
-  "about": "<h2 id=\"about\">About this clinic</h2><p>Klinik Mediviron Mutiara Heights is a private general practice clinic in Kajang.</p><h2 id=\"panels\">Panels</h2><p>The clinic is listed on these panels: <strong>FOMEMA</strong>. Panel arrangements change, so check with the clinic before your visit.</p><p style=\"font-size:14px;color:var(--muted)\">Listing details checked against <a href=\"https://mediviron.com.my/listings/klinik-mediviron-mutiara-heights/\" target=\"_blank\" rel=\"noopener\">mediviron.com.my</a> in November 2026. If something has changed, <a href=\"/contact/\">let us know</a>.</p>",
+  "intro": "A private GP clinic in the Mutiara Heights housing area of Kajang, open 8.30am to 8pm every day, with health screening, vaccinations and FOMEMA exams.",
+  "about": "<h2 id=\"about\">About this clinic</h2><p>Klinik Mediviron Mutiara Heights is a private general practice clinic, part of the Mediviron group, which was set up in 1984. The clinic describes its surroundings as a newly developing residential area with few other clinics. It has ECG and a full blood count machine, and sells health screening packages, vaccinations and online consultations through its own website.</p><p>The clinic’s landline is 03-8734 2597. It has no X-ray or ultrasound on its service list. The <a href=\"/clinics/klinik-mediviron-taman-putra-kajang/\">Taman Putra Kajang</a> branch lists both.</p><h2 id=\"panels\">Panels</h2><p>The clinic lists these panels: <strong>AIA, MiCare, FOMEMA, PMCare, Mediclinic, Red Alert, Health Connect</strong>. Panel arrangements change, so check with the clinic before your visit.</p><p style=\"font-size:14px;color:var(--muted)\">Listing details checked against <a href=\"https://mediviron.com.my/listings/klinik-mediviron-mutiara-heights/\" target=\"_blank\" rel=\"noopener\">mediviron.com.my</a>, <a href=\"https://mediviron-mutiaraheights.com/\" target=\"_blank\" rel=\"noopener\">the clinic’s website</a> and <a href=\"https://www.google.com/maps/search/?api=1&query=Klinik%20Mediviron%20Mutiara%20Heights\" target=\"_blank\" rel=\"noopener\">its Google Maps listing</a> in December 2026. If something has changed, <a href=\"/contact/\">let us know</a>.</p>",
   "areaServed": [
    "Kajang"
-  ]
+  ],
+  "gettingThere": "On the ground floor of a shop lot in Mutiara Avenue, facing the main road, with parking outside. The nearest MRT station, Stadium Kajang, is about 3.4 km away in a straight line. The clinic’s Google listing shows wheelchair-accessible parking, entrance and toilet."
  },
  {
   "slug": "klinik-mediviron-taman-putra-kajang",
@@ -5943,7 +6031,7 @@ export const RESEARCHED_2026_11 = [
   "phone": "03-8740 4239",
   "phoneIntl": "+60387404239",
   "website": "https://mediviron.com.my/listings/klinik-mediviron-tmn-putra-kajang/",
-  "checked": "2026-11-15",
+  "checked": "2026-12-14",
   "geo": [
    2.978397,
    101.772637
@@ -5992,7 +6080,7 @@ export const RESEARCHED_2026_11 = [
     ]
    ]
   },
-  "hoursNote": "Hours as published by mediviron.com.my, checked 15 November 2026. Please call ahead on public holidays.",
+  "hoursNote": "Hours as published by mediviron.com.my: 8am to 10pm every day, including Sundays and public holidays. The clinic’s Google listing shows the same daily hours. Checked 14 December 2026.",
   "serviceKeys": [
    "gp",
    "screening",
@@ -6013,16 +6101,22 @@ export const RESEARCHED_2026_11 = [
     "name": "Ultrasound"
    },
    {
-    "name": "Spirometry"
+    "name": "Spirometry (lung function test)"
+   },
+   {
+    "name": "Full blood count"
+   },
+   {
+    "name": "Influenza and COVID-19 tests"
+   },
+   {
+    "name": "Minor surgery"
    },
    {
     "name": "DOSH-registered occupational health"
    },
    {
     "name": "FOMEMA medical examination"
-   },
-   {
-    "name": "Minor surgery"
    }
   ],
   "tags": [
@@ -6033,11 +6127,12 @@ export const RESEARCHED_2026_11 = [
   "panels": [
    "FOMEMA"
   ],
-  "intro": "A general practice clinic in Kajang, open seven days a week.",
-  "about": "<h2 id=\"about\">About this clinic</h2><p>Klinik Mediviron Taman Putra Kajang is a private general practice clinic in Kajang.</p><h2 id=\"panels\">Panels</h2><p>The clinic is listed on these panels: <strong>FOMEMA</strong>. Panel arrangements change, so check with the clinic before your visit.</p><p style=\"font-size:14px;color:var(--muted)\">Listing details checked against <a href=\"https://mediviron.com.my/listings/klinik-mediviron-tmn-putra-kajang/\" target=\"_blank\" rel=\"noopener\">mediviron.com.my</a> in November 2026. If something has changed, <a href=\"/contact/\">let us know</a>.</p>",
+  "intro": "A private GP clinic in Taman Putra Kajang with X-ray, ultrasound and minor surgery, open 8am to 10pm every day, public holidays included.",
+  "about": "<h2 id=\"about\">About this clinic</h2><p>Klinik Mediviron Taman Putra Kajang is a private general practice clinic, part of the Mediviron group, which was set up in 1984. It lists X-ray, ultrasound, ECG, spirometry and a full blood count machine, and does minor surgery. It is also registered with DOSH for occupational health, which covers medical checks for workers exposed to workplace hazards.</p><p><a href=\"/clinics/klinik-as-salam-kajang/\">Klinik As-Salam Kajang</a>, on the same road, lists hours until midnight if you need a doctor after 10pm. The nearest government clinic we list is <a href=\"/clinics/klinik-kesihatan-sungai-chua-kajang/\">Klinik Kesihatan Sungai Chua</a>, under 1 km away.</p><h2 id=\"panels\">Panels</h2><p>The clinic lists this panel: <strong>FOMEMA</strong>. Panel arrangements change, so check with the clinic before your visit.</p><p style=\"font-size:14px;color:var(--muted)\">Listing details checked against <a href=\"https://mediviron.com.my/listings/klinik-mediviron-tmn-putra-kajang/\" target=\"_blank\" rel=\"noopener\">mediviron.com.my</a> and <a href=\"https://www.google.com/maps/search/?api=1&query=Klinik%20Mediviron%20Taman%20Putra%20Kajang\" target=\"_blank\" rel=\"noopener\">its Google Maps listing</a> in December 2026. If something has changed, <a href=\"/contact/\">let us know</a>.</p>",
   "areaServed": [
    "Kajang"
-  ]
+  ],
+  "gettingThere": "Units 7G and 8G on Jalan Putra 4, Taman Putra Kajang, about 2 km in a straight line from Kajang MRT station. The clinic’s Google listing shows a paid car park and wheelchair-accessible parking, entrance and toilet."
  },
  {
   "slug": "klinik-mediviron-sungai-long-kajang",
@@ -6051,7 +6146,7 @@ export const RESEARCHED_2026_11 = [
   "phone": "03-8210 4821",
   "phoneIntl": "+60382104821",
   "website": "https://mediviron.com.my/listings/klinik-mediviron-sungai_long/",
-  "checked": "2026-11-15",
+  "checked": "2026-12-14",
   "geo": [
    3.03934,
    101.79358
@@ -6100,15 +6195,21 @@ export const RESEARCHED_2026_11 = [
     ]
    ]
   },
-  "hoursNote": "Hours as published by mediviron.com.my, checked 15 November 2026. Please call ahead on public holidays.",
+  "hoursNote": "Hours as published by mediviron.com.my and the clinic’s Google listing: 8am to 10pm every day. Checked 14 December 2026. Please call ahead on public holidays.",
   "serviceKeys": [
    "gp",
+   "chronic",
    "screening",
+   "vaccination",
+   "minor-surgery",
    "occupational"
   ],
   "services": [
    {
     "name": "General practice"
+   },
+   {
+    "name": "Diabetes care"
    },
    {
     "name": "ECG"
@@ -6120,7 +6221,13 @@ export const RESEARCHED_2026_11 = [
     "name": "Full blood count"
    },
    {
-    "name": "Influenza and COVID tests"
+    "name": "Influenza and COVID-19 tests"
+   },
+   {
+    "name": "Vaccinations"
+   },
+   {
+    "name": "Minor surgery and wound dressing"
    },
    {
     "name": "FOMEMA medical examination"
@@ -6134,11 +6241,12 @@ export const RESEARCHED_2026_11 = [
   "panels": [
    "FOMEMA"
   ],
-  "intro": "A general practice clinic in Kajang, open seven days a week.",
-  "about": "<h2 id=\"about\">About this clinic</h2><p>Klinik Mediviron Sungai Long is a private general practice clinic in Kajang.</p><h2 id=\"panels\">Panels</h2><p>The clinic is listed on these panels: <strong>FOMEMA</strong>. Panel arrangements change, so check with the clinic before your visit.</p><p style=\"font-size:14px;color:var(--muted)\">Listing details checked against <a href=\"https://mediviron.com.my/listings/klinik-mediviron-sungai_long/\" target=\"_blank\" rel=\"noopener\">mediviron.com.my</a> in November 2026. If something has changed, <a href=\"/contact/\">let us know</a>.</p>",
+  "intro": "A private GP clinic in Bandar Sungai Long, open 8am to 10pm every day, with ultrasound, minor surgery, wound care and diabetes care.",
+  "about": "<h2 id=\"about\">About this clinic</h2><p>Klinik Mediviron Sungai Long is a private general practice clinic, part of the Mediviron group, which was set up in 1984. On its Google listing the clinic describes diabetes care, minor surgery, wound dressing, vaccinations and medical check-ups. It also has ECG and ultrasound.</p><p>Bandar Sungai Long is between Cheras and Kajang town, so you may see the clinic’s address written with either name. The nearest government clinic we list is <a href=\"/clinics/klinik-kesihatan-sungai-sekamat-kajang/\">Klinik Kesihatan Sungai Sekamat</a>, about 2.7 km away.</p><h2 id=\"panels\">Panels</h2><p>The clinic lists this panel: <strong>FOMEMA</strong>. Panel arrangements change, so check with the clinic before your visit.</p><p style=\"font-size:14px;color:var(--muted)\">Listing details checked against <a href=\"https://mediviron.com.my/listings/klinik-mediviron-sungai_long/\" target=\"_blank\" rel=\"noopener\">mediviron.com.my</a> and <a href=\"https://www.google.com/maps/search/?api=1&query=Klinik%20Mediviron%20Sungai%20Long\" target=\"_blank\" rel=\"noopener\">its Google Maps listing</a> in December 2026. If something has changed, <a href=\"/contact/\">let us know</a>.</p>",
   "areaServed": [
    "Kajang"
-  ]
+  ],
+  "gettingThere": "On Jalan SL 1/2 in Bandar Sungai Long. The nearest MRT stations, Batu 11 Cheras and Bandar Tun Hussein Onn, are both a little over 2 km away in a straight line. The clinic’s Google listing shows wheelchair-accessible parking, entrance and toilet."
  },
  {
   "slug": "klinik-as-salam-kajang",
@@ -10718,7 +10826,7 @@ export const RESEARCHED_2026_11 = [
    "Health Connect"
   ],
   "intro": "A private GP clinic a few minutes’ walk from Pusat Bandar Puchong LRT station, with X-ray on site and FOMEMA medical exams. Open 8.30am to 8pm every day, public holidays included.",
-  "about": "<h2 id=\"about\">About this clinic</h2><p>Klinik Mediviron Pusat Bandar Puchong opened in 2018 and is part of the Mediviron group, which has run GP clinics in Malaysia since 1984. It has X-ray, ECG and a full blood count machine on site, does FOMEMA exams for foreign workers, and is registered with DOSH for occupational health. It also sells health screening packages and vaccinations, and offers online consultations through its website.</p><p>The clinic shares its owner with <a href=\"/clinics/klinik-mediviron-puchong-avenue/\">Klinik Mediviron Puchong Avenue</a>, and both list the same insurance panels. Its landline is 03-5889 9513.</p><h2 id=\"panels\">Panels</h2><p>The clinic lists these panels: <strong>AIA, MiCare, FOMEMA, PMCare, Mediclinic, Red Alert, Health Connect</strong>. Panel arrangements change, so check with the clinic before your visit.</p><p style=\"font-size:14px;color:var(--muted)\">Listing details checked against <a href=\"https://mediviron.com.my/listings/klinik-mediviron-pusat-bandar-puchong/\" target=\"_blank\" rel=\"noopener\">mediviron.com.my</a>, <a href=\"https://mediviron-pusatbandarpuchong.com/\" target=\"_blank\" rel=\"noopener\">the clinic’s website</a> and <a href=\"https://www.google.com/maps/search/?api=1&query=Klinik%20Mediviron%20Pusat%20Bandar%20Puchong\" target=\"_blank\" rel=\"noopener\">its Google Maps listing</a> in December 2026. If something has changed, <a href=\"/contact/\">let us know</a>.</p>",
+  "about": "<h2 id=\"about\">About this clinic</h2><p>Klinik Mediviron Pusat Bandar Puchong opened in 2018 and is part of the Mediviron group, which has run GP clinics in Malaysia since 1984. It has X-ray, ECG and a full blood count machine on site, does FOMEMA exams for foreign workers, and is registered with DOSH for occupational health. It also sells health screening packages and vaccinations, and offers online consultations through its website.</p><p>The clinic’s website names the same founder as <a href=\"/clinics/klinik-mediviron-puchong-avenue/\">Klinik Mediviron Puchong Avenue</a>, and the two list most of the same panels. Its landline is 03-5889 9513.</p><h2 id=\"panels\">Panels</h2><p>The clinic lists these panels: <strong>AIA, MiCare, FOMEMA, PMCare, Mediclinic, Red Alert, Health Connect</strong>. Panel arrangements change, so check with the clinic before your visit.</p><p style=\"font-size:14px;color:var(--muted)\">Listing details checked against <a href=\"https://mediviron.com.my/listings/klinik-mediviron-pusat-bandar-puchong/\" target=\"_blank\" rel=\"noopener\">mediviron.com.my</a>, <a href=\"https://mediviron-pusatbandarpuchong.com/\" target=\"_blank\" rel=\"noopener\">the clinic’s website</a> and <a href=\"https://www.google.com/maps/search/?api=1&query=Klinik%20Mediviron%20Pusat%20Bandar%20Puchong\" target=\"_blank\" rel=\"noopener\">its Google Maps listing</a> in December 2026. If something has changed, <a href=\"/contact/\">let us know</a>.</p>",
   "areaServed": [
    "Puchong"
   ],
@@ -10825,7 +10933,7 @@ export const RESEARCHED_2026_11 = [
   ],
   "cardSpec": "General practice",
   "intro": "A private GP clinic in Puchong Jaya open 8.30am to 9pm every day, with ultrasound, health screening packages and vaccinations.",
-  "about": "<h2 id=\"about\">About this clinic</h2><p>Klinik Mediviron Puchong Avenue opened in 2013 and is part of the Mediviron group, which has run GP clinics in Malaysia since 1984. Besides GP consultations it has ECG, ultrasound and a full blood count machine, and it is registered with DOSH for occupational health. Its website sells health screening packages, including women’s packages with a Pap smear and pelvic and breast ultrasound, along with vaccinations and online consultations.</p><p>It is open until 9pm every day. It shares its owner and panels with <a href=\"/clinics/klinik-mediviron-pusat-bandar-puchong/\">Klinik Mediviron Pusat Bandar Puchong</a>, which also has X-ray and does FOMEMA exams. Its landline is 03-8082 4545.</p><h2 id=\"panels\">Panels</h2><p>The clinic lists these panels: <strong>AIA, MiCare, PMCare, Mediclinic, Red Alert, Health Connect</strong>. Panel arrangements change, so check with the clinic before your visit.</p><p style=\"font-size:14px;color:var(--muted)\">Listing details checked against <a href=\"https://mediviron.com.my/listings/klinik-mediviron-puchong-avenue/\" target=\"_blank\" rel=\"noopener\">mediviron.com.my</a>, <a href=\"https://mediviron-puchongavenue.com/\" target=\"_blank\" rel=\"noopener\">the clinic’s website</a> and <a href=\"https://www.google.com/maps/search/?api=1&query=Klinik%20Mediviron%20Puchong%20Avenue\" target=\"_blank\" rel=\"noopener\">its Google Maps listing</a> in December 2026. If something has changed, <a href=\"/contact/\">let us know</a>.</p>",
+  "about": "<h2 id=\"about\">About this clinic</h2><p>Klinik Mediviron Puchong Avenue opened in 2013 and is part of the Mediviron group, which has run GP clinics in Malaysia since 1984. Besides GP consultations it has ECG, ultrasound and a full blood count machine, and it is registered with DOSH for occupational health. Its website sells health screening packages, including women’s packages with a Pap smear and pelvic and breast ultrasound, along with vaccinations and online consultations.</p><p>It is open until 9pm every day. It has the same founder, and most of the same panels, as <a href=\"/clinics/klinik-mediviron-pusat-bandar-puchong/\">Klinik Mediviron Pusat Bandar Puchong</a>, which also has X-ray and does FOMEMA exams. Its landline is 03-8082 4545.</p><h2 id=\"panels\">Panels</h2><p>The clinic lists these panels: <strong>AIA, MiCare, PMCare, Mediclinic, Red Alert, Health Connect</strong>. Panel arrangements change, so check with the clinic before your visit.</p><p style=\"font-size:14px;color:var(--muted)\">Listing details checked against <a href=\"https://mediviron.com.my/listings/klinik-mediviron-puchong-avenue/\" target=\"_blank\" rel=\"noopener\">mediviron.com.my</a>, <a href=\"https://mediviron-puchongavenue.com/\" target=\"_blank\" rel=\"noopener\">the clinic’s website</a> and <a href=\"https://www.google.com/maps/search/?api=1&query=Klinik%20Mediviron%20Puchong%20Avenue\" target=\"_blank\" rel=\"noopener\">its Google Maps listing</a> in December 2026. If something has changed, <a href=\"/contact/\">let us know</a>.</p>",
   "areaServed": [
    "Puchong"
   ],

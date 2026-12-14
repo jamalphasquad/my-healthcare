@@ -121,17 +121,14 @@ const THIN_CLINICS = new Set([
   'klinik-kesihatan-cheras-baru', 'klinik-kesihatan-bandar-tun-razak-cheras', 'klinik-kesihatan-batu-9-cheras',
   'klinik-kesihatan-bandar-tun-hussein-onn-cheras', 'klinik-kesihatan-balakong-cheras', '24hr-klinik-medic-360-connaught-cheras',
   '24hr-klinik-medic-360-bandar-mahkota-cheras', 'klinik-mediviron-cyberjaya', 'klinik-mediviron-sri-hartamas-desa-sri-hartamas',
-  'klinik-kesihatan-sungai-chua-kajang', 'klinik-kesihatan-sungai-sekamat-kajang', 'klinik-kesihatan-bandar-seri-putra-kajang',
-  'klinik-mediviron-jalan-bukit-mewah-kajang', 'klinik-mediviron-kajang-sentral', 'klinik-mediviron-mutiara-heights-kajang',
-  'klinik-mediviron-taman-putra-kajang', 'klinik-mediviron-sungai-long-kajang', 'klinik-kesihatan-ayer-molek-melaka',
-  'klinik-kesihatan-bukit-rambai-melaka', 'klinik-kesihatan-cheng-melaka', 'klinik-kesihatan-klebang-besar-melaka',
-  'klinik-kesihatan-jalan-gereja-melaka', 'klinik-kesihatan-tengkera-melaka', 'klinik-kesihatan-batu-berendam-melaka',
-  'klinik-medic-360-ss2-petaling-jaya',  
-    
-   'klinik-kesihatan-seremban-2', 'klinik-kesihatan-senawang-seremban',
-  'klinik-kesihatan-ampangan-seremban', 'klinik-kesihatan-sikamat-seremban', 'klinik-mediviron-shah-alam-seksyen-7',
-  'klinik-mediviron-i-city-shah-alam', 'klinik-mediviron-bukit-jelutong', 'klinik-mediviron-eco-ardence-shah-alam',
-  'klinik-mediviron-kota-kemuning-shah-alam', 'klinik-mediviron-harmoni-square-elmina-shah-alam',
+  'klinik-kesihatan-ayer-molek-melaka', 'klinik-kesihatan-bukit-rambai-melaka', 'klinik-kesihatan-cheng-melaka',
+  'klinik-kesihatan-klebang-besar-melaka', 'klinik-kesihatan-jalan-gereja-melaka', 'klinik-kesihatan-tengkera-melaka',
+  'klinik-kesihatan-batu-berendam-melaka', 'klinik-medic-360-ss2-petaling-jaya', 'klinik-kesihatan-seremban-2',
+  'klinik-kesihatan-senawang-seremban', 'klinik-kesihatan-ampangan-seremban', 'klinik-kesihatan-sikamat-seremban',
+  'klinik-mediviron-shah-alam-seksyen-7', 'klinik-mediviron-i-city-shah-alam', 'klinik-mediviron-bukit-jelutong',
+  'klinik-mediviron-eco-ardence-shah-alam', 'klinik-mediviron-kota-kemuning-shah-alam', 'klinik-mediviron-harmoni-square-elmina-shah-alam',
+  // rewritten, but official sources disagree on the hours: confirm by phone first
+  'klinik-mediviron-jalan-bukit-mewah-kajang', 'klinik-mediviron-kajang-sentral',
 ]);
 for (const s of THIN_CLINICS) if (!CLINICS.some((c) => c.slug === s)) throw new Error('THIN_CLINICS lists an unknown clinic: ' + s);
 for (const c of CLINICS) c.noindex = c.incomplete || THIN_CLINICS.has(c.slug);
