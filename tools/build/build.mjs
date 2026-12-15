@@ -117,16 +117,14 @@ if (dup) throw new Error('Duplicate clinic slug: ' + dup);
 // Remove a slug from this set once its listing has its own description, services and confirmed hours.
 const THIN_CLINICS = new Set([
   'klinik-kesihatan-taman-nirwana-ampang', 'klinik-kesihatan-hulu-kelang-ampang', 'klinik-mediviron-ampang-point',
-  'klinik-mediviron-taman-cahaya-indah-ampang', 'klinik-mediviron-taman-nirwana-ampang', 'klinik-kesihatan-cheras',
-  'klinik-kesihatan-cheras-baru', 'klinik-kesihatan-bandar-tun-razak-cheras', 'klinik-kesihatan-batu-9-cheras',
-  'klinik-kesihatan-bandar-tun-hussein-onn-cheras', 'klinik-kesihatan-balakong-cheras', '24hr-klinik-medic-360-connaught-cheras',
-  '24hr-klinik-medic-360-bandar-mahkota-cheras', 'klinik-mediviron-cyberjaya', 'klinik-mediviron-sri-hartamas-desa-sri-hartamas',
-  'klinik-kesihatan-ayer-molek-melaka', 'klinik-kesihatan-bukit-rambai-melaka', 'klinik-kesihatan-cheng-melaka',
-  'klinik-kesihatan-klebang-besar-melaka', 'klinik-kesihatan-jalan-gereja-melaka', 'klinik-kesihatan-tengkera-melaka',
-  'klinik-kesihatan-batu-berendam-melaka', 'klinik-medic-360-ss2-petaling-jaya', 'klinik-kesihatan-seremban-2',
-  'klinik-kesihatan-senawang-seremban', 'klinik-kesihatan-ampangan-seremban', 'klinik-kesihatan-sikamat-seremban',
-  'klinik-mediviron-shah-alam-seksyen-7', 'klinik-mediviron-i-city-shah-alam', 'klinik-mediviron-bukit-jelutong',
-  'klinik-mediviron-eco-ardence-shah-alam', 'klinik-mediviron-kota-kemuning-shah-alam', 'klinik-mediviron-harmoni-square-elmina-shah-alam',
+  'klinik-mediviron-taman-cahaya-indah-ampang', 'klinik-mediviron-taman-nirwana-ampang', 'klinik-mediviron-cyberjaya',
+  'klinik-mediviron-sri-hartamas-desa-sri-hartamas', 'klinik-kesihatan-ayer-molek-melaka', 'klinik-kesihatan-bukit-rambai-melaka',
+  'klinik-kesihatan-cheng-melaka', 'klinik-kesihatan-klebang-besar-melaka', 'klinik-kesihatan-jalan-gereja-melaka',
+  'klinik-kesihatan-tengkera-melaka', 'klinik-kesihatan-batu-berendam-melaka', 'klinik-medic-360-ss2-petaling-jaya',
+  'klinik-kesihatan-seremban-2', 'klinik-kesihatan-senawang-seremban', 'klinik-kesihatan-ampangan-seremban',
+  'klinik-kesihatan-sikamat-seremban', 'klinik-mediviron-shah-alam-seksyen-7', 'klinik-mediviron-i-city-shah-alam',
+  'klinik-mediviron-bukit-jelutong', 'klinik-mediviron-eco-ardence-shah-alam', 'klinik-mediviron-kota-kemuning-shah-alam',
+  'klinik-mediviron-harmoni-square-elmina-shah-alam',
   // rewritten, but official sources disagree on the hours: confirm by phone first
   'klinik-mediviron-jalan-bukit-mewah-kajang', 'klinik-mediviron-kajang-sentral',
 ]);

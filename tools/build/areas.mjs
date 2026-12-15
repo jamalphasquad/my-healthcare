@@ -65,7 +65,7 @@ export const AREA_INFO = {
     sources: [['JKN Selangor — Klinik Kesihatan Daerah Hulu Langat', 'https://jknselangor.moh.gov.my/index.php/klinik-kesihatan-daerah-hulu-langat'], ['JKN Selangor — Klinik Kesihatan extended hours (2026)', 'https://jknselangor.moh.gov.my/index.php/bahagian/khidmat-kesihatan/klinik-extended-hours'], ['JKN Selangor — Klinik Pergigian Daerah Hulu Langat', 'https://jknselangor.moh.gov.my/index.php/klinik-pergigian-daerah-hulu-langat'], ['Hospital Ampang — Jabatan Kecemasan', 'https://jknselangor.moh.gov.my/hampg/index.php/informasi/senarai-jabatan-perkhidmatan/klinikal/jabatan-kecemasan']],
   },
   cheras: {
-    intro: 'The clinic listed here is in Taman Alam Jaya, on the Selangor side of Cheras near Bandar Mahkota Cheras, a residential area south-east of Kuala Lumpur.',
+    intro: 'Cheras crosses the line between Kuala Lumpur and Selangor. The clinics listed here run from Taman Connaught, Bandar Tun Razak and Cheras Baru in the city to Batu 9, Bandar Mahkota Cheras and Balakong in Hulu Langat district.',
   },
   'phileo-damansara': {
     intro: 'Phileo Damansara is an office development off Jalan Damansara in Section 16, Petaling Jaya, close to the Kuala Lumpur border.',

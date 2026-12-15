@@ -1397,7 +1397,7 @@ export const RESEARCHED_2026_11 = [
   "postcode": "56000",
   "phone": "03-9130 0196",
   "phoneIntl": "+60391300196",
-  "checked": "2026-11-15",
+  "checked": "2026-12-15",
   "geo": [
    3.106658,
    101.726877
@@ -1407,36 +1407,56 @@ export const RESEARCHED_2026_11 = [
    "1": [
     [
      480,
+     780
+    ],
+    [
+     840,
      1020
     ]
    ],
    "2": [
     [
      480,
+     780
+    ],
+    [
+     840,
      1020
     ]
    ],
    "3": [
     [
      480,
+     780
+    ],
+    [
+     840,
      1020
     ]
    ],
    "4": [
     [
      480,
+     780
+    ],
+    [
+     840,
      1020
     ]
    ],
    "5": [
     [
      480,
+     735
+    ],
+    [
+     885,
      1020
     ]
    ],
    "6": []
   },
-  "hoursNote": "Hours as published by jknkl.moh.gov.my, checked 15 November 2026. Please call ahead on public holidays.",
+  "hoursNote": "The Kuala Lumpur health department lists 8am to 5pm, Monday to Friday. The lunch break shown is the standard one for Klinik Kesihatan in Kuala Lumpur. The clinic’s Google listing shows doors opening at 7.30am from Monday to Thursday. Only emergencies are seen during the lunch break, and registration closes 30 minutes before closing. Checked 15 December 2026. Please call ahead, especially on public holidays.",
   "serviceKeys": [
    "gp",
    "chronic",
@@ -1448,37 +1468,37 @@ export const RESEARCHED_2026_11 = [
   ],
   "services": [
    {
-    "name": "General outpatient"
-   },
-   {
-    "name": "Maternal and child health (KKIA): antenatal, postnatal, child health, childhood immunisation"
-   },
-   {
-    "name": "Dental (including periodontics and restorative specialists)"
+    "name": "General outpatient and emergency treatment"
    },
    {
     "name": "Family medicine specialist"
    },
    {
-    "name": "Chronic disease (diabetes, asthma, hypertension)"
+    "name": "Antenatal, postnatal and child health, with childhood vaccination"
    },
    {
-    "name": "Mental health (Minda Sihat)"
+    "name": "Dental clinic, including gum (periodontic) and restorative specialists"
    },
    {
-    "name": "Health screening, colorectal screening, Pap smear"
+    "name": "Diabetes, asthma and high blood pressure clinics"
    },
    {
-    "name": "TB, infection and methadone clinics"
+    "name": "Mental health (Minda Sihat) and alcohol dependence"
    },
    {
-    "name": "PeKa B40 clinic"
+    "name": "Health, colorectal and Pap smear screening"
    },
    {
-    "name": "Laboratory, radiology, pharmacy"
+    "name": "HIV (anonymous and premarital), TB, infection and methadone clinics"
    },
    {
-    "name": "Physiotherapy, occupational therapy, dietetics, counselling, speech therapy"
+    "name": "Quit-smoking, wound care and pain clinics"
+   },
+   {
+    "name": "Physiotherapy, occupational therapy, speech therapy, dietetics and counselling"
+   },
+   {
+    "name": "Radiology, laboratory and pharmacy, with drive-through and locker pick-up"
    }
   ],
   "tags": [
@@ -1489,12 +1509,13 @@ export const RESEARCHED_2026_11 = [
   "panels": [
    "PeKa B40 (ProtectHealth)"
   ],
-  "intro": "A Ministry of Health government clinic in Cheras, open on weekdays. Malaysians pay RM1 to see a doctor.",
-  "about": "<h2 id=\"about\">About this clinic</h2><p>Klinik Kesihatan Cheras is a government health clinic run by the Ministry of Health (KKM). See our <a href=\"/articles/klinik-kesihatan-malaysia/\">Klinik Kesihatan guide</a> for fees, services and what to bring.</p><h2 id=\"panels\">Panels</h2><p>The clinic is listed on these panels: <strong>PeKa B40 (ProtectHealth)</strong>. Panel arrangements change, so check with the clinic before your visit.</p><p style=\"font-size:14px;color:var(--muted)\">Listing details checked against <a href=\"https://jknkl.moh.gov.my/jkwpklp/ms/klinik-kesihatan-cheras\" target=\"_blank\" rel=\"noopener\">jknkl.moh.gov.my</a> in November 2026. If something has changed, <a href=\"/contact/\">let us know</a>.</p>",
+  "intro": "A large Ministry of Health clinic near Taman Midah MRT station, with dental, radiology and physiotherapy on site. Malaysians pay RM1 to see a doctor.",
+  "about": "<h2 id=\"about\">About this clinic</h2><p>Klinik Kesihatan Cheras moved into its present building in July 2012. The Kuala Lumpur health department says it stands on an 11-acre site and can handle up to 1,000 patients a day.</p><p>That size shows in what it offers. Besides outpatient care, it has a dental clinic with gum and restorative specialists, radiology, physiotherapy, speech therapy and a methadone clinic. The pharmacy also has a drive-through, pick-up lockers (MediBox) and medicines by post.</p><p>Appointments can be made through MySejahtera. The clinic closes at 5pm and at weekends. <a href=\"/clinics/klinik-kl-sihat-16-jam-m-vertica-cheras/\">Klinik KL Sihat at M Vertica</a>, a private clinic 1.3 km away, opens until 11.30pm on weekdays and 9pm at weekends.</p><p>Our <a href=\"/articles/klinik-kesihatan-malaysia/\">Klinik Kesihatan guide</a> explains fees, what to bring and how appointments work.</p><h2 id=\"panels\">Panels</h2><p>The clinic lists this panel: <strong>PeKa B40 (ProtectHealth)</strong>. Panel arrangements change, so check with the clinic before your visit.</p><p style=\"font-size:14px;color:var(--muted)\">Listing details checked against <a href=\"https://jknkl.moh.gov.my/jkwpklp/ms/klinik-kesihatan-cheras\" target=\"_blank\" rel=\"noopener\">jknkl.moh.gov.my</a>, <a href=\"https://www.moh.gov.my/images/04-penerbitan/garis-panduan-kkm/POLISI%20OPERASI%20KLINIK%20KESIHATAN%202024.pdf\" target=\"_blank\" rel=\"noopener\">moh.gov.my</a> and <a href=\"https://www.google.com/maps/search/?api=1&query=Cheras%20Health%20Clinic%20Jalan%20Yaacob%20Latif\" target=\"_blank\" rel=\"noopener\">its Google Maps listing</a> in November and December 2026. If something has changed, <a href=\"/contact/\">let us know</a>.</p>",
   "areaServed": [
    "Cheras",
    "Kuala Lumpur"
-  ]
+  ],
+  "gettingThere": "On Jalan Yaacob Latif in Bandar Tun Razak, about 600 m in a straight line from Taman Midah MRT station and 400 m from its park-and-ride. The clinic’s Google listing shows wheelchair-accessible parking, entrance and toilet."
  },
  {
   "slug": "klinik-kesihatan-cheras-baru",
@@ -1507,7 +1528,7 @@ export const RESEARCHED_2026_11 = [
   "postcode": "56100",
   "phone": "03-4294 6114",
   "phoneIntl": "+60342946114",
-  "checked": "2026-11-15",
+  "checked": "2026-12-15",
   "geo": [
    3.106069,
    101.748426
@@ -1517,36 +1538,56 @@ export const RESEARCHED_2026_11 = [
    "1": [
     [
      480,
+     780
+    ],
+    [
+     840,
      1020
     ]
    ],
    "2": [
     [
      480,
+     780
+    ],
+    [
+     840,
      1020
     ]
    ],
    "3": [
     [
      480,
+     780
+    ],
+    [
+     840,
      1020
     ]
    ],
    "4": [
     [
      480,
+     780
+    ],
+    [
+     840,
      1020
     ]
    ],
    "5": [
     [
      480,
+     735
+    ],
+    [
+     885,
      1020
     ]
    ],
    "6": []
   },
-  "hoursNote": "Hours as published by jknkl.moh.gov.my, checked 15 November 2026. Please call ahead on public holidays.",
+  "hoursNote": "The Kuala Lumpur health department lists 8am to 5pm, Monday to Friday. The lunch break shown is the standard one for Klinik Kesihatan in Kuala Lumpur. The clinic’s Google listing also shows 8am to 5pm. Only emergencies are seen during the lunch break, and registration closes 30 minutes before closing. Checked 15 December 2026. Please call ahead, especially on public holidays.",
   "serviceKeys": [
    "gp",
    "chronic",
@@ -1555,31 +1596,34 @@ export const RESEARCHED_2026_11 = [
   ],
   "services": [
    {
-    "name": "General outpatient"
+    "name": "General outpatient and emergency treatment"
    },
    {
     "name": "Family medicine specialist"
    },
    {
-    "name": "Chronic disease (diabetes, asthma, hypertension)"
+    "name": "Diabetes, asthma and high blood pressure clinics"
    },
    {
-    "name": "Mental health (Minda Sihat)"
+    "name": "Mental health (Minda Sihat) and alcohol dependence"
    },
    {
-    "name": "Health screening and colorectal screening"
+    "name": "Health and colorectal screening"
    },
    {
-    "name": "Adolescent clinic, elderly club"
+    "name": "HIV testing (anonymous and premarital)"
    },
    {
     "name": "TB and infection clinics"
    },
    {
-    "name": "Wound care, pain management"
+    "name": "Quit-smoking, wound care and pain clinics"
    },
    {
-    "name": "PeKa B40 clinic"
+    "name": "Pre-pregnancy clinic"
+   },
+   {
+    "name": "Adolescent clinic and senior citizens’ club"
    },
    {
     "name": "Laboratory and pharmacy"
@@ -1593,12 +1637,13 @@ export const RESEARCHED_2026_11 = [
   "panels": [
    "PeKa B40 (ProtectHealth)"
   ],
-  "intro": "A Ministry of Health government clinic in Cheras, open on weekdays. Malaysians pay RM1 to see a doctor.",
-  "about": "<h2 id=\"about\">About this clinic</h2><p>Klinik Kesihatan Cheras Baru is a government health clinic run by the Ministry of Health (KKM). See our <a href=\"/articles/klinik-kesihatan-malaysia/\">Klinik Kesihatan guide</a> for fees, services and what to bring.</p><h2 id=\"panels\">Panels</h2><p>The clinic is listed on these panels: <strong>PeKa B40 (ProtectHealth)</strong>. Panel arrangements change, so check with the clinic before your visit.</p><p style=\"font-size:14px;color:var(--muted)\">Listing details checked against <a href=\"https://jknkl.moh.gov.my/jkwpklp/ms/klinik-kesihatan-cheras-baru\" target=\"_blank\" rel=\"noopener\">jknkl.moh.gov.my</a> in November 2026. If something has changed, <a href=\"/contact/\">let us know</a>.</p>",
+  "intro": "A Ministry of Health clinic in Kampung Cheras Baru that has treated outpatients since 1977, open on weekdays. Malaysians pay RM1 to see a doctor.",
+  "about": "<h2 id=\"about\">About this clinic</h2><p>Klinik Kesihatan Cheras Baru opened in mid-1977 as Aneka Klinik Cheras Baru, run by Hospital Kuala Lumpur’s outpatient department. It has been under the Kuala Lumpur health department since 2002.</p><p><strong>Pregnant, or bringing a baby for vaccination?</strong> The department’s service list for this clinic does not include antenatal or child health checks. The government mother and child clinic for the area, Klinik Kesihatan Ibu dan Anak Cheras Baru, is on Jalan 49, about 850 m away (03-4297 5853).</p><p>The clinic closes at 5pm and at weekends. The nearest private clinic we list, <a href=\"/clinics/klinik-careclinics-pkc-taman-cheras/\">Klinik CareClinics Taman Cheras</a>, is under 1 km away and opens until 9pm on weekdays, with shorter hours on Saturday and Sunday.</p><p>Our <a href=\"/articles/klinik-kesihatan-malaysia/\">Klinik Kesihatan guide</a> explains fees, what to bring and how appointments work.</p><h2 id=\"panels\">Panels</h2><p>The clinic lists this panel: <strong>PeKa B40 (ProtectHealth)</strong>. Panel arrangements change, so check with the clinic before your visit.</p><p style=\"font-size:14px;color:var(--muted)\">Listing details checked against <a href=\"https://jknkl.moh.gov.my/jkwpklp/ms/klinik-kesihatan-cheras-baru\" target=\"_blank\" rel=\"noopener\">jknkl.moh.gov.my</a>, <a href=\"https://www.moh.gov.my/images/04-penerbitan/garis-panduan-kkm/POLISI%20OPERASI%20KLINIK%20KESIHATAN%202024.pdf\" target=\"_blank\" rel=\"noopener\">moh.gov.my</a> and <a href=\"https://www.google.com/maps/search/?api=1&query=Cheras%20Baru%20Health%20Clinic\" target=\"_blank\" rel=\"noopener\">its Google Maps listing</a> in November and December 2026. If something has changed, <a href=\"/contact/\">let us know</a>.</p>",
   "areaServed": [
    "Cheras",
    "Kuala Lumpur"
-  ]
+  ],
+  "gettingThere": "On Jalan 16, off Jalan Kuari, on a fenced hillside site in Kampung Cheras Baru. The nearest MRT stations, Taman Midah and Taman Mutiara, are both about 1.8 km away in a straight line. The clinic’s Google listing shows wheelchair-accessible parking, entrance and toilet."
  },
  {
   "slug": "klinik-kesihatan-bandar-tun-razak-cheras",
@@ -1611,42 +1656,62 @@ export const RESEARCHED_2026_11 = [
   "postcode": "56000",
   "phone": "03-9174 7964",
   "phoneIntl": "+60391747964",
-  "checked": "2026-11-15",
+  "checked": "2026-12-15",
   "hours": {
    "0": [],
    "1": [
     [
      480,
+     780
+    ],
+    [
+     840,
      1020
     ]
    ],
    "2": [
     [
      480,
+     780
+    ],
+    [
+     840,
      1020
     ]
    ],
    "3": [
     [
      480,
+     780
+    ],
+    [
+     840,
      1020
     ]
    ],
    "4": [
     [
      480,
+     780
+    ],
+    [
+     840,
      1020
     ]
    ],
    "5": [
     [
      480,
+     735
+    ],
+    [
+     885,
      1020
     ]
    ],
    "6": []
   },
-  "hoursNote": "Hours as published by jknkl.moh.gov.my, checked 15 November 2026. Please call ahead on public holidays.",
+  "hoursNote": "The Kuala Lumpur health department lists 8am to 5pm, Monday to Friday. The lunch break shown is the standard one for Klinik Kesihatan in Kuala Lumpur. The clinic’s Google listing also shows 8am to 5pm. Only emergencies are seen during the lunch break, and registration closes 30 minutes before closing. Checked 15 December 2026. Please call ahead, especially on public holidays.",
   "serviceKeys": [
    "gp",
    "chronic",
@@ -1655,34 +1720,34 @@ export const RESEARCHED_2026_11 = [
   ],
   "services": [
    {
-    "name": "General outpatient"
+    "name": "General outpatient and emergency treatment"
    },
    {
     "name": "Family medicine specialist"
    },
    {
-    "name": "Chronic disease (diabetes, asthma, hypertension)"
+    "name": "Diabetes, asthma and high blood pressure clinics"
    },
    {
     "name": "Mental health (Minda Sihat)"
    },
    {
-    "name": "Health screening and colorectal screening"
+    "name": "Health and colorectal screening"
    },
    {
-    "name": "Adolescent clinic, men's health"
+    "name": "HIV testing (anonymous and premarital)"
    },
    {
-    "name": "TB clinic, quit-smoking clinic"
+    "name": "TB, quit-smoking and pain clinics"
+   },
+   {
+    "name": "Men’s health and adolescent clinics"
    },
    {
     "name": "Pre-pregnancy clinic"
    },
    {
-    "name": "PeKa B40 clinic"
-   },
-   {
-    "name": "Pharmacy, medicines by post (MyUbat)"
+    "name": "Pharmacy, with medicine review clinics and medicines by post (MyUbat)"
    }
   ],
   "tags": [
@@ -1693,16 +1758,17 @@ export const RESEARCHED_2026_11 = [
   "panels": [
    "PeKa B40 (ProtectHealth)"
   ],
-  "intro": "A Ministry of Health government clinic in Cheras, open on weekdays. Malaysians pay RM1 to see a doctor.",
-  "about": "<h2 id=\"about\">About this clinic</h2><p>Klinik Kesihatan Bandar Tun Razak is a government health clinic run by the Ministry of Health (KKM). See our <a href=\"/articles/klinik-kesihatan-malaysia/\">Klinik Kesihatan guide</a> for fees, services and what to bring.</p><h2 id=\"panels\">Panels</h2><p>The clinic is listed on these panels: <strong>PeKa B40 (ProtectHealth)</strong>. Panel arrangements change, so check with the clinic before your visit.</p><p style=\"font-size:14px;color:var(--muted)\">Listing details checked against <a href=\"https://jknkl.moh.gov.my/jkwpklp/ms/klinik-kesihatan-bandar-tun-razak\" target=\"_blank\" rel=\"noopener\">jknkl.moh.gov.my</a> in November 2026. If something has changed, <a href=\"/contact/\">let us know</a>.</p>",
+  "intro": "A Ministry of Health clinic on Jalan Jujur 3, about 1 km from Bandar Tun Razak LRT station, open on weekdays. Malaysians pay RM1 to see a doctor.",
+  "about": "<h2 id=\"about\">About this clinic</h2><p>Klinik Kesihatan Bandar Tun Razak opened in May 1983 as a government polyclinic and joined the Kuala Lumpur health department in January 2002. Google reviewers describe it as a small clinic.</p><p>Its pharmacy runs separate sessions to help patients with their diabetes, asthma and HIV medicines, and repeat medicines can be posted to you through MyUbat.</p><p>The department’s service list for this clinic doesn’t mention a laboratory, or antenatal and child health checks. For pregnancy and baby visits, the area has a separate government clinic, Klinik Kesihatan Ibu dan Anak Bandar Tun Razak, at Block 92, Flat Sri Kota (03-9171 7129). <a href=\"/clinics/klinik-kesihatan-cheras/\">Klinik Kesihatan Cheras</a>, 2.3 km away, has a laboratory, radiology and a dental clinic.</p><p>For evenings and Sundays, the private <a href=\"/clinics/klinik-tuah-cheras/\">Klinik Tuah Cheras</a> is 1.2 km away and opens until 9pm, closed on Saturdays.</p><p>Our <a href=\"/articles/klinik-kesihatan-malaysia/\">Klinik Kesihatan guide</a> explains fees, what to bring and how appointments work.</p><h2 id=\"panels\">Panels</h2><p>The clinic lists this panel: <strong>PeKa B40 (ProtectHealth)</strong>. Panel arrangements change, so check with the clinic before your visit.</p><p style=\"font-size:14px;color:var(--muted)\">Listing details checked against <a href=\"https://jknkl.moh.gov.my/jkwpklp/ms/klinik-kesihatan-bandar-tun-razak\" target=\"_blank\" rel=\"noopener\">jknkl.moh.gov.my</a>, <a href=\"https://www.moh.gov.my/images/04-penerbitan/garis-panduan-kkm/POLISI%20OPERASI%20KLINIK%20KESIHATAN%202024.pdf\" target=\"_blank\" rel=\"noopener\">moh.gov.my</a> and <a href=\"https://www.google.com/maps/search/?api=1&query=Bandar%20Tun%20Razak%20Health%20Clinic\" target=\"_blank\" rel=\"noopener\">its Google Maps listing</a> in November and December 2026. If something has changed, <a href=\"/contact/\">let us know</a>.</p>",
   "areaServed": [
    "Cheras",
    "Kuala Lumpur"
   ],
   "geo": [
-   3.085678,
-   101.720701
-  ]
+   3.0869324,
+   101.7204635
+  ],
+  "gettingThere": "At No. 16 to 18 Jalan Jujur 3, about 1 km in a straight line from Bandar Tun Razak LRT station."
  },
  {
   "slug": "klinik-komuniti-desa-tun-razak-cheras",
@@ -1745,11 +1811,11 @@ export const RESEARCHED_2026_11 = [
   "areaLabel": "Cheras",
   "locality": "Cheras",
   "state": "Selangor",
-  "street": "Batu 9, Cheras (Hulu Langat)",
+  "street": "Jalan Hulu Langat, Batu 9",
   "postcode": "43200",
   "phone": "03-9075 8046",
   "phoneIntl": "+60390758046",
-  "checked": "2026-11-22",
+  "checked": "2026-12-15",
   "hours": {
    "0": [],
    "1": [
@@ -1804,28 +1870,49 @@ export const RESEARCHED_2026_11 = [
    ],
    "6": []
   },
-  "hoursNote": "Standard Klinik Kesihatan hours for this state under the Ministry of Health’s Polisi Operasi Klinik Kesihatan 2024, checked 22 November 2026. Only emergencies are seen during the lunch break, and registration closes 30 minutes before closing. Please call ahead, especially on public holidays.",
+  "hoursNote": "Standard Klinik Kesihatan hours for Selangor under the Ministry of Health’s Polisi Operasi Klinik Kesihatan 2024. The clinic’s Google listing shows the same hours. Only emergencies are seen during the lunch break, and registration closes 30 minutes before closing. Checked 15 December 2026. Please call ahead, especially on public holidays.",
   "serviceKeys": [
-   "gp"
+   "gp",
+   "chronic",
+   "children",
+   "womens",
+   "screening",
+   "vaccination"
   ],
   "services": [
    {
     "name": "General outpatient"
+   },
+   {
+    "name": "Maternal and child health (antenatal, postnatal, child growth checks and vaccination)"
+   },
+   {
+    "name": "Long-term conditions and health screening"
+   },
+   {
+    "name": "Emergency treatment during clinic hours"
+   },
+   {
+    "name": "Pharmacy and basic laboratory tests"
+   },
+   {
+    "name": "Nutrition advice and physiotherapy"
    }
   ],
   "tags": [
    "Government clinic"
   ],
   "cardSpec": "Government clinic",
-  "intro": "A Ministry of Health government clinic in Cheras, open on weekdays. Malaysians pay RM1 to see a doctor.",
-  "about": "<h2 id=\"about\">About this clinic</h2><p>Klinik Kesihatan Batu 9 Cheras is a government health clinic run by the Ministry of Health (KKM). See our <a href=\"/articles/klinik-kesihatan-malaysia/\">Klinik Kesihatan guide</a> for fees, services and what to bring.</p><p style=\"font-size:14px;color:var(--muted)\">Listing details checked against <a href=\"https://www.moh.gov.my/images/04-penerbitan/garis-panduan-kkm/POLISI%20OPERASI%20KLINIK%20KESIHATAN%202024.pdf\" target=\"_blank\" rel=\"noopener\">moh.gov.my</a>, <a href=\"https://jknselangor.moh.gov.my/index.php/klinik-kesihatan-daerah-hulu-langat\" target=\"_blank\" rel=\"noopener\">jknselangor.moh.gov.my</a> in November 2026. If something has changed, <a href=\"/contact/\">let us know</a>.</p>",
+  "intro": "A Ministry of Health clinic on Jalan Hulu Langat at Batu 9, under 1 km from Sri Raya MRT station, open on weekdays. Malaysians pay RM1 to see a doctor.",
+  "about": "<h2 id=\"about\">About this clinic</h2><p>Klinik Kesihatan Batu 9 Cheras is on the Selangor side of Cheras, so it comes under the Hulu Langat district health office rather than Kuala Lumpur’s. Google reviewers mostly write about monthly check-ups, blood pressure checks and blood tests.</p><p>Like every Klinik Kesihatan, it also provides mother and child care, a pharmacy and basic laboratory tests. Some reviewers mention dental treatment. Call first, because not every Klinik Kesihatan has a dental clinic.</p><p>After 5pm and at weekends, the private <a href=\"/clinics/klinik-careclinics-taman-suntex-cheras/\">Klinik CareClinics Taman Suntex</a>, about 850 m away, is open until 10pm every day.</p><p>Our <a href=\"/articles/klinik-kesihatan-malaysia/\">Klinik Kesihatan guide</a> explains fees, what to bring and how appointments work.</p><p style=\"font-size:14px;color:var(--muted)\">Listing details checked against <a href=\"https://www.moh.gov.my/images/04-penerbitan/garis-panduan-kkm/POLISI%20OPERASI%20KLINIK%20KESIHATAN%202024.pdf\" target=\"_blank\" rel=\"noopener\">moh.gov.my</a>, <a href=\"https://jknselangor.moh.gov.my/index.php/klinik-kesihatan-daerah-hulu-langat\" target=\"_blank\" rel=\"noopener\">jknselangor.moh.gov.my</a> and <a href=\"https://www.google.com/maps/search/?api=1&query=Cheras%20Batu%209%20Health%20Clinic\" target=\"_blank\" rel=\"noopener\">its Google Maps listing</a> in November and December 2026. If something has changed, <a href=\"/contact/\">let us know</a>.</p>",
   "areaServed": [
    "Cheras"
   ],
   "geo": [
-   3.072174,
-   101.769308
-  ]
+   3.0692808,
+   101.7746213
+  ],
+  "gettingThere": "On Jalan Hulu Langat at Batu 9, about 800 m in a straight line from Sri Raya MRT station. The clinic’s Google listing shows wheelchair-accessible parking, entrance and toilet."
  },
  {
   "slug": "klinik-kesihatan-bandar-tun-hussein-onn-cheras",
@@ -1836,9 +1923,9 @@ export const RESEARCHED_2026_11 = [
   "state": "Selangor",
   "street": "Jalan Suadamai, Bandar Tun Hussein Onn",
   "postcode": "43200",
-  "phone": "03-9081 0142",
-  "phoneIntl": "+60390810142",
-  "checked": "2026-11-22",
+  "phone": "03-9081 3792",
+  "phoneIntl": "+60390813792",
+  "checked": "2026-12-15",
   "hours": {
    "0": [],
    "1": [
@@ -1893,28 +1980,49 @@ export const RESEARCHED_2026_11 = [
    ],
    "6": []
   },
-  "hoursNote": "Standard Klinik Kesihatan hours for this state under the Ministry of Health’s Polisi Operasi Klinik Kesihatan 2024, checked 22 November 2026. Only emergencies are seen during the lunch break, and registration closes 30 minutes before closing. Please call ahead, especially on public holidays.",
+  "hoursNote": "Hours as given by the clinic on its Google listing, lunch breaks included. They match the standard Klinik Kesihatan hours for Selangor. Registration opens at 7.30am and closes at 4.30pm. Only emergencies are seen during the lunch break. Checked 15 December 2026. Please call ahead, especially on public holidays.",
   "serviceKeys": [
-   "gp"
+   "gp",
+   "chronic",
+   "children",
+   "womens",
+   "screening",
+   "vaccination"
   ],
   "services": [
    {
     "name": "General outpatient"
+   },
+   {
+    "name": "Maternal and child health (antenatal, postnatal, child growth checks and vaccination)"
+   },
+   {
+    "name": "Long-term conditions and health screening"
+   },
+   {
+    "name": "Emergency treatment during clinic hours"
+   },
+   {
+    "name": "Pharmacy and basic laboratory tests"
+   },
+   {
+    "name": "Nutrition advice and physiotherapy"
    }
   ],
   "tags": [
    "Government clinic"
   ],
   "cardSpec": "Government clinic",
-  "intro": "A Ministry of Health government clinic in Cheras, open on weekdays. Malaysians pay RM1 to see a doctor.",
-  "about": "<h2 id=\"about\">About this clinic</h2><p>Klinik Kesihatan Bandar Tun Hussein Onn is a government health clinic run by the Ministry of Health (KKM). See our <a href=\"/articles/klinik-kesihatan-malaysia/\">Klinik Kesihatan guide</a> for fees, services and what to bring.</p><p style=\"font-size:14px;color:var(--muted)\">Listing details checked against <a href=\"https://www.moh.gov.my/images/04-penerbitan/garis-panduan-kkm/POLISI%20OPERASI%20KLINIK%20KESIHATAN%202024.pdf\" target=\"_blank\" rel=\"noopener\">moh.gov.my</a>, <a href=\"https://jknselangor.moh.gov.my/index.php/klinik-kesihatan-daerah-hulu-langat\" target=\"_blank\" rel=\"noopener\">jknselangor.moh.gov.my</a> in November 2026. If something has changed, <a href=\"/contact/\">let us know</a>.</p>",
+  "intro": "A Ministry of Health clinic on Jalan Suadamai, near a government dental clinic. Registration opens at 7.30am on weekdays. Malaysians pay RM1 to see a doctor.",
+  "about": "<h2 id=\"about\">About this clinic</h2><p>Klinik Kesihatan Bandar Tun Hussein Onn asks patients to book ahead through MySejahtera and to arrive 30 minutes before their appointment. If you are late, you lose the slot and have to book again for another day.</p><p>For teeth, go to the Bandar Tun Hussein Onn Dental Clinic, a separate government clinic on the same road (03-9081 1052). Google reviewers of the health clinic also mention walk-in visits, medical check-ups and a fast lane for older patients.</p><p>We show the phone number from the clinic’s own Google listing. The Selangor health department gives 03-9081 0142, so try that if you can’t get through.</p><p>When it is closed, <a href=\"/clinics/careclinics-poliklinik-cahaya-cheras/\">CareClinics Poliklinik Cahaya</a> in Taman Delima is a private clinic 1.2 km away that lists 24-hour opening.</p><p>Our <a href=\"/articles/klinik-kesihatan-malaysia/\">Klinik Kesihatan guide</a> explains fees, what to bring and how appointments work.</p><p style=\"font-size:14px;color:var(--muted)\">Listing details checked against <a href=\"https://www.moh.gov.my/images/04-penerbitan/garis-panduan-kkm/POLISI%20OPERASI%20KLINIK%20KESIHATAN%202024.pdf\" target=\"_blank\" rel=\"noopener\">moh.gov.my</a>, <a href=\"https://jknselangor.moh.gov.my/index.php/klinik-kesihatan-daerah-hulu-langat\" target=\"_blank\" rel=\"noopener\">jknselangor.moh.gov.my</a> and <a href=\"https://www.google.com/maps/search/?api=1&query=Bandar%20Tun%20Hussein%20Onn%20Health%20Clinic\" target=\"_blank\" rel=\"noopener\">its Google Maps listing</a> in November and December 2026. If something has changed, <a href=\"/contact/\">let us know</a>.</p>",
   "areaServed": [
    "Cheras"
   ],
   "geo": [
-   3.055483,
-   101.756905
-  ]
+   3.0547268,
+   101.7566295
+  ],
+  "gettingThere": "On Jalan Suadamai in Bandar Tun Hussein Onn. The nearest MRT stations, including Sri Raya, are about 2 km away in a straight line. The clinic’s Google listing shows wheelchair-accessible parking, entrance and toilet."
  },
  {
   "slug": "klinik-kesihatan-balakong-cheras",
@@ -1927,7 +2035,7 @@ export const RESEARCHED_2026_11 = [
   "postcode": "43300",
   "phone": "03-8961 2040",
   "phoneIntl": "+60389612040",
-  "checked": "2026-11-22",
+  "checked": "2026-12-15",
   "hours": {
    "0": [],
    "1": [
@@ -1982,28 +2090,49 @@ export const RESEARCHED_2026_11 = [
    ],
    "6": []
   },
-  "hoursNote": "Standard Klinik Kesihatan hours for this state under the Ministry of Health’s Polisi Operasi Klinik Kesihatan 2024, checked 22 November 2026. Only emergencies are seen during the lunch break, and registration closes 30 minutes before closing. Please call ahead, especially on public holidays.",
+  "hoursNote": "Standard Klinik Kesihatan hours for Selangor under the Ministry of Health’s Polisi Operasi Klinik Kesihatan 2024. The clinic’s Google listing shows 8am to 5pm on weekdays, without the lunch break. Only emergencies are seen during the lunch break, and registration closes 30 minutes before closing. Checked 15 December 2026. Please call ahead, especially on public holidays.",
   "serviceKeys": [
-   "gp"
+   "gp",
+   "chronic",
+   "children",
+   "womens",
+   "screening",
+   "vaccination"
   ],
   "services": [
    {
     "name": "General outpatient"
+   },
+   {
+    "name": "Maternal and child health (antenatal, postnatal, child growth checks and vaccination)"
+   },
+   {
+    "name": "Long-term conditions and health screening"
+   },
+   {
+    "name": "Emergency treatment during clinic hours"
+   },
+   {
+    "name": "Pharmacy and basic laboratory tests"
+   },
+   {
+    "name": "Nutrition advice and physiotherapy"
    }
   ],
   "tags": [
    "Government clinic"
   ],
   "cardSpec": "Government clinic",
-  "intro": "A Ministry of Health government clinic in Cheras, open on weekdays. Malaysians pay RM1 to see a doctor.",
-  "about": "<h2 id=\"about\">About this clinic</h2><p>Klinik Kesihatan Balakong is a government health clinic run by the Ministry of Health (KKM). See our <a href=\"/articles/klinik-kesihatan-malaysia/\">Klinik Kesihatan guide</a> for fees, services and what to bring.</p><p style=\"font-size:14px;color:var(--muted)\">Listing details checked against <a href=\"https://www.moh.gov.my/images/04-penerbitan/garis-panduan-kkm/POLISI%20OPERASI%20KLINIK%20KESIHATAN%202024.pdf\" target=\"_blank\" rel=\"noopener\">moh.gov.my</a>, <a href=\"https://jknselangor.moh.gov.my/index.php/klinik-kesihatan-daerah-hulu-langat\" target=\"_blank\" rel=\"noopener\">jknselangor.moh.gov.my</a> in November 2026. If something has changed, <a href=\"/contact/\">let us know</a>.</p>",
+  "intro": "A small Ministry of Health clinic in Kampung Baru Balakong, open on weekdays. Malaysians pay RM1 to see a doctor.",
+  "about": "<h2 id=\"about\">About this clinic</h2><p>Klinik Kesihatan Balakong serves the Balakong side of Hulu Langat district, between Cheras and Kajang. Google reviewers call it a small government clinic and write about walk-in visits, MySejahtera bookings and opening a pink book, the record used for pregnancy care.</p><p>Like every Klinik Kesihatan, it provides outpatient care, mother and child care, a pharmacy and basic laboratory tests.</p><p>It closes at 5pm and at weekends. <a href=\"/clinics/klinik-kesihatan-kajang/\">Klinik Kesihatan Kajang</a>, in the same district, sees outpatients until 9pm on weekdays and on Saturday mornings. For nights and Sundays, the private <a href=\"/clinics/careclinics-poliklinik-cahaya-cheras/\">CareClinics Poliklinik Cahaya</a>, about 3.4 km away, lists 24-hour opening.</p><p>Our <a href=\"/articles/klinik-kesihatan-malaysia/\">Klinik Kesihatan guide</a> explains fees, what to bring and how appointments work.</p><p style=\"font-size:14px;color:var(--muted)\">Listing details checked against <a href=\"https://www.moh.gov.my/images/04-penerbitan/garis-panduan-kkm/POLISI%20OPERASI%20KLINIK%20KESIHATAN%202024.pdf\" target=\"_blank\" rel=\"noopener\">moh.gov.my</a>, <a href=\"https://jknselangor.moh.gov.my/index.php/klinik-kesihatan-daerah-hulu-langat\" target=\"_blank\" rel=\"noopener\">jknselangor.moh.gov.my</a> and <a href=\"https://www.google.com/maps/search/?api=1&query=Balakong%20Health%20Clinic\" target=\"_blank\" rel=\"noopener\">its Google Maps listing</a> in November and December 2026. If something has changed, <a href=\"/contact/\">let us know</a>.</p>",
   "areaServed": [
    "Cheras"
   ],
   "geo": [
-   3.026579,
-   101.749524
-  ]
+   3.0273609,
+   101.7468249
+  ],
+  "gettingThere": "In Kampung Baru Balakong, about 300 m in a straight line from the Kg Baru Balakong bus stop (KJ673). There is no MRT station close by: the nearest, Bukit Dukung, is about 2.7 km away. The clinic’s Google listing shows wheelchair-accessible parking, entrance and toilet."
  },
  {
   "slug": "klinik-len-seng-cheras",
@@ -2660,7 +2789,7 @@ export const RESEARCHED_2026_11 = [
   "phone": "018-578 3360",
   "phoneIntl": "+60185783360",
   "website": "https://klinikmedic360.com/locations/",
-  "checked": "2026-11-15",
+  "checked": "2026-12-15",
   "geo": [
    3.082408,
    101.735254
@@ -2709,7 +2838,7 @@ export const RESEARCHED_2026_11 = [
     ]
    ]
   },
-  "hoursNote": "Hours as published by klinikmedic360.com, checked 15 November 2026. Please call ahead on public holidays.",
+  "hoursNote": "Both klinikmedic360.com and the clinic’s own Google listing say it is open 24 hours, every day. Checked 15 December 2026. Please call ahead on public holidays.",
   "serviceKeys": [
    "gp",
    "children",
@@ -2722,34 +2851,51 @@ export const RESEARCHED_2026_11 = [
     "name": "General practice"
    },
    {
-    "name": "Health screening"
+    "name": "Health screening and blood tests"
    },
    {
-    "name": "Antenatal check-ups"
+    "name": "Children’s illnesses"
    },
    {
-    "name": "Women's and children's health"
+    "name": "Skin conditions"
    },
    {
-    "name": "Minor surgery"
+    "name": "Wound dressing and minor surgery"
    },
    {
-    "name": "X-ray"
+    "name": "Antenatal check-ups and women’s health"
    },
    {
-    "name": "Casting"
+    "name": "X-ray (ask the branch first)"
    }
   ],
   "tags": [
-   "Open 24 hours"
+   "Open 24 hours",
+   "PeKa B40"
   ],
   "cardSpec": "General practice",
-  "intro": "A general practice clinic in Cheras, open 24 hours.",
-  "about": "<h2 id=\"about\">About this clinic</h2><p>24HR Klinik Medic 360 Connaught is a private general practice clinic in Cheras.</p><p style=\"font-size:14px;color:var(--muted)\">Listing details checked against <a href=\"https://klinikmedic360.com/locations/\" target=\"_blank\" rel=\"noopener\">klinikmedic360.com</a> in November 2026. If something has changed, <a href=\"/contact/\">let us know</a>.</p>",
+  "intro": "A private clinic on Jalan Sarjana in Taman Connaught, opposite the night market, open 24 hours and on the AIA, MiCare and PeKa B40 panels.",
+  "about": "<h2 id=\"about\">About this clinic</h2><p>24HR Klinik Medic 360 Connaught is a private clinic in the Klinik Medic 360 group. On its Google listing it describes health screening, blood tests, wound dressing, minor surgery, and care for children’s illnesses and skin conditions.</p><p>The group’s website says two different things about X-ray: that every branch has it, and that it varies by branch. Message 018-578 3360 on WhatsApp before you travel for one. Walk-ins are welcome, but the group recommends an appointment.</p><p>The clinic takes credit and debit cards and contactless payment.</p><h2 id=\"panels\">Panels</h2><p>The clinic lists these panels: <strong>PeKa B40 (ProtectHealth), AIA, Health Connect, HealthMetrics, MiCare, PMCare, Red Alert, MediLink-Global, MedKad, Mednefits, PRA Assist, BookDoc, G-Flex</strong>. Panel arrangements change, so check with the clinic before your visit.</p><p style=\"font-size:14px;color:var(--muted)\">Listing details checked against <a href=\"https://klinikmedic360.com/locations/\" target=\"_blank\" rel=\"noopener\">klinikmedic360.com</a> and <a href=\"https://www.google.com/maps/search/?api=1&query=24%20hour%20Klinik%20Medic%20360%20Connaught\" target=\"_blank\" rel=\"noopener\">its Google Maps listing</a> in November and December 2026. If something has changed, <a href=\"/contact/\">let us know</a>.</p>",
   "areaServed": [
    "Cheras",
    "Kuala Lumpur"
-  ]
+  ],
+  "panels": [
+   "PeKa B40 (ProtectHealth)",
+   "AIA",
+   "Health Connect",
+   "HealthMetrics",
+   "MiCare",
+   "PMCare",
+   "Red Alert",
+   "MediLink-Global",
+   "MedKad",
+   "Mednefits",
+   "PRA Assist",
+   "BookDoc",
+   "G-Flex"
+  ],
+  "gettingThere": "On Jalan Sarjana, directly opposite the Taman Connaught night market (pasar malam). Taman Mutiara MRT station is about 1.2 km away in a straight line. The clinic’s Google listing shows free street and car park spaces, and wheelchair-accessible parking, entrance and toilet."
  },
  {
   "slug": "klinik-careclinics-pkc-taman-cheras",
@@ -2925,7 +3071,7 @@ export const RESEARCHED_2026_11 = [
   "phone": "018-917 3360",
   "phoneIntl": "+60189173360",
   "website": "https://klinikmedic360.com/locations/",
-  "checked": "2026-11-15",
+  "checked": "2026-12-15",
   "geo": [
    3.054657,
    101.788375
@@ -2974,7 +3120,7 @@ export const RESEARCHED_2026_11 = [
     ]
    ]
   },
-  "hoursNote": "Hours as published by klinikmedic360.com, checked 15 November 2026. Please call ahead on public holidays.",
+  "hoursNote": "Both klinikmedic360.com and the clinic’s own Google listing say it is open 24 hours, every day. Checked 15 December 2026. Please call ahead on public holidays.",
   "serviceKeys": [
    "gp",
    "children",
@@ -2987,30 +3133,31 @@ export const RESEARCHED_2026_11 = [
     "name": "General practice"
    },
    {
-    "name": "Health screening"
+    "name": "Health screening packages"
    },
    {
     "name": "Antenatal check-ups"
    },
    {
-    "name": "Women's and children's health"
+    "name": "Women’s and children’s health"
    },
    {
     "name": "Minor surgery"
    },
    {
-    "name": "X-ray"
+    "name": "X-ray (ask the branch first)"
    }
   ],
   "tags": [
    "Open 24 hours"
   ],
   "cardSpec": "General practice",
-  "intro": "A general practice clinic in Cheras, open 24 hours.",
-  "about": "<h2 id=\"about\">About this clinic</h2><p>24HR Klinik Medic 360 Bandar Mahkota Cheras is a private general practice clinic in Cheras.</p><p style=\"font-size:14px;color:var(--muted)\">Listing details checked against <a href=\"https://klinikmedic360.com/locations/\" target=\"_blank\" rel=\"noopener\">klinikmedic360.com</a> in November 2026. If something has changed, <a href=\"/contact/\">let us know</a>.</p>",
+  "intro": "A private clinic on Jalan Temenggung 23/9 in Bandar Mahkota Cheras, open 24 hours, with health screening and antenatal check-ups.",
+  "about": "<h2 id=\"about\">About this clinic</h2><p>24HR Klinik Medic 360 Bandar Mahkota Cheras is a private clinic in the Klinik Medic 360 group. Three other clinics we list are within 500 m of it, and all of them close by 9.30pm, so this is the one to try at night.</p><p>The group sells health screening packages at set prices. In December 2026 its website listed them from RM40 for the basic package to RM700 for the top one. It doesn’t say which services each branch has, so check with this one on 018-917 3360, above all for X-ray.</p><p>In the daytime, <a href=\"/clinics/mygp-clinic-bandar-mahkota-cheras/\">MyGP Clinic</a>, <a href=\"/clinics/ai-clinic-bandar-mahkota-cheras/\">ai Clinic</a> and <a href=\"/clinics/klinik-medilove-bandar-mahkota-cheras/\">Klinik Medilove</a> are the other three.</p><p style=\"font-size:14px;color:var(--muted)\">Listing details checked against <a href=\"https://klinikmedic360.com/locations/\" target=\"_blank\" rel=\"noopener\">klinikmedic360.com</a> and <a href=\"https://www.google.com/maps/search/?api=1&query=24%20Hour%20Klinik%20Medic%20360%20Mahkota%20Cheras\" target=\"_blank\" rel=\"noopener\">its Google Maps listing</a> in November and December 2026. If something has changed, <a href=\"/contact/\">let us know</a>.</p>",
   "areaServed": [
    "Cheras"
-  ]
+  ],
+  "gettingThere": "At No. 19, ground floor, Jalan Temenggung 23/9. Bandar Tun Hussein Onn MRT station is about 1.7 km away in a straight line. In December 2026 the Waze link for this branch on the group’s website opened its Sungai Buloh branch, so search for the street address instead."
  },
  {
   "slug": "ai-clinic-bandar-mahkota-cheras",
