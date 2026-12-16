@@ -435,7 +435,7 @@ export function clinicPage(c, { clinics, articles, topics, coll }) {
   const hasArea = !!coll?.areaLinks?.some(([h]) => h === areaUrl);
   const items = [['/', 'Home'], ['/clinics/', 'Clinics'], ...(hasArea ? [[areaUrl, c.areaLabel]] : []), [`/clinics/${c.slug}/`, c.name]];
   const nearby = nearestClinics(c.geo, clinics, { exclude: (x) => x === c, max: 4, within: 5, min: 3 });
-  const networkUrl = c.network && coll?.networkLinks?.find(([, label]) => label === `${c.network.name} branches`)?.[0];
+  const networkUrl = c.network && coll?.networks?.find((n) => n.label === c.network.name)?.url;
   const guide = articles.find((a) => a.clinic === c.slug);
   const faqs = listingFaqs(c, coll?.serviceLinks?.some(([h]) => h === '/clinics/open-sunday/'));
   const faqLd = faqs.length ? [{ '@type': 'FAQPage', mainEntity: faqs.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a.replace(/<[^>]+>/g, '') } })) }] : [];
@@ -505,7 +505,7 @@ ${nearby.length ? `<div class="stack g12"><h2 style="font-size:26px">Nearby clin
 <p style="font-size:13px;color:var(--faint)">Straight-line distances.</p></div>` : ''}
 <div class="stack g12"><h2 style="font-size:22px">More clinics</h2><div class="chips">
 ${hasArea ? `<a class="chip" href="${areaUrl}">Clinics in ${esc(c.areaLabel)}</a>` : ''}
-${networkUrl ? `<a class="chip" href="${networkUrl}">All ${esc(c.network.name)} branches</a>` : ''}
+${networkUrl ? `<a class="chip" href="${networkUrl}">All ${esc(c.network.name)} ${c.network.unit?.[1] || 'branches'}</a>` : ''}
 ${(coll?.serviceLinks || []).map(([href, label]) => `<a class="chip" href="${href}">${esc(label)}</a>`).join('')}
 </div></div>
 <div class="stack g12"><h2 style="font-size:22px">Health guides</h2><div class="chips">
